@@ -1,0 +1,178 @@
+/* 首页以内容自然高度排版，三等级直接对照。 */
+html { scroll-padding-top: 88px; }
+#study, #levels, #method, #analysis, #shots, #benchmark, #directions { padding: 52px 0; min-height: 0; }
+#study + #levels { padding-top: 28px; }
+#finding { padding: 54px 0 40px; min-height: 0; }
+main > section:not(.hero) .wrap { max-width: 1280px; }
+main > section:not(.hero) h2 { font-size: clamp(28px,3vw,40px); line-height: 1.17; font-weight: 600; letter-spacing: -.032em; }
+main > section:not(.hero) .kicker { font-size: 12px; margin-bottom: 12px; text-transform: none; letter-spacing: .02em; color: #627389; }
+.compact-heading, #shots .section-heading { display: grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); gap: 28px; align-items: end; margin-bottom: 26px; }
+.compact-heading > p, #shots .section-intro { font-size: 15px; line-height: 1.65; color: #596676; margin: 0; max-width: 480px; }
+#shots .section-intro p { margin: 0; }
+#shots .section-intro a { margin-top: 10px; font-size: 13px; }
+#finding .kicker { color: #bec6ce; }
+#finding h2 { font-size: clamp(34px,3.7vw,52px); }
+#finding .finding-copy > p:not(.kicker) { font-size: 16px; max-width: 430px; line-height: 1.7; }
+#finding .finding-layout { gap: 28px 64px; }
+#finding .chart-panel { padding: 22px 26px 16px; }
+#finding .e2e-footnote { margin-top: 0; padding-top: 22px; }
+#finding .e2e-footnote p { font-size: 14px; }
+
+.overview-layout { display: grid; grid-template-columns: minmax(0,.72fr) minmax(0,1.6fr); gap: 42px; align-items: center; }
+.overview-copy h2 { font-size: clamp(28px,3vw,40px); }
+.overview-copy > p:not(.kicker) { font-size: 16px; line-height: 1.75; color: #596676; margin-top: 20px; }
+.overview-copy .research-source { display: block; font-size: 12px; line-height: 1.7; margin-top: 20px; }
+.overview-layout .research-figure { margin: 0; }
+.research-figure > button { padding: 10px; }
+.research-figure figcaption { font-size: 11px; padding: 8px 0; gap: 6px 14px; }
+.overview-layout figcaption { flex-direction: column; gap: 2px; }
+.overview-layout figcaption span:last-child { display: none; }
+
+/* 三列对应三个等级，每列先代理、后生成，不依赖滚动切换。 */
+#levels { border-top: 1px solid #dde3eb; background: #fff; }
+.levels-topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; font-size: 14px; }
+.levels-topbar .muted { color: #697688; font-size: 12px; }
+.level-view-options { display: flex; gap: 4px; }
+.level-view-options button { padding: 7px 10px; border: 1px solid transparent; border-radius: 3px; font-size: 12px; background: transparent; color: #5b697c; }
+.level-view-options button[aria-pressed="true"] { background: #edf2f9; border-color: #d6e0ee; color: #315783; }
+.levels-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.level-column { min-width: 0; }
+.level-column-title { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 2px solid #9aacc2; padding-top: 12px; }
+.level-column:nth-child(2) .level-column-title { border-color: #71969b; }
+.level-column:nth-child(3) .level-column-title { border-color: #9690b1; }
+.level-column-title h3 { font-size: 19px; font-weight: 550; letter-spacing: -.02em; }
+.level-column-title h3 span { font-size: 12px; color: #6c7c90; margin-right: 8px; }
+.level-column-title button { border: 0; background: transparent; color: #526988; width: 32px; height: 32px; font-size: 20px; }
+.level-column > p { font-size: 13px; line-height: 1.5; color: #647084; margin: 6px 0 16px; }
+.levels-grid .research-comparison[data-mode="paired"] { grid-template-columns: 1fr; gap: 12px; }
+.levels-grid .media-cell { min-width: 0; }
+.levels-grid .media-label { color: #526175; font-size: 11px; margin-bottom: 6px; }
+.levels-grid video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; background: #18212d; border-radius: 3px; }
+.levels-grid .research-comparison:not([data-mode="paired"]) video { height: 100%; }
+.levels-grid .research-comparison { --lens-radius: clamp(36px,6vw,80px); }
+.levels-transport { display: flex; align-items: center; gap: 18px; padding: 16px 0; border-bottom: 1px solid #dce2ea; margin-top: 6px; }
+.levels-transport button { border: 0; background: transparent; color: #253c5b; font-size: 13px; white-space: nowrap; min-height: 36px; }
+.levels-transport input { flex: 1; min-width: 40px; accent-color: #526f96; height: 16px; }
+.levels-transport output { font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; color: #526176; }
+.levels-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 12px; font-size: 12px; color: #6a7788; }
+.levels-foot > span { margin-right: auto; }
+.levels-foot button, .levels-foot a { font-size: 12px; color: #3e5c85; }
+
+/* 方法主体交给论文图，辅助文字收敛成四个检查步骤。 */
+#method { background: #fff; border-top: 1px solid #e0e5ec; }
+.method-layout { display: grid; grid-template-columns: minmax(0,1fr) 210px; gap: 30px; align-items: start; }
+.method-layout .research-figure { margin: 0; }
+.method-layout .harness-steps { display: grid; grid-template-columns: 1fr; margin: 0; gap: 16px; }
+.method-layout .harness-steps li { padding-top: 10px; }
+.method-layout .harness-steps li::before { margin-bottom: 4px; }
+.method-layout .harness-steps strong { font-size: 15px; }
+.method-layout .harness-steps p { font-size: 12px; line-height: 1.6; margin-top: 5px; }
+.method-details, .validation-details { border-top: 1px solid #d6dee8; margin-top: 16px; }
+.method-details > summary, .validation-details > summary { padding: 14px 0; cursor: pointer; font-size: 14px; color: #354e70; }
+.method-details > summary span, .validation-details > summary span { margin-left: 16px; color: #788494; font-size: 12px; }
+.method-details .evaluation-contracts { margin: 8px 0 12px; gap: 24px; }
+.method-details .evaluation-contracts article { border: 0; padding-top: 0; }
+.method-details .evaluation-contracts h3 { font-size: 17px; margin-top: 0; }
+.method-details .evaluation-contracts p { font-size: 13px; }
+
+/* 基准范围以覆盖图、统计和实验范围形成一组。 */
+#benchmark { background: #edf1f6; border-block: 1px solid #dde3eb; }
+.coverage-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 40px; align-items: center; }
+.coverage-figure { margin: 0; }
+.coverage-figure button { width: 100%; display: block; border: 1px solid #dde3ec; background: #fff; padding: 10px; cursor: zoom-in; border-radius: 4px; }
+.coverage-figure img { display: block; width: 100%; height: auto; }
+.coverage-figure figcaption { font-size: 11px; color: #657489; margin-top: 8px; }
+.coverage-stats { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; padding-bottom: 24px; border-bottom: 1px solid #cad4e1; }
+.coverage-stats strong { display: block; font-size: 32px; font-weight: 550; line-height: 1.2; color: #273d5b; font-variant-numeric: tabular-nums; }
+.coverage-stats span { display: block; color: #657287; font-size: 12px; margin-top: 6px; line-height: 1.4; }
+.modality-distribution { margin: 24px 0; }
+.modality-bar { display: grid; grid-template-columns: 105fr 50fr 50fr; gap: 3px; height: 7px; }
+.modality-bar i:nth-child(1) { background: #7892b4; }
+.modality-bar i:nth-child(2) { background: #83a6a8; }
+.modality-bar i:nth-child(3) { background: #a6a0bd; }
+.modality-labels { display: grid; grid-template-columns: 105fr 50fr 50fr; gap: 10px; margin-top: 8px; font-size: 12px; color: #607087; }
+.modality-labels strong { font-weight: 550; color: #344c6f; margin-left: 6px; }
+.study-scope { margin: 0; }
+.study-scope > div { display: grid; grid-template-columns: 114px minmax(0,1fr); gap: 16px; padding: 10px 0; border-top: 1px solid #d4dce7; font-size: 12px; }
+.study-scope dt { color: #354d6f; font-weight: 550; }
+.study-scope dd { margin: 0; color: #647287; }
+.validation-summary { border: 0; padding: 8px 0; margin: 0; }
+.validation-summary h3 { display: none; }
+.validation-summary .research-columns { gap: 28px; }
+.validation-summary .research-columns p { font-size: 14px; }
+.validation-summary .study-caveat { font-size: 12px !important; margin-top: 12px; }
+.benchmark-more { margin-top: 8px; font-size: 13px; }
+
+/* 研究方向使用低对比细网格背景，与白底方法和分析区形成分区。 */
+#directions { background-color: #1e3048; background-image: linear-gradient(115deg,#102239b3,transparent 75%),linear-gradient(#c2d6ed09 1px,transparent 1px),linear-gradient(90deg,#c2d6ed09 1px,transparent 1px); background-size: auto,48px 48px,48px 48px; color: #edf3fa; }
+#directions .kicker { color: #a6bdd5; }
+#directions h2 { color: #f1f5fa; }
+#directions .compact-heading > p { color: #afbed0; }
+#directions .direction-list { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px; }
+#directions .direction-list article { display: block; border-color: #a0b7d340; padding-top: 18px; }
+#directions .direction-list article > span { display: block; color: #91abc6; font-size: 12px; padding: 0; margin-bottom: 14px; }
+#directions h3 { font-size: 19px; line-height: 1.25; color: #f0f4fa; margin-bottom: 10px; }
+#directions .direction-list p { font-size: 14px; line-height: 1.65; color: #b7c6d8; }
+#analysis { background: #fff; }
+#analysis .research-findings { gap: 26px 36px; }
+#analysis .research-findings article { padding-top: 14px; }
+#analysis .research-findings h3 { font-size: 22px; margin: 8px 0 12px; }
+#analysis .research-findings p { font-size: 14px; line-height: 1.7; }
+#analysis .research-findings a { font-size: 12px; margin-top: 10px; }
+#analysis .finding-id { font-size: 11px; }
+#analysis .study-caveat { font-size: 12px !important; margin-top: 10px; }
+#shots .gallery-toolbar { margin-bottom: 18px; }
+#shots .gallery-note { font-size: 11px; margin-top: 16px; }
+#citation { padding-top: 44px; }
+#citation .kicker { color: #abb7a3; }
+#citation .closing-top { padding-bottom: 24px; gap: 24px; }
+#citation h2 { font-size: 32px; }
+#citation .citation-layout { padding-block: 28px; }
+
+@media (max-width: 1000px) {
+  .overview-layout { gap: 26px; grid-template-columns: .8fr 1.3fr; }
+  .overview-copy h2 { font-size: 30px; }
+  .method-layout { grid-template-columns: minmax(0,1fr) 180px; gap: 20px; }
+  .coverage-layout { gap: 24px; }
+  .coverage-stats { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+  #directions .direction-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .level-column > p { min-height: 39px; }
+}
+@media (max-width: 700px) {
+  #study, #levels, #method, #analysis, #shots, #benchmark, #directions { padding: 34px 0; }
+  #finding { padding: 36px 0; }
+  .compact-heading, #shots .section-heading { grid-template-columns: 1fr; gap: 14px; margin-bottom: 22px; }
+  #shots .section-heading { display: grid; }
+  .compact-heading > p, #shots .section-intro { font-size: 14px; }
+  .overview-layout { grid-template-columns: 1fr; gap: 22px; }
+  .overview-copy > p:not(.kicker) { font-size: 15px; margin-top: 14px; }
+  .overview-copy .research-source { margin-top: 12px; }
+  .levels-topbar { flex-wrap: wrap; gap: 10px; font-size: 13px; }
+  .levels-topbar .muted { display: block; margin-top: 4px; }
+  .levels-grid { grid-template-columns: 1fr; gap: 24px; }
+  .level-column > p { min-height: 0; margin-bottom: 12px; }
+  .levels-grid .research-comparison[data-mode="paired"] { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+  .level-column-title h3 { font-size: 18px; }
+  .levels-transport { gap: 10px; flex-wrap: wrap; }
+  .levels-transport button { font-size: 12px; }
+  #levels-restart { display: none; }
+  .levels-transport output { font-size: 11px; }
+  .levels-foot { gap: 8px 16px; }
+  .levels-foot > span { flex-basis: 100%; font-size: 11px; }
+  .method-layout { grid-template-columns: 1fr; gap: 18px; }
+  .method-layout .harness-steps { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+  .method-details > summary span, .validation-details > summary span { display: block; margin: 4px 0 0 16px; }
+  .method-details .evaluation-contracts { grid-template-columns: 1fr; }
+  .coverage-layout { grid-template-columns: 1fr; gap: 24px; }
+  .coverage-stats { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; padding-bottom: 18px; }
+  .coverage-stats strong { font-size: 28px; }
+  .coverage-stats span { font-size: 10px; }
+  .study-scope > div { grid-template-columns: 95px minmax(0,1fr); gap: 12px; }
+  #directions .direction-list { gap: 20px; }
+  #directions h3 { font-size: 18px; }
+  #directions .direction-list p { font-size: 13px; }
+  #analysis .research-findings { grid-template-columns: 1fr; gap: 22px; }
+  #finding .finding-layout { gap: 24px; }
+  #finding .chart-panel { padding: 18px 14px; }
+}
+#finding .finding-layout { min-height: 0; }

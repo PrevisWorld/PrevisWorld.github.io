@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-23",
+  "verified": [
+    "gallery visible cards autostart two synchronized videos",
+    "gallery Pause pauses both; Restart starts both at zero",
+    "modal open pauses background",
+    "backend eight videos paused together",
+    "seek to end loops eight videos; observed drift below 0.001 seconds after loop",
+    "backend case and level switching",
+    "four Lens/Split views switch together",
+    "mobile 390px no horizontal body overflow; Restart visible",
+    "no browser console errors"
+  ]
+}

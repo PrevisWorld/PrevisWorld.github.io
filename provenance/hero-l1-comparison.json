@@ -1,0 +1,180 @@
+{
+  "layout": "Draggable diagonal split: assets/v6/hero-l1-proxy.mp4 on the left; assets/v6/hero-l1-output.mp4 on the right.",
+  "timing": "Both tracks use identical source start times, 24 fps, and 84 frames per segment. The page synchronizes their clocks. No time warping.",
+  "segments": [
+    {
+      "case_id": "v2c_b2x_rob_02",
+      "title": "Robotic welding",
+      "level": "L1",
+      "backend": "Seedance 2.5",
+      "source_start_seconds": 10,
+      "duration_seconds": 3.5,
+      "reel_start_seconds": 0.0,
+      "proxy": "assets/extended/5ea19fe2b4027b54e373.mp4",
+      "output": "assets/extended/db3e27c793c982b4947f.mp4",
+      "original_proxy": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/v2c_b2x_rob_02/white.mp4",
+        "sha256": "5ea19fe2b4027b54e37391a91f84a898cd2a6d25f4755519b12e03e1069b1883",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": "30/1"
+      },
+      "original_output": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/v2c_b2x_rob_02/sd2.5.mp4",
+        "sha256": "db3e27c793c982b4947f4f4084409bfc3d810095601b32cf93c113d456aba3ce",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "fps": "24/1"
+      }
+    },
+    {
+      "case_id": "i2c_case0043",
+      "title": "Downhill skiing",
+      "level": "L1",
+      "backend": "Seedance 2.5",
+      "source_start_seconds": 3,
+      "duration_seconds": 3.5,
+      "reel_start_seconds": 3.5,
+      "proxy": "assets/extended/5c2be93a574c0fb8b840.mp4",
+      "output": "assets/extended/bc213cf1ea81b9783223.mp4",
+      "original_proxy": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/I2C_case0043/white.mp4",
+        "sha256": "5c2be93a574c0fb8b840eaeb4e333d1e6ddf55fc5a3ec4d864dd9c2d49abd95c",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "fps": "30/1"
+      },
+      "original_output": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/I2C_case0043/sd2.5.mp4",
+        "sha256": "bc213cf1ea81b97832234ec1820a77c972abe21a04ca4e9babed57f55e8861b8",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "fps": "24/1"
+      }
+    },
+    {
+      "case_id": "v2c_hb2_film_041",
+      "title": "Forest chase",
+      "level": "L1",
+      "backend": "Seedance 2.5",
+      "source_start_seconds": 7.5,
+      "duration_seconds": 3.5,
+      "reel_start_seconds": 7.0,
+      "proxy": "assets/extended/b5f3aef1ca94bbbebcd0.mp4",
+      "output": "assets/extended/e764d2cb75249b8cb794.mp4",
+      "original_proxy": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/v2c_hb2_film_041/white.mp4",
+        "sha256": "b5f3aef1ca94bbbebcd0aa28f39fb75ed1e2deebdf14def0947ce8ce579f0017",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": "30/1"
+      },
+      "original_output": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/v2c_hb2_film_041/sd2.5.mp4",
+        "sha256": "e764d2cb75249b8cb79468104487ae10af3b5fe4b1ed9a6ebe54cf11bc3154bb",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "fps": "24/1"
+      }
+    },
+    {
+      "case_id": "street-dance",
+      "title": "Street dance",
+      "level": "L1",
+      "backend": "Seedance 2.5",
+      "source_start_seconds": 2,
+      "duration_seconds": 3.5,
+      "reel_start_seconds": 10.5,
+      "proxy": "assets/media/showcases/v2v_models/8bdb24dc7065.mp4",
+      "output": "assets/media/showcases/v2v_models/3420f182bf3b.mp4",
+      "original_proxy": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/I2C_case0034/white.mp4",
+        "sha256": "8bdb24dc70651c5ce844cf6b9623d0f9843a1d83baa59a765b25f962c180ff03",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "fps": "30/1"
+      },
+      "original_output": {
+        "uri": "oss://ofasys-multimodal-wlcb-5-toshanghai/happy_horse_data/three_models_2016_oss_index_20261105/futurelab-intern-hz/yuzhibo.yzh_clay_data/coworker_inputs_main_20261102/gpt6/L1/I2C_case0034/sd2.5.mp4",
+        "sha256": "3420f182bf3b504b74ac281affe386edd2cf9df559a212488f3f8b216a4e251b",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "fps": "24/1"
+      }
+    }
+  ],
+  "quality_history": [
+    {
+      "version": "v8",
+      "date": "2026-11-25",
+      "input": "Hash-verified originals; the 960x540 preview transcodes are bypassed.",
+      "previous_preview_paths": "The proxy/output paths on each segment identify the historical previews; the v8 cover is encoded directly from the original sources recorded below.",
+      "output_dimensions": [
+        1280,
+        720
+      ],
+      "fps": 24,
+      "duration_seconds": 14,
+      "frames_per_track": 336,
+      "encoding": {
+        "codec": "H.264",
+        "pixel_format": "yuv420p",
+        "crf": 17,
+        "preset": "slow",
+        "fast_start": true
+      },
+      "edit": "The four source intervals, order, framing, frame sampling, poster frame, and every output frame timestamp are preserved from v7.",
+      "page": "Homepage markup, styling, diagonal comparison, and synchronization JavaScript are byte-identical to v7."
+    }
+  ],
+  "quality_revision": {
+    "version": "v9",
+    "date": "2026-11-25",
+    "input": "User-supplied hero-l1-output-4k.mp4, copied byte-for-byte into the existing homepage asset path.",
+    "output": {
+      "site_path": "assets/v6/hero-l1-output.mp4",
+      "source_filename": "hero-l1-output-4k.mp4",
+      "sha256": "ad1b803a5d19cb930c58bf06cbfc882614daa17ae0635ec2fbc323b621223cc8",
+      "bytes": 50881845,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": 24,
+      "duration_seconds": 14,
+      "frames": 336,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "reencoded": false
+    },
+    "proxy": {
+      "site_path": "assets/v6/hero-l1-proxy.mp4",
+      "retained_from": "v8",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "64d7828bd814940a19af4bd185470f64e76de75ef767a386c8970514d934e971"
+    },
+    "poster": "The generated-video poster is extracted from frame 0 of the supplied 4K video at 3840x2160.",
+    "timing_validation": "Every frame presentation timestamp and frame duration matches the v8 output track.",
+    "page": "HTML, CSS, JavaScript and benchmark wording are byte-identical to v8.",
+    "source_scope": "Earlier segment and original-source records describe the v8 edit. This revision replaces only its final generated-video asset with the user-provided 4K file; no claim is made about that file's upstream enhancement method."
+  }
+}

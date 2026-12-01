@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html data-style="browser" data-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Explore the benchmark — PrevisWorld</title>
+<meta content="Browse illustrative 3D previsualizations, paired generated videos, and reported results from PrevisWorld: 205 tasks, 8 code agents, and 6 video backends." name="description"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="assets/fonts/figtree/Figtree.ttf" rel="preload" type="font/ttf"/>
+<link href="browser-base.css" rel="stylesheet"/><link href="browser.css" rel="stylesheet"/>
+<script>
+    (function () {
+      try {
+        var t = localStorage.getItem('p2v-v6-explorer-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+<link href="browser-accessibility.css" rel="stylesheet"/>
+<link href="refinement.css?rev=20261123-research2" rel="stylesheet"/>
+<link href="research.css?rev=20261123-research2" rel="stylesheet"/>
+<link href="paper-alignment.css?v=20261124-content" rel="stylesheet"/>
+<link href="diagonal-comparison.css?v=20261124-final" rel="stylesheet"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+<div class="container topbar-inner">
+<a aria-label="PrevisWorld project home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">
+<span class="bm-layer bm-l1"></span>
+<span class="bm-layer bm-l2"></span>
+<span class="bm-layer bm-l3"></span>
+</span>
+<span class="brand-title">PrevisWorld</span>
+</a>
+<nav aria-label="Benchmark browser sections" class="main-nav"><a href="#clay-showcase">3D previs</a><a href="#video-showcase">Video generation</a><a href="#leaderboards">Results</a><a class="project-return" href="index.html">Back to project →</a></nav>
+<div class="topbar-actions">
+<button aria-label="Switch color theme" class="icon-btn" id="theme-toggle" type="button">
+<svg aria-hidden="true" class="icon-sun" fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16">
+<circle cx="12" cy="12" r="4.5"></circle>
+<path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77"></path>
+</svg>
+<svg aria-hidden="true" class="icon-moon" fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16">
+<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+</svg>
+<span class="theme-label" id="theme-label">Light</span>
+</button>
+<button aria-controls="mobile-drawer" aria-expanded="false" aria-label="Toggle navigation menu" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18">
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</button>
+</div>
+</div>
+<div class="mobile-drawer" hidden="" id="mobile-drawer">
+<div class="container mobile-drawer-links"><a href="#clay-showcase">3D previs</a><a href="#video-showcase">Video generation</a><a href="#leaderboards">Results</a><a class="project-return" href="index.html">Back to project →</a></div>
+</div>
+</header>
+<main id="main">
+<div class="browser-intro container" id="top">
+<span class="kicker">PrevisWorld / Case &amp; metric browser</span>
+<h1>Explore the benchmark.</h1>
+<p>Compare illustrative 3D deliveries, inspect generated videos, and read the reported results.</p>
+<div class="browser-scale">205 tasks <span>·</span> 615 task–level specifications <span>·</span> 8 code agents <span>·</span> 6 video backends</div><nav aria-label="Evaluation methods" class="method-jump-links"><a href="#construction-evaluation">3D rubric &amp; evaluation</a><a href="#proxy-video-evaluation">Proxy-to-video evaluation</a><a href="#end-to-end-evaluation">End-to-end evaluation</a></nav>
+</div><section class="section section-alt" id="clay-showcase">
+<div class="container">
+<div class="section-head-compact">
+<div>
+<span class="kicker">01 / Illustrative deliveries</span>
+<h2 class="sec-title">3D previsualizations</h2>
+<p class="sec-sub">Nine tasks, eight code agents, and three independently specified detail levels. These videos illustrate the tasks; aggregate benchmark scores appear in Results.</p>
+</div>
+<div class="sync-btns">
+<button class="btn btn-ghost btn-xs" id="clay-play-all" type="button">Play / pause</button>
+<button class="btn btn-ghost btn-xs" id="clay-restart-all" type="button">Restart</button>
+<select aria-label="Clay playback speed" class="select-compact" id="clay-speed">
+<option value="0.5">0.5×</option>
+<option selected="" value="1">1.0×</option>
+</select>
+</div>
+</div>
+<div class="control-panel">
+<div class="control-row">
+<div aria-label="3D Clay comparison layout" class="mode-tabs" id="clay-view-tabs" role="tablist">
+<button aria-selected="true" class="mode-tab active" data-cview="matrix" role="tab" type="button">Compare levels</button>
+<button aria-selected="false" class="mode-tab" data-cview="wall" role="tab" type="button">All eight agents</button>
+<button aria-selected="false" class="mode-tab" data-cview="single" role="tab" type="button">Single agent</button>
+</div>
+<div aria-label="Filter by input modality" class="seg-group" id="clay-mod-filter" role="group">
+<button class="seg-btn active" data-cmod="ALL" type="button">All (9)</button>
+<button class="seg-btn" data-cmod="T2C" type="button">T2C</button>
+<button class="seg-btn" data-cmod="I2C" type="button">I2C</button>
+<button class="seg-btn" data-cmod="V2C" type="button">V2C</button>
+</div>
+</div>
+<div aria-label="Select 3D Clay task" class="task-strip" id="clay-task-strip" role="listbox"></div>
+<div class="control-subrow" id="clay-subcontrols"></div>
+</div>
+<div class="task-mini-bar" id="clay-task-bar"></div>
+<div id="clay-stage-mount"></div>
+</div>
+</section><section class="section paper-method-section" id="construction-evaluation"><div class="container">
+<div class="section-head-compact"><div><span class="kicker">3D previsualization / Evaluation design</span><h2 class="sec-title">From task requirements to verifiable checkpoints.</h2><p class="sec-sub">Nineteen dimensions organize what must be built, what must happen, and how the scene must behave. Each rubric groups related, time-scoped checkpoints.</p></div></div>
+<ol class="method-steps"><li><span aria-hidden="true" class="method-step-index">01</span><div><h4>Ground the L3 rubric</h4><p>GPT-6.1 Sol (xhigh) derives task-specific rubrics from the L3 query and permitted inputs: text for T2C, image states and continuation for I2C, and the reference sequence for V2C.</p></div></li><li><span aria-hidden="true" class="method-step-index">02</span><div><h4>Adapt the abstraction level</h4><p>L1 and L2 inherit the shared events, timing and camera constraints. Structural and motion requirements are adapted to each level’s permitted simplifications.</p></div></li><li><span aria-hidden="true" class="method-step-index">03</span><div><h4>Make each requirement observable</h4><p>Every checkpoint names a judgeable condition and its applicable time point or interval. Physical criteria are instantiated where the task requires them.</p></div></li></ol><div class="method-dimension-grid"><article class="method-dimension-card"><p class="method-overline">B-S · 5 dimensions</p><h3>Static content &amp; spatial structure</h3><p>Does the scene contain the required entities, parts and spatial relations?</p><ul class="method-dimensions"><li><span>B-S1</span>Entities, categories, and roles</li><li><span>B-S2</span>Required parts and key structures</li><li><span>B-S3</span>Counts and explicit parameters</li><li><span>B-S4</span>Spatial relationships and frame layout</li><li><span>B-S5</span>Geometric validity and readability</li></ul></article><article class="method-dimension-card"><p class="method-overline">B-D · 7 dimensions</p><h3>Actions, interactions, timing &amp; camera</h3><p>Does the scene realize the required sequence, with the right states and viewpoints?</p><ul class="method-dimensions"><li><span>B-D1</span>Actions, trajectories, and poses</li><li><span>B-D2</span>Interaction processes and outcomes</li><li><span>B-D3</span>Event completion, frequency, order, and timing</li><li><span>B-D4</span>State and identity persistence</li><li><span>B-D5</span>Dynamic relationships and physical plausibility</li><li><span>B-D6</span>Camera behavior, framing, and process visibility</li><li><span>B-D7</span>Shot structure and continuity across shots</li></ul></article><article class="method-dimension-card"><p class="method-overline">B-P · 7 dimensions</p><h3>Physical laws &amp; dynamic response</h3><p>Do support, contact, motion transfer and material behavior satisfy the task?</p><ul class="method-dimensions"><li><span>B-P1</span>Inertia and response to forces</li><li><span>B-P2</span>Contact, friction, and support</li><li><span>B-P3</span>Collision response and motion transfer</li><li><span>B-P4</span>Mechanical constraints and functional plausibility</li><li><span>B-P5</span>Deformation response and material recovery</li><li><span>B-P6</span>Flow continuity and material balance</li><li><span>B-P7</span>Fluid–solid interaction and response consistency</li></ul></article></div><div class="method-subheading"><h3>How the delivered previsualization is evaluated</h3><p>The full query, permitted inputs, rubric definitions and timestamped frame evidence are reviewed by GPT-6.1 Sol (xhigh).</p></div><ol class="method-steps"><li><span aria-hidden="true" class="method-step-index">01</span><div><h4>Prepare temporal evidence</h4><p>Sample the global timeline, retain native frames in specified dense windows, and inspect frames adjacent to boundaries. Original-resolution frames are arranged into mosaics of up to 4 × 4 cells, with source indices and timestamps.</p></div></li><li><span aria-hidden="true" class="method-step-index">02</span><div><h4>Judge each checkpoint</h4><p>All required sub-conditions must pass. Applicable exceptions and sufficient evidence through brief occlusion are considered; content still absent after inspection is judged as a failure.</p></div></li><li><span aria-hidden="true" class="method-step-index">03</span><div><h4>Verify the evidence trail</h4><p>Both pass and fail decisions include checked time ranges and frame references. The executor maps citations back to real source frames, timestamps and image paths.</p></div></li></ol><div class="method-score-rule"><div><span class="method-overline">Strict rubric scoring</span><h4>A rubric passes only when every checkpoint passes.</h4><p>Checkpoint pass rate = passed checkpoints ÷ reviewed checkpoints.<br/>Rubric pass rate = passed rubrics ÷ reviewed rubrics.</p></div><p>The paper reports the mean of valid task-level rubric pass rates within each input subset, level and agent. Checkpoint rates retain finer diagnostic detail; rubric rates measure complete requirement groups.</p></div>
+<div class="method-subheading method-failure-heading"><div><span class="kicker">Localized failure analysis</span><h3>Small violations can break a required event.</h3></div><p>These nine examples span layout, pose, interaction, deformation, timing, camera behavior, articulation, interpenetration and gravity.</p></div><figure class="method-figure"><button aria-label="Enlarge Localized checkpoint failures across L2 and L3" data-zoom-fig="assets/figures/paper-20261124/failure-cases.svg" data-zoom-title="Localized checkpoint failures across L2 and L3" type="button"><img alt="Localized checkpoint failures across L2 and L3" loading="lazy" src="assets/figures/paper-20261124/failure-cases.svg"/></button><figcaption><strong>Figure 14 in the current manuscript.</strong> Each panel pairs source context with a checkpoint pass (green) and failure (red). Panels (c), (d) and (f) are L2; the other six are L3. Labels apply to the selected checkpoint. I2C source-video frames in (c) and (i) provide context; agents receive the prescribed images and text. <a href="assets/figures/paper-20261124/failure-cases.pdf" rel="noopener" target="_blank">Original PDF ↗</a></figcaption></figure><p class="method-source">Paper: Benchmark Construction; Generation and Evaluation Protocol; Rubric Definitions and Coverage. <a href="assets/paper/PrevisWorld.pdf" rel="noopener" target="_blank">Read the technical report ↗</a></p></div></section><section class="section" id="video-showcase">
+<div class="container">
+<div class="section-head-compact">
+<div>
+<span class="kicker">02 / Paired video examples</span>
+<h2 class="sec-title">Video generation</h2>
+<p class="sec-sub">Inspect how generators follow intermediate proxies, then compare finished videos against the original task. Native is direct text-only generation for text-, image- and video-sourced tasks.</p>
+</div>
+<div class="sync-btns">
+<button class="btn btn-ghost btn-xs" id="vid-play-all" type="button">Play / pause</button>
+<button class="btn btn-ghost btn-xs" id="vid-restart-all" type="button">Restart</button>
+</div>
+</div>
+<div class="control-panel">
+<div class="control-row">
+<div aria-label="Downstream video showcase mode" class="mode-tabs" id="vid-view-tabs" role="tablist">
+<button aria-selected="true" class="mode-tab active" data-vview="wipe" role="tab" type="button">Clay / video</button>
+<button aria-selected="false" class="mode-tab" data-vview="matrix6" role="tab" type="button">Levels L1–L3</button>
+<button aria-selected="false" class="mode-tab" data-vview="l1reel" role="tab" type="button">L1 spotlight</button>
+<button aria-selected="false" class="mode-tab" data-vview="native" role="tab" type="button">Native vs. proxy</button>
+<button aria-selected="false" class="mode-tab" data-vview="agents8" role="tab" type="button">Agent comparison</button>
+</div>
+</div>
+<div id="vid-subcontrols"></div>
+</div>
+<div id="vid-stage-mount"></div>
+</div>
+</section><section class="section paper-method-section" id="video-evaluation"><div class="container">
+<div class="section-head-compact"><div><span class="kicker">Video generation / Evaluation design</span><h2 class="sec-title">Follow the reference. Fulfill the original goal.</h2><p class="sec-sub">Proxy-to-video evaluation checks conditioning fidelity and generated quality. End-to-end evaluation judges the finished video against the original request and permitted source references.</p></div></div>
+<article class="method-target" id="proxy-video-evaluation"><div class="method-target-heading"><h3>Proxy-to-Video</h3><p>11 scored dimensions · 35 subordinate checks · 1–5 scores in 0.5 increments</p></div>
+<p class="method-intro">A control contract is established before frame inspection: which spatial and temporal attributes are locked by the proxy, and which semantic details and appearance must be synthesized from the prompt. A coarse block can specify a route while the finished subject supplies natural articulation and texture.</p>
+<div class="method-pillar-grid"><article><span class="method-overline">R1–R7</span><h4>Proxy-reference fidelity</h4><p>Preserve layout, camera movement, shot structure, trajectories and events, together with subject, state and 3D structural consistency.</p></article><article><span class="method-overline">IF</span><h4>Instruction following</h4><p>Realize the prompt’s required subjects, semantic actions, functional relations and outcomes.</p></article><article><span class="method-overline">Q1–Q3</span><h4>Output quality</h4><p>Assess physical plausibility, visual and temporal quality, and perceptual realism separately from reference fidelity.</p></article></div>
+<details class="method-details"><summary>View all 11 dimensions and their criteria</summary><div aria-label="Proxy-to-video rubric dimensions" class="method-table-scroll" role="region" tabindex="0"><table class="method-table"><thead><tr><th scope="col">ID</th><th scope="col">Dimension</th><th scope="col">What is checked</th></tr></thead><tbody><tr><td>R1</td><th scope="row">Spatial Layout Fidelity</th><td>Required entities, spatial topology, relative positions and scale.</td></tr><tr><td>R2</td><th scope="row">Camera Motion Fidelity</th><td>Camera movement, viewpoint progression, and subject framing.</td></tr><tr><td>R3</td><th scope="row">Shot Structure Fidelity</th><td>Shot order, shot function, continuity, and authorized cut timing.</td></tr><tr><td>R4</td><th scope="row">Motion Trajectory Fidelity</th><td>Root trajectories, direction, waypoints, and endpoints.</td></tr><tr><td>R5</td><th scope="row">Event Fidelity</th><td>Encoded events, participant relations, causal order, and outcomes.</td></tr><tr><td>R6</td><th scope="row">Subject and State Consistency</th><td>Persistent identity, object ownership, and established states.</td></tr><tr><td>R7</td><th scope="row">3D Consistency</th><td>Persistent geometry and connectivity across informative views.</td></tr><tr><td>I1</td><th scope="row">Instruction Following</th><td>Core subjects, actions, functional relations, and task outcomes.</td></tr><tr><td>Q1</td><th scope="row">Physical Plausibility</th><td>Actual motion, contact, support, body coordination, and inertia.</td></tr><tr><td>Q2</td><th scope="row">Visual and Temporal Quality</th><td>Image integrity, texture/contour and exposure stability, temporal progression.</td></tr><tr><td>Q3</td><th scope="row">Perceptual Realism</th><td>Credible subjects, materials, lighting, and integration in the target style.</td></tr></tbody></table></div></details><div class="method-subheading"><h4>An agentic judge collects the evidence it needs.</h4><p>The judge sees an anonymous output, its actual conditioning proxy, the generation prompt and any permitted reference images.</p></div><ol class="method-steps"><li><span aria-hidden="true" class="method-step-index">01</span><div><h4>Collect evidence</h4><p>Start with timestamped overviews. The judge calls collect_evidence for native-frame windows, shot boundaries and spatial crops with full-frame context.</p></div></li><li><span aria-hidden="true" class="method-step-index">02</span><div><h4>Review the dimensions</h4><p>review_dimensions connects observations to all eleven dimensions through 35 subordinate checks. Unresolved events and alternative explanations prompt denser inspection.</p></div></li><li><span aria-hidden="true" class="method-step-index">03</span><div><h4>Submit anchored scores</h4><p>The executor verifies frame and timestamp citations. submit_assessment returns dimension scores with evidence and anchor justifications when questions are resolved or the observation budget is reached.</p></div></li></ol><figure class="method-figure"><button aria-label="Enlarge Agentic V2V evaluation through targeted evidence collection" data-zoom-fig="assets/figures/paper-20261124/v2v-evaluation.svg" data-zoom-title="Agentic V2V evaluation through targeted evidence collection" type="button"><img alt="Agentic V2V evaluation through targeted evidence collection" loading="lazy" src="assets/figures/paper-20261124/v2v-evaluation.svg"/></button><figcaption><strong>Figure 4.</strong> A car’s structure across shots motivates targeted temporal and spatial inspection. Evidence separates a cross-shot body change from preserved trajectories and high visual quality. <a href="assets/figures/paper-20261124/v2v-evaluation.pdf" rel="noopener" target="_blank">Original PDF ↗</a></figcaption></figure></article>
+<article class="method-target" id="end-to-end-evaluation"><div class="method-target-heading"><h3>End-to-End</h3><p>V1–V7 + an optional original-reference module · Integer 1–5 scores</p></div>
+<p class="method-intro">The task specification is fixed before candidate inspection. The evaluator receives the original request, permitted source references and finished video; intermediate proxies and agent, generator and level identities are withheld. T2V, I2V and V2V name endpoints by the original task source. These source-reference criteria are distinct from fidelity to the intermediate proxy.</p>
+<div class="method-pillar-grid"><article><span class="method-overline">V1 · V2</span><h4>Task execution &amp; stability</h4><p>Instruction Following<br/>Temporal Consistency</p></article><article><span class="method-overline">V4 · V5</span><h4>Physical behavior</h4><p>Physical Plausibility<br/>Motion Naturalness</p></article><article><span class="method-overline">V3 · V6 · V7</span><h4>Presentation quality</h4><p>Visual Quality<br/>Expressiveness<br/>Aesthetic Quality</p></article></div>
+<div class="method-subheading"><h4>Source fidelity is checked against the original input.</h4><p>Image- and video-sourced tasks add applicable reference criteria. Their applicability and temporal scope follow the original source. We use S1–S5 for this module, distinct from proxy-reference R1–R7.</p></div>
+<div aria-label="Original reference criteria by modality" class="method-table-scroll" role="region" tabindex="0"><table class="method-table"><thead><tr><th scope="col">Source</th><th scope="col">Additional criteria</th><th scope="col">Temporal scope</th></tr></thead><tbody>
+<tr><th scope="row">Image · I2V</th><td>S1 Subject Fidelity; S2 Spatial Layout Fidelity; S3 Camera and Shot Fidelity.</td><td>For first-frame tasks, layout and camera correspondence apply at the opening frame; inherited identity persists across visible intervals.</td></tr>
+<tr><th scope="row">Video · V2V</th><td>S1–S3, plus S4 Event and Causal Fidelity and S5 Temporal Alignment and Completeness.</td><td>Correspondence is evaluated across the original reference sequence, including event order, timing and ending completeness.</td></tr>
+</tbody></table></div>
+<p class="method-note">Native is text-only and uses V1–V7. Original-image and original-video fidelity are reported separately on their applicable criteria.</p>
+<div class="method-subheading"><h4>Observation and scoring use two separate, blinded models.</h4></div>
+<div class="method-observer-grid"><article><span class="method-overline">01 / Observe · Gemini-4-Argon</span><h4>Record what actually happens.</h4><p>Produce timestamped observations of events, identity shifts, interactions and trajectories, without assigning scores.</p></article><article><span class="method-overline">02 / Grade · GPT-6.1 Sol</span><h4>Apply dimension-specific anchors.</h4><p>Use the observation log, 2-fps overview sheets, eight uniformly sampled full-resolution frames and verified video metadata. Return integer 1–5 scores with supporting observation or frame IDs.</p></article></div>
+<div class="method-score-rule"><div><span class="method-overline">Reported comparison</span><h4>50 source tasks · Four video backends</h4></div><p>The study compares common tasks and complete agent sets across L1–L3. Scores average agents within each task, then weight tasks equally.</p></div>
+</article><p class="method-source">Paper: Proxy-to-Video; End-to-End; Rubric Definitions and Coverage. <a href="assets/paper/PrevisWorld.pdf" rel="noopener" target="_blank">Read the technical report ↗</a></p></div></section><section class="section section-alt" id="leaderboards">
+<div class="container">
+<div class="section-head-compact">
+<div>
+<span class="kicker">03 / Reported benchmark scores</span>
+<h2 class="sec-title">Results across the full pipeline</h2>
+<p class="sec-sub">Inspect proxy construction, proxy-to-video generation, and blind end-to-end evaluation across task subsets and score dimensions.</p></div>
+</div>
+<div aria-label="Leaderboard stages" class="quant-tabs" id="lb-tabs" role="tablist">
+<button aria-selected="true" class="quant-tab active" data-lbtab="stage1" role="tab" type="button">
+<span class="qtab-step">Stage I · 8 Code Agents</span>
+<span class="qtab-name">3D previsualization</span>
+</button>
+<button aria-selected="false" class="quant-tab" data-lbtab="stage2" role="tab" type="button">
+<span class="qtab-step">Stage II · 6 Video Models</span>
+<span class="qtab-name">Proxy-to-video</span>
+</button>
+<button aria-selected="false" class="quant-tab" data-lbtab="stage3" role="tab" type="button">
+<span class="qtab-step">End-to-end · 4 Video Models</span>
+<span class="qtab-name">Task fulfillment &amp; quality</span>
+</button>
+</div>
+<div id="lb-mount"></div>
+</div>
+</section>
+<section class="section browser-protocol-section" id="protocol">
+<div class="container">
+<details class="browser-protocol">
+<summary><span>Study scope and human validation</span><span class="protocol-summary-note">Task coverage, paired comparisons &amp; human studies</span></summary>
+<div class="protocol-body">
+<div class="protocol-copy">
+<p><strong>205 tasks, three independent specifications.</strong> The benchmark includes 105 text, 50 image, and 50 video inputs. L1 blockouts establish layout, camera behavior, and overall movement. L2 adds recognizable parts and articulated actions; L3 specifies finer geometry, local motion, and secondary physical behavior where required. L1–L3 are independently specified representations of the same objective.</p>
+<p><strong>Three evaluation targets.</strong> Stage I assesses 3D proxy construction. Stage II assesses the videos conditioned on those proxies, using each backend’s submitted proxy and prompt configuration. Blind end-to-end evaluation compares final videos against the original request and permitted source references on 50 shared tasks and four backends. Native receives text only across all source modalities.</p>
+<p><strong>Human validation spans both stages.</strong> Proxy evaluation uses 106 L3 tasks, 526 blind pairs, and seven reviewers. The V2V study covers 60 tasks, 180 videos, and 120 pairs across five generators, judged by three reviewers. Both studies recover the corresponding human model rankings; agreement on individual pairs is lower. See Appendix D of the technical report for study-specific agreement measures.</p>
+</div>
+<div class="protocol-figures">
+<button data-zoom-fig="assets/figures/paper-20261124/overview.svg" data-zoom-title="Benchmark overview and three evaluation targets" type="button"><img alt="Overview of input, 3D proxy, video generation, and evaluation targets" loading="lazy" src="assets/figures/paper-20261124/overview.svg"/><span>Benchmark overview ↗</span></button>
+<button data-zoom-fig="assets/figures/paper-20261124/task-coverage.svg" data-zoom-title="Task taxonomy and coverage" type="button"><img alt="Taxonomy and coverage of the 205 source tasks" loading="lazy" src="assets/figures/paper-20261124/task-coverage.svg"/><span>Task taxonomy ↗</span></button>
+<button data-zoom-fig="assets/figures/eval-pipeline.webp" data-zoom-title="Three-stage evaluation protocol" type="button"><img alt="Three evaluation stages and their inputs" loading="lazy" src="assets/figures/eval-pipeline.webp"/><span>Evaluation protocol ↗</span></button>
+<button data-zoom-fig="assets/figures/paper-20261124/v2v-evaluation.svg" data-zoom-title="Video evaluation harness" type="button"><img alt="Temporal sampling and spatial crops used by the video evaluation harness" loading="lazy" src="assets/figures/paper-20261124/v2v-evaluation.svg"/><span>Video evaluation harness ↗</span></button>
+</div>
+</div>
+</details>
+</div>
+</section><section class="section section-compact section-alt" id="citation">
+<div class="container">
+<div class="bibtex-card">
+<div class="bibtex-head">
+<strong>BibTeX Citation</strong>
+<button class="btn btn-primary btn-xs" id="copy-bibtex-btn" type="button">Copy BibTeX</button>
+</div>
+<pre class="bibtex-pre" tabindex="0"><code id="bibtex-code"></code></pre>
+</div>
+</div>
+</section></main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<span>PrevisWorld · Benchmark browser</span>
+<a href="index.html">Back to project →</a>
+</div>
+</footer>
+<div aria-labelledby="lightbox-title" aria-modal="true" class="lightbox" hidden="" id="lightbox" role="dialog">
+<div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+<div class="lightbox-box">
+<div class="lightbox-head">
+<strong id="lightbox-title">Figure</strong>
+<button aria-label="Close modal" class="icon-btn" id="lightbox-close" type="button">✕</button>
+</div>
+<div class="lightbox-body">
+<img alt="" id="lightbox-img" src=""/>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="chart-tooltip" hidden="" id="chart-tooltip" role="status"></div>
+<script src="showcase-bundle.js"></script>
+<script src="media-compare.js?v=20261124-draggable"></script>
+<script src="browser-app.js?rev=20261124-concise"></script>
+<script src="browser-chrome.js"></script> <script src="browser-accessibility.js"></script>
+</body>
+</html>

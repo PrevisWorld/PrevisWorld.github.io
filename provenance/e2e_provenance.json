@@ -1,0 +1,1154 @@
+[
+  {
+    "sample_id": "native_I2C_case0008_seedance2_5",
+    "sha256": "d7c03e78b304bf29c04bea212ecb305a8e35e4f33956fb16fa26442350313c3b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/02_lathe_machining_L2/native.mp4",
+    "preview": "assets/curated/d7c03e78b304bf29c04b.mp4"
+  },
+  {
+    "sample_id": "iv_00197",
+    "sha256": "4351ca9771e1d3a9ac250e8444ab0cd2ea025f68d59b65ee35d14f1e87e8e8cd",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/02_lathe_machining_L2/proxy.mp4",
+    "preview": "assets/curated/4351ca9771e1d3a9ac25.mp4"
+  },
+  {
+    "sample_id": "iv_00197",
+    "sha256": "418e775d8c12e376b7670dc556b4aa4530cde88a7e479fb582364d3d5495226c",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/02_lathe_machining_L2/proxy_conditioned.mp4",
+    "preview": "assets/curated/418e775d8c12e376b767.mp4"
+  },
+  {
+    "sample_id": "native_T2C_human-case0022_seedance2_5",
+    "sha256": "42a7909e19840994543e3f6558d3e95489b0d6dc7fc786062bf4b83bae1f491d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/03_stage_combat_L2/native.mp4",
+    "preview": "assets/curated/42a7909e19840994543e.mp4"
+  },
+  {
+    "sample_id": "iv_01925",
+    "sha256": "7b73b83db7e6e2f934eb2d1654862c5c0efd33f674da45c264d5503a442fdc97",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/03_stage_combat_L2/proxy.mp4",
+    "preview": "assets/curated/7b73b83db7e6e2f934eb.mp4"
+  },
+  {
+    "sample_id": "iv_01925",
+    "sha256": "74f9a502d50358023cff78c87c0272986d179f9536c0e26bf8f102b5bff5eea2",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/03_stage_combat_L2/proxy_conditioned.mp4",
+    "preview": "assets/curated/74f9a502d50358023cff.mp4"
+  },
+  {
+    "sample_id": "native_v2c_b2x_fpv_05_seedance2_5",
+    "sha256": "c7e2dd21a92135fd2eee26e374172e68925a58829b2055dfa6366a525152dbda",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/04_industrial_fpv_flight_L1/native.mp4",
+    "preview": "assets/curated/c7e2dd21a92135fd2eee.mp4"
+  },
+  {
+    "sample_id": "iv_04225",
+    "sha256": "6f2df9b79fe97612420b10bfb81e1fc11255614cb2ad6dc36d8f091f8cad3d18",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/04_industrial_fpv_flight_L1/proxy.mp4",
+    "preview": "assets/curated/6f2df9b79fe97612420b.mp4"
+  },
+  {
+    "sample_id": "iv_04225",
+    "sha256": "418790bb29a7ba178fcef745a8e957df414d7ea89b590b8aaf3edbf15feebf58",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/04_industrial_fpv_flight_L1/proxy_conditioned.mp4",
+    "preview": "assets/curated/418790bb29a7ba178fce.mp4"
+  },
+  {
+    "sample_id": "native_I2C_case0002_seedance2_5",
+    "sha256": "45dcc29972989db0b93859609fa7a0949504cfa96a872658fcfafbce1305f0c0",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/05_blue_sports_car_L2/native.mp4",
+    "preview": "assets/curated/45dcc29972989db0b938.mp4"
+  },
+  {
+    "sample_id": "iv_00101",
+    "sha256": "e6d7ec4a3c4bc9fb746f531c11770defcec3478dcbe7bfde13bdd056dbb7b64d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/05_blue_sports_car_L2/proxy.mp4",
+    "preview": "assets/curated/e6d7ec4a3c4bc9fb746f.mp4"
+  },
+  {
+    "sample_id": "iv_00101",
+    "sha256": "c33888f4dc0ad2b0e8db86c0dbe2ae11242ef0eb5fc8703aed6bb12dc87db86f",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/05_blue_sports_car_L2/proxy_conditioned.mp4",
+    "preview": "assets/curated/c33888f4dc0ad2b0e8db.mp4"
+  },
+  {
+    "sample_id": "native_T2C_scene-case0039_seedance2_5",
+    "sha256": "a8eaa8373132d7d47d90e898c2d42af3cf0f83e1eb34ef7e972086d3488183cb",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/06_campus_celebration_L1/native.mp4",
+    "preview": "assets/curated/a8eaa8373132d7d47d90.mp4"
+  },
+  {
+    "sample_id": "iv_02881",
+    "sha256": "b84c1eb722a8ff7576dd540984f9ca4cb7568c36b1fb19d034f60149b7324b3c",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/06_campus_celebration_L1/proxy.mp4",
+    "preview": "assets/curated/b84c1eb722a8ff7576dd.mp4"
+  },
+  {
+    "sample_id": "iv_02881",
+    "sha256": "d213d6d2d238e8356c6f7de75f11e149ce2a9f0917ffd83ab9c8dc6b71e6abb1",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/06_campus_celebration_L1/proxy_conditioned.mp4",
+    "preview": "assets/curated/d213d6d2d238e8356c6f.mp4"
+  },
+  {
+    "sample_id": "native_I2C_case0001_seedance2_5",
+    "sha256": "520427bf1966b04a56b06bd0b5bc356e1e46384e08538feb7052657d2d0d9067",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/07_convertible_turntable_L2/native.mp4",
+    "preview": "assets/curated/520427bf1966b04a56b0.mp4"
+  },
+  {
+    "sample_id": "iv_00005",
+    "sha256": "ea5ec24d5cbe2b54170db10534075450707764b5892d9ad6311877d894224382",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/07_convertible_turntable_L2/proxy.mp4",
+    "preview": "assets/curated/ea5ec24d5cbe2b54170d.mp4"
+  },
+  {
+    "sample_id": "iv_00005",
+    "sha256": "fd82d6fed75d19754516af493dca7ae12a77b378d43db171fff13c7233bd284c",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/07_convertible_turntable_L2/proxy_conditioned.mp4",
+    "preview": "assets/curated/fd82d6fed75d19754516.mp4"
+  },
+  {
+    "sample_id": "native_I2C_case0072_seedance2_5",
+    "sha256": "44867257c077d813554e606d1b7a199a1d5606c05f21128f2b36a3b4b5ea2bf0",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/08_flower_blooming_L1/native.mp4",
+    "preview": "assets/curated/44867257c077d813554e.mp4"
+  },
+  {
+    "sample_id": "iv_01537",
+    "sha256": "dde460c3617df02026949881b753d751de18de328c946d7802f786f720855273",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/08_flower_blooming_L1/proxy.mp4",
+    "preview": "assets/curated/dde460c3617df0202694.mp4"
+  },
+  {
+    "sample_id": "iv_01537",
+    "sha256": "df1457608756629d6b9aae7a9c89c13307ea3b7bf514e1600e9d196949be42fa",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/08_flower_blooming_L1/proxy_conditioned.mp4",
+    "preview": "assets/curated/df1457608756629d6b9a.mp4"
+  },
+  {
+    "sample_id": "native_I2C_case0050_seedance2_5",
+    "sha256": "c4879db8ace86d58f07877c460fd8b168da27e6ec8e2adc31a6e02d911ee4398",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/10_stone_statues_L1/native.mp4",
+    "preview": "assets/curated/c4879db8ace86d58f078.mp4"
+  },
+  {
+    "sample_id": "iv_00865",
+    "sha256": "b1d21fd7e67112ee9f907e1add7338bc9529410c3fcd45093b57af456438f44d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/10_stone_statues_L1/proxy.mp4",
+    "preview": "assets/curated/b1d21fd7e67112ee9f90.mp4"
+  },
+  {
+    "sample_id": "iv_00865",
+    "sha256": "25390f9650c8f4a1a04ef82d11287d227c31e88820ca5f4780cfeb523fbe3f81",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/01_improved/10_stone_statues_L1/proxy_conditioned.mp4",
+    "preview": "assets/curated/25390f9650c8f4a1a04e.mp4"
+  },
+  {
+    "sample_id": "native_v2c_b3x_dch_01_seedance2_5",
+    "sha256": "13834eee6b8a7298e9d6f35c396488b3b82bd8a693c96f1f7f44e46daca624f1",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/02_four_person_choreography_L3/native.mp4",
+    "preview": "assets/curated/13834eee6b8a7298e9d6.mp4"
+  },
+  {
+    "sample_id": "iv_04425",
+    "sha256": "a14985ef55ee7272cee8d4f693425366153a8534bfdf4c8f0f7153b333bc62f0",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/02_four_person_choreography_L3/proxy.mp4",
+    "preview": "assets/curated/a14985ef55ee7272cee8.mp4"
+  },
+  {
+    "sample_id": "iv_04425",
+    "sha256": "a2049c10119ecc80c29684f86117976003a342eb45fc99371a7c0ae4ffd5c430",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/02_four_person_choreography_L3/proxy_conditioned.mp4",
+    "preview": "assets/curated/a2049c10119ecc80c296.mp4"
+  },
+  {
+    "sample_id": "native_I2C_case0048_seedance2_5",
+    "sha256": "8e3f9a3400038bae4b03d902e95231f9accff7a678eb088149d7c0a6b3831318",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/04_mountain_pullback_L2/native.mp4",
+    "preview": "assets/curated/8e3f9a3400038bae4b03.mp4"
+  },
+  {
+    "sample_id": "iv_00773",
+    "sha256": "6e83e4cded9ce99c50058e71f73ef9818804fb8353a0ebb1424c9ea9e79d0cbe",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/04_mountain_pullback_L2/proxy.mp4",
+    "preview": "assets/curated/6e83e4cded9ce99c5005.mp4"
+  },
+  {
+    "sample_id": "iv_00773",
+    "sha256": "be69f906567abffe3d7f159e34e1f31be2f1a064ed4bb8fb5b33bef882498fad",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/04_mountain_pullback_L2/proxy_conditioned.mp4",
+    "preview": "assets/curated/be69f906567abffe3d7f.mp4"
+  },
+  {
+    "sample_id": "native_I2C_case0030_seedance2_5",
+    "sha256": "e754fe1e34ee716afcec9aa6dc9c62c731684af6db9a82e373b69b70a4d2cf10",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/08_latin_dance_L3/native.mp4",
+    "preview": "assets/curated/e754fe1e34ee716afcec.mp4"
+  },
+  {
+    "sample_id": "iv_00489",
+    "sha256": "5521fbfafa7d860bb88e136dcb56b02a404d6be5a77663468f3edf6820343660",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/08_latin_dance_L3/proxy.mp4",
+    "preview": "assets/curated/5521fbfafa7d860bb88e.mp4"
+  },
+  {
+    "sample_id": "iv_00489",
+    "sha256": "1545cd127daecc028439ec317af509a2d5da7fe37057b57603971c25063fc754",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/08_latin_dance_L3/proxy_conditioned.mp4",
+    "preview": "assets/curated/1545cd127daecc028439.mp4"
+  },
+  {
+    "sample_id": "native_T2C_scene-case0013_seedance2_5",
+    "sha256": "b1b0b226d67826d0bdcf1ef4b87b44cbd927b70c59367516ff3aa579bb10f59a",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/11_food_volcano_adventure_L1/native.mp4",
+    "preview": "assets/curated/b1b0b226d67826d0bdcf.mp4"
+  },
+  {
+    "sample_id": "iv_02113",
+    "sha256": "e5696061fc58744f652d31099d2c76c562f30b95e64bdf75c93ca06214d5f7f1",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/11_food_volcano_adventure_L1/proxy.mp4",
+    "preview": "assets/curated/e5696061fc58744f652d.mp4"
+  },
+  {
+    "sample_id": "iv_02113",
+    "sha256": "3167f16501a54c3ac97fd46bbebc589f0896c07028247553a88e9b1885bcd9fc",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/11_food_volcano_adventure_L1/proxy_conditioned.mp4",
+    "preview": "assets/curated/3167f16501a54c3ac97f.mp4"
+  },
+  {
+    "sample_id": "native_v2c_b200_ad_038_seedance2_5",
+    "sha256": "c47ee2e12e7acfdeb247b20d5fb946fe083344913fb06c98146461efec00d9fc",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/12_suv_and_trailer_L3/native.mp4",
+    "preview": "assets/curated/c47ee2e12e7acfdeb247.mp4"
+  },
+  {
+    "sample_id": "iv_03465",
+    "sha256": "f15385a31bcea7bda0026fbce44f924fc594537a35a4832d1b22994ce2b3e278",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/12_suv_and_trailer_L3/proxy.mp4",
+    "preview": "assets/curated/f15385a31bcea7bda002.mp4"
+  },
+  {
+    "sample_id": "iv_03465",
+    "sha256": "05dd15f87a9de2d1a74b574622428f786ef8b8b62987b798fe44c71b66d86289",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/02_degraded/12_suv_and_trailer_L3/proxy_conditioned.mp4",
+    "preview": "assets/curated/05dd15f87a9de2d1a74b.mp4"
+  },
+  {
+    "sample_id": "native_T2C_scene-case0037_seedance2_5",
+    "sha256": "447a3a10dbcfe1242a71fb41664ce175fc5fac7484c7b44cf645544c5508216c",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/02_surreal_campus_tracking_shot_opus55/native.mp4",
+    "preview": "assets/curated/447a3a10dbcfe1242a71.mp4"
+  },
+  {
+    "sample_id": "iv_02797",
+    "sha256": "5a69e56cc3dbc54d39aa6fb86847dc3db68329a9cec8a65b468f4ed93ef2295e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/02_surreal_campus_tracking_shot_opus55/proxy.mp4",
+    "preview": "assets/curated/5a69e56cc3dbc54d39aa.mp4"
+  },
+  {
+    "sample_id": "iv_02797",
+    "sha256": "af99f2040b6845d4212d42976575a399bd2198869ef11ac2f697a058ed6b5d7e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/02_surreal_campus_tracking_shot_opus55/proxy_conditioned.mp4",
+    "preview": "assets/curated/af99f2040b6845d4212d.mp4"
+  },
+  {
+    "sample_id": "native_I2C_case0062_seedance2_5",
+    "sha256": "a8e0a6400e0bad89e22485b029be853b46ae2db14c0b37803ae10488cc45bdb0",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/03_desktop_engine_orbit_opus55/native.mp4",
+    "preview": "assets/curated/a8e0a6400e0bad89e224.mp4"
+  },
+  {
+    "sample_id": "iv_01261",
+    "sha256": "912bbae3d57c63cc029e1fef2233700868f56b68044adec73f72521fa0304637",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/03_desktop_engine_orbit_opus55/proxy.mp4",
+    "preview": "assets/curated/912bbae3d57c63cc029e.mp4"
+  },
+  {
+    "sample_id": "iv_01261",
+    "sha256": "95b1c82fb6a23f72f207e6cebe15a07dd483ba8730172b86c02b0eb1c344435b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/03_desktop_engine_orbit_opus55/proxy_conditioned.mp4",
+    "preview": "assets/curated/95b1c82fb6a23f72f207.mp4"
+  },
+  {
+    "sample_id": "native_T2C_scene-case0031_seedance2_5",
+    "sha256": "3a8c2a6ebb68add6e0d9ec8b910e2c46154f00a22b878bdad6266c42eb1c8788",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/04_mall_rider_qwen38max/native.mp4",
+    "preview": "assets/curated/3a8c2a6ebb68add6e0d9.mp4"
+  },
+  {
+    "sample_id": "iv_02617",
+    "sha256": "05465462eb7aeda7034bf75e95bab4e8c831cc7e854d1c6c12692a794c2d3787",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/04_mall_rider_qwen38max/proxy.mp4",
+    "preview": "assets/curated/05465462eb7aeda7034b.mp4"
+  },
+  {
+    "sample_id": "iv_02617",
+    "sha256": "972ce4c86731ece7600331c4a61558cf22511af19c5da5d8411c6b54ef99a074",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/04_native_vs_proxy/03_l1_candidates/04_mall_rider_qwen38max/proxy_conditioned.mp4",
+    "preview": "assets/curated/972ce4c86731ece76003.mp4"
+  },
+  {
+    "sample_id": "iv_04609",
+    "sha256": "cdc6f7ef48c3fc701cee2c8f781b111ac561a16d04f9a681f7855e1c6a4b04ae",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/cdc6f7ef48c3fc701cee.mp4"
+  },
+  {
+    "sample_id": "iv_04609",
+    "sha256": "6fa1b525eec14596160a5947923821c413f6dc8dd76c33b12af1881f68394f85",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/6fa1b525eec14596160a.mp4"
+  },
+  {
+    "sample_id": "iv_04621",
+    "sha256": "324cd346499b321034ff54cac070a7c1c3b221679635c4727c10674834f6ddd4",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/324cd346499b321034ff.mp4"
+  },
+  {
+    "sample_id": "iv_04621",
+    "sha256": "924b48d6d0816ce449ebeaaf45d6bcd55aee8578bdc196570ca35c4908730590",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/924b48d6d0816ce449eb.mp4"
+  },
+  {
+    "sample_id": "iv_04681",
+    "sha256": "234ace135f254cb43998198e376219ad82dddf4ddeaa44dd681f654f9898c609",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/234ace135f254cb43998.mp4"
+  },
+  {
+    "sample_id": "iv_04681",
+    "sha256": "78e08dfba54369b3e44895044d78dac0db7d9bdf5e8cfd54891b871324fe463e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/78e08dfba54369b3e448.mp4"
+  },
+  {
+    "sample_id": "iv_04657",
+    "sha256": "e5ab21b422ebeaf4658067144495252ca5dc761b736b7fbdaaa9f7b3b8daeb4f",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/e5ab21b422ebeaf46580.mp4"
+  },
+  {
+    "sample_id": "iv_04657",
+    "sha256": "f20ae9264b7200c9da8176292fac91c0998e695e4d5a091668671a7014ebfa78",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/f20ae9264b7200c9da81.mp4"
+  },
+  {
+    "sample_id": "iv_04693",
+    "sha256": "bc6a299091f56df355f61c1b189df157018d097fbeb665ebc106222be83120c1",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/bc6a299091f56df355f6.mp4"
+  },
+  {
+    "sample_id": "iv_04693",
+    "sha256": "5536db4168e94742fdf5f3be2639b3ab169bae9e104e007bcbaba7883112bbc6",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/5536db4168e94742fdf5.mp4"
+  },
+  {
+    "sample_id": "iv_04645",
+    "sha256": "d3e6c8d897ee4b5b44b1a55b57feee665948895f893d2021a84c0b7a04cfb31b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/d3e6c8d897ee4b5b44b1.mp4"
+  },
+  {
+    "sample_id": "iv_04645",
+    "sha256": "109b44a622a7c4eadfe8c990627643c6e4c5fdcb20d29c10fa1cec91c22cee6d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/109b44a622a7c4eadfe8.mp4"
+  },
+  {
+    "sample_id": "iv_04633",
+    "sha256": "3e544ac43432fb759532453b3c23216e0ffbc2f17fe80234d6b61dedbc513f8f",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/3e544ac43432fb759532.mp4"
+  },
+  {
+    "sample_id": "iv_04633",
+    "sha256": "b06958644c13c67f9378dcc9dac75886e9d6d4f6d3c7022e2d796d2d4d727787",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/b06958644c13c67f9378.mp4"
+  },
+  {
+    "sample_id": "iv_04669",
+    "sha256": "fd2767cf6f555c3f6b3cf31d2537ae011800866ccf9c6ff8783153c8c9a03af5",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/fd2767cf6f555c3f6b3c.mp4"
+  },
+  {
+    "sample_id": "iv_04669",
+    "sha256": "bcafd223405105c88093a6378be4023719cb64905bca1b03783d8b6b100f6032",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/01_instrument_top_dance/L1/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/bcafd223405105c88093.mp4"
+  },
+  {
+    "sample_id": "iv_01733",
+    "sha256": "ef9be3a95233db294c381ef5be0f7cc20af1a05fc83281bf09faa248861cbba3",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/ef9be3a95233db294c38.mp4"
+  },
+  {
+    "sample_id": "iv_01733",
+    "sha256": "92df7fd300feeca0061d9525966b6257974bbe1f0f1e7887d008f669fafdefdf",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/92df7fd300feeca0061d.mp4"
+  },
+  {
+    "sample_id": "iv_01745",
+    "sha256": "6a14833ab081bae3a217105d8026d1aa2da18790ae9cb41e781e9f176851786e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/6a14833ab081bae3a217.mp4"
+  },
+  {
+    "sample_id": "iv_01745",
+    "sha256": "5c72db19905ab5feb793b829218b33be606fd6e0ac3553c688e4455463084ece",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/5c72db19905ab5feb793.mp4"
+  },
+  {
+    "sample_id": "iv_01805",
+    "sha256": "2d21265f9eaa71475cd0ad2acfe5aaff8c8f2d878f91774b44b7c2b2b7899f95",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/2d21265f9eaa71475cd0.mp4"
+  },
+  {
+    "sample_id": "iv_01805",
+    "sha256": "3a6bcd35bc87322af93eaf88f17c1d0fae6fa23740d6993dced607f4e488eac6",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/3a6bcd35bc87322af93e.mp4"
+  },
+  {
+    "sample_id": "iv_01781",
+    "sha256": "283ed90025dac7e4e931605dfb487806f68a9055b0ba1d08b5e445c0cea1740f",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/283ed90025dac7e4e931.mp4"
+  },
+  {
+    "sample_id": "iv_01781",
+    "sha256": "82ccc38053b411d09109945b32086a8e38d18e98c059da427683b410083a99f1",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/82ccc38053b411d09109.mp4"
+  },
+  {
+    "sample_id": "iv_01817",
+    "sha256": "6c26fb07f9b62ee5135de985dc6e7638d32dc6a3e98a9c653e6798ca231b1406",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/6c26fb07f9b62ee5135d.mp4"
+  },
+  {
+    "sample_id": "iv_01817",
+    "sha256": "f2100112e1bf7352882916999be13193954fa676779ec1a3768ce715680aabbb",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/f2100112e1bf73528829.mp4"
+  },
+  {
+    "sample_id": "iv_01769",
+    "sha256": "386ad3e248f717b6f43d535a044b3b8cd4611e73a81c63872583ee477265c9c8",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/386ad3e248f717b6f43d.mp4"
+  },
+  {
+    "sample_id": "iv_01769",
+    "sha256": "b427a182d77b37c1af47bbd345a54c0a2cf3c063a49624fb003d6ac95058e0b9",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/b427a182d77b37c1af47.mp4"
+  },
+  {
+    "sample_id": "iv_01757",
+    "sha256": "8cbf77d787955ccf904cd3612ac6826fcea4080469b510d08d04d01d10b2c292",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/8cbf77d787955ccf904c.mp4"
+  },
+  {
+    "sample_id": "iv_01757",
+    "sha256": "3d4eedfa90cb459ef84b546c2fea0eca969e694db76d8b4306582a9997390698",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/3d4eedfa90cb459ef84b.mp4"
+  },
+  {
+    "sample_id": "iv_01793",
+    "sha256": "82ff4eccbbcbfda774eb26fb0fec66cf90af39aa74131c1fd248f7f1cba3775e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/82ff4eccbbcbfda774eb.mp4"
+  },
+  {
+    "sample_id": "iv_01793",
+    "sha256": "133d0db542d80357b5320cb73c874f8ad3f0f4df4e88555bec86aac7b71a2b17",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/02_basketball_freestyle/L2/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/133d0db542d80357b532.mp4"
+  },
+  {
+    "sample_id": "iv_01925",
+    "sha256": "7b73b83db7e6e2f934eb2d1654862c5c0efd33f674da45c264d5503a442fdc97",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/7b73b83db7e6e2f934eb.mp4"
+  },
+  {
+    "sample_id": "iv_01925",
+    "sha256": "74f9a502d50358023cff78c87c0272986d179f9536c0e26bf8f102b5bff5eea2",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/74f9a502d50358023cff.mp4"
+  },
+  {
+    "sample_id": "iv_01937",
+    "sha256": "e8b9c405cf8582e4699c1aa39eab948b2dd7175e32d842b20c4f5103842bc6d3",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/e8b9c405cf8582e4699c.mp4"
+  },
+  {
+    "sample_id": "iv_01937",
+    "sha256": "f77428d3a2ea99033db3e65b10b0d2adec01ccaefd49a43d1327ef0afdd94196",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/f77428d3a2ea99033db3.mp4"
+  },
+  {
+    "sample_id": "iv_01997",
+    "sha256": "0b090d3fde93e690e3ee177fab3e7cb88b84ff8898fa43d606b9d8e16c6244ff",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/0b090d3fde93e690e3ee.mp4"
+  },
+  {
+    "sample_id": "iv_01997",
+    "sha256": "917ff5a6adcbc8e3d4ad5c494b0252bc90db1908a42cfbf4676508f3a733c49b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/917ff5a6adcbc8e3d4ad.mp4"
+  },
+  {
+    "sample_id": "iv_01973",
+    "sha256": "ce65e85736e0c3be5e186adc60384bff009fb2ac4ee11fa5e1871a60b09e4993",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/ce65e85736e0c3be5e18.mp4"
+  },
+  {
+    "sample_id": "iv_01973",
+    "sha256": "93abc44ed9ee9bf873b04a6817530dc03583ed41c501e599e47e2ad34bfd2002",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/93abc44ed9ee9bf873b0.mp4"
+  },
+  {
+    "sample_id": "iv_02009",
+    "sha256": "c447ed1495d1e8a9b8f2a3d5bbc4b83be680542639e8c7056465a4b48ae0b30d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/c447ed1495d1e8a9b8f2.mp4"
+  },
+  {
+    "sample_id": "iv_02009",
+    "sha256": "560174483ecd3012f797d027e62a0abe9968ffd95ba9eb8e0d1118ef956d198c",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/560174483ecd3012f797.mp4"
+  },
+  {
+    "sample_id": "iv_01961",
+    "sha256": "6477ed64b9cd7126fd70ee7bf8c55e4c6df7ea51e23537175d47c9d69f4aaca5",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/6477ed64b9cd7126fd70.mp4"
+  },
+  {
+    "sample_id": "iv_01961",
+    "sha256": "a7bf40fdcbe607779a3ba32e326cdc1028495c4a7cc8ed711573c26b70754fdb",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/a7bf40fdcbe607779a3b.mp4"
+  },
+  {
+    "sample_id": "iv_01949",
+    "sha256": "faa001e63d83237aaf781e62dda29680a9074bdcbb931d93014aebd6436483b9",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/faa001e63d83237aaf78.mp4"
+  },
+  {
+    "sample_id": "iv_01949",
+    "sha256": "4dcf6fbc7e0d06e268b2a03f92f38ba398a7e3cad2de57b4e6e2cbc067ac5a24",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/4dcf6fbc7e0d06e268b2.mp4"
+  },
+  {
+    "sample_id": "iv_01985",
+    "sha256": "e6acb36912fcbda425bc7f185497bd2669181ee8584676a7628ff630aecff804",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/e6acb36912fcbda425bc.mp4"
+  },
+  {
+    "sample_id": "iv_01985",
+    "sha256": "840856d08c7508e6af3370e813c118a2a1a743a45d2a8e206456cfc29fcb72f9",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/03_stage_combat/L2/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/840856d08c7508e6af33.mp4"
+  },
+  {
+    "sample_id": "iv_04225",
+    "sha256": "6f2df9b79fe97612420b10bfb81e1fc11255614cb2ad6dc36d8f091f8cad3d18",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/6f2df9b79fe97612420b.mp4"
+  },
+  {
+    "sample_id": "iv_04225",
+    "sha256": "418790bb29a7ba178fcef745a8e957df414d7ea89b590b8aaf3edbf15feebf58",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/418790bb29a7ba178fce.mp4"
+  },
+  {
+    "sample_id": "iv_04237",
+    "sha256": "f3214a3732c8eca3536ef0d3abcb72e63237114ea081031d8065f617673e7609",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/f3214a3732c8eca3536e.mp4"
+  },
+  {
+    "sample_id": "iv_04237",
+    "sha256": "7a6b499d60c67ff3cbe3a32eed958fd3f2a40e0a48180dfff4f053cf26608236",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/7a6b499d60c67ff3cbe3.mp4"
+  },
+  {
+    "sample_id": "iv_04297",
+    "sha256": "8e743539e3da0f974a7ce09ccdd27b1f283e8e090cfb1691269e5c4aba1d43a2",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/8e743539e3da0f974a7c.mp4"
+  },
+  {
+    "sample_id": "iv_04297",
+    "sha256": "f4df6750cf92ba03880c144240e0dcedd26d21ec16640ad5247052c40f526331",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/f4df6750cf92ba03880c.mp4"
+  },
+  {
+    "sample_id": "iv_04273",
+    "sha256": "a73964aa35df9fa946b55eee76919617c88fadd354c3743be286e59551cd3338",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/a73964aa35df9fa946b5.mp4"
+  },
+  {
+    "sample_id": "iv_04273",
+    "sha256": "2129d696b76e3982a387a1af781a2321264bc9a46e78b21d88b8c840488873f9",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/2129d696b76e3982a387.mp4"
+  },
+  {
+    "sample_id": "iv_04309",
+    "sha256": "4d0685f44027c578876a13a412cf197fc3b47d10e5fa7e7f3438bc6c8a9d16a7",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/4d0685f44027c578876a.mp4"
+  },
+  {
+    "sample_id": "iv_04309",
+    "sha256": "4b5409cd43e5601163ae6c4452cec86c8ad1ef8573b3e2c79e12b7d5125ac6b1",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/4b5409cd43e5601163ae.mp4"
+  },
+  {
+    "sample_id": "iv_04261",
+    "sha256": "88aa6137c261025b6c8065d97cc621298ca625d8290bbe42ba79948cf593d89b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/88aa6137c261025b6c80.mp4"
+  },
+  {
+    "sample_id": "iv_04261",
+    "sha256": "304e2cd1cec8c1a4e4b38b57f8742f44ee69a00f15a9cf9528d21867f91a449b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/304e2cd1cec8c1a4e4b3.mp4"
+  },
+  {
+    "sample_id": "iv_04249",
+    "sha256": "2889b68d4ebdd419035cc5025cee276663bf3cd3e703bc0a2b37feaa0c76c3f8",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/2889b68d4ebdd419035c.mp4"
+  },
+  {
+    "sample_id": "iv_04249",
+    "sha256": "db98c4c6d49350fd0f649b8daf8dd98c686807ac4a203f8d8e390f138be6dce0",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/db98c4c6d49350fd0f64.mp4"
+  },
+  {
+    "sample_id": "iv_04285",
+    "sha256": "505f35d51d3aa3ee007996187abc00bb19799882cd89f1105537782310a720dc",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/505f35d51d3aa3ee0079.mp4"
+  },
+  {
+    "sample_id": "iv_04285",
+    "sha256": "3a5f62f925f834512874f36eef20474ea234a9ec956e807111cb08c25505d8e7",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/04_industrial_fpv_flight/L1/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/3a5f62f925f834512874.mp4"
+  },
+  {
+    "sample_id": "iv_00297",
+    "sha256": "abb0e9c3a9e7dc1262af9a87f61e7f44e5005a6910d9dfb0f7f3ecd00a9ba83e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/abb0e9c3a9e7dc1262af.mp4"
+  },
+  {
+    "sample_id": "iv_00297",
+    "sha256": "c2e30a4a92b9773b64a2e21c03b2bd822e6fc82b0093351b22e48dcf015b2f75",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/c2e30a4a92b9773b64a2.mp4"
+  },
+  {
+    "sample_id": "iv_00309",
+    "sha256": "68d752afbeb3ec7abd9a3b59fac51ae8b9d51acbba77cff0d0bef5496731adf5",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/68d752afbeb3ec7abd9a.mp4"
+  },
+  {
+    "sample_id": "iv_00309",
+    "sha256": "8a382262339ab004ca9f60fad75123f6ad07ef5eca13c184abaddb1e4d4d6820",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/8a382262339ab004ca9f.mp4"
+  },
+  {
+    "sample_id": "iv_00369",
+    "sha256": "c0cc31c283da723627e1ab07c056bea743f6b4c7da79d371e5abf68da928d9a8",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/c0cc31c283da723627e1.mp4"
+  },
+  {
+    "sample_id": "iv_00369",
+    "sha256": "bbfe2744d07b3191d9aa523e1f396ed223f62e3a143274d1397bd744a155c0c9",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/bbfe2744d07b3191d9aa.mp4"
+  },
+  {
+    "sample_id": "iv_00345",
+    "sha256": "d677dcad033c7b52c421dbaab7a16df8149c813a1bcb718cf38f0fed07a346e8",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/d677dcad033c7b52c421.mp4"
+  },
+  {
+    "sample_id": "iv_00345",
+    "sha256": "42b003d147ed05bb05688647fb85cce73fd8a404a12baa3dc20e8857b3b6c5c0",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/42b003d147ed05bb0568.mp4"
+  },
+  {
+    "sample_id": "iv_00381",
+    "sha256": "523541516cf1ba31ab2588bcb7f7554bf154a1e2b08c35257fd5103b95d8db17",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/523541516cf1ba31ab25.mp4"
+  },
+  {
+    "sample_id": "iv_00381",
+    "sha256": "99f20546c825972e47e000a7f1ff0c01b93b6c01a60b061955c5f8f98d97e0de",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/99f20546c825972e47e0.mp4"
+  },
+  {
+    "sample_id": "iv_00333",
+    "sha256": "559406d8c87c8b5231ab67d7edf44588766a1c4a84782195480c4ffb0f4e7bc7",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/559406d8c87c8b5231ab.mp4"
+  },
+  {
+    "sample_id": "iv_00333",
+    "sha256": "4e2ce00e18a8418aded126999a101e7db44a0f1883bc27924aea9007d38aaf6d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/4e2ce00e18a8418aded1.mp4"
+  },
+  {
+    "sample_id": "iv_00321",
+    "sha256": "7a3ac6fd88ae447a8dfab68f6a235989c0b02e7ebb5efeecf17cbf2badbc7fb7",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/7a3ac6fd88ae447a8dfa.mp4"
+  },
+  {
+    "sample_id": "iv_00321",
+    "sha256": "b7314133452cb993590f3f968b8574915180c914939c57559f8ea8cf6efa67a9",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/b7314133452cb993590f.mp4"
+  },
+  {
+    "sample_id": "iv_00357",
+    "sha256": "b16e12c49c78ac8a4c2a6f68dd5d09d908fff5cfb0527b10350456152543e2f8",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/b16e12c49c78ac8a4c2a.mp4"
+  },
+  {
+    "sample_id": "iv_00357",
+    "sha256": "944078febf71a8d3683a305f372c8dc101a8e4b375f8f61e78e0bba8f476e2c2",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/05_ruby_ring/L3/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/944078febf71a8d3683a.mp4"
+  },
+  {
+    "sample_id": "iv_03749",
+    "sha256": "fb5c71d1d9109aa53cf86cd4cf241e6fcb1aacd4770940ca65ff6c92b9e581aa",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/fb5c71d1d9109aa53cf8.mp4"
+  },
+  {
+    "sample_id": "iv_03749",
+    "sha256": "8c6378c4772937d6a7cafef5fcf73e5e2e8a57f14653bc6be62cc74b3eb383ca",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/8c6378c4772937d6a7ca.mp4"
+  },
+  {
+    "sample_id": "iv_03761",
+    "sha256": "c227dda67e62d7eff7890164f4e8a2b7cec4fa5134a4d64a6718c75979989652",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/c227dda67e62d7eff789.mp4"
+  },
+  {
+    "sample_id": "iv_03761",
+    "sha256": "a9e36dfaffc292f1ad70889e5bdbafd24fe6414ca872aa390541c0a5bd5d8e13",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/a9e36dfaffc292f1ad70.mp4"
+  },
+  {
+    "sample_id": "iv_03821",
+    "sha256": "bfd1d5c58eafea57b240eded1722ef12ac9407a70838f637997c47daca233242",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/bfd1d5c58eafea57b240.mp4"
+  },
+  {
+    "sample_id": "iv_03821",
+    "sha256": "a35f112ff2bb4c202addc87d9de3f210ba34087d6deab4d6673ed66be1a899aa",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/a35f112ff2bb4c202add.mp4"
+  },
+  {
+    "sample_id": "iv_03797",
+    "sha256": "e836d1e65ee88f0ce0069ce1a479cdead0d7bc4534c6daaab18763a306e44d27",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/e836d1e65ee88f0ce006.mp4"
+  },
+  {
+    "sample_id": "iv_03797",
+    "sha256": "53897b80695fb9185e63c75c63274c800338cb6b45b3c5073694cc840d40516f",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/53897b80695fb9185e63.mp4"
+  },
+  {
+    "sample_id": "iv_03833",
+    "sha256": "24c9bc61fefac55fe95709020ba61b7c271a95ffd48ac69ab98efbfa90b96227",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/24c9bc61fefac55fe957.mp4"
+  },
+  {
+    "sample_id": "iv_03833",
+    "sha256": "ac4fe5ea14b7736af958847a30f2d6a55e632026114616dd77912f3ceb096f73",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/ac4fe5ea14b7736af958.mp4"
+  },
+  {
+    "sample_id": "iv_03785",
+    "sha256": "4e7347bbb9ac6bc1c88457d5bc9a742f6c8c2874a134db4786252815085363c4",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/4e7347bbb9ac6bc1c884.mp4"
+  },
+  {
+    "sample_id": "iv_03785",
+    "sha256": "a95f90ff4e9c4fe1e906785b43433851c594c9154621b47425b02793ef0c57e8",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/a95f90ff4e9c4fe1e906.mp4"
+  },
+  {
+    "sample_id": "iv_03773",
+    "sha256": "8b25cdb4391dcda20bc1036093a76cd5f4e9787279918846cab25ea4249236c1",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/8b25cdb4391dcda20bc1.mp4"
+  },
+  {
+    "sample_id": "iv_03773",
+    "sha256": "c0245340d0935360a5517f1a2dd7d2cfaf33d6e3f422bbc5e49ec213c44dab82",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/c0245340d0935360a551.mp4"
+  },
+  {
+    "sample_id": "iv_03809",
+    "sha256": "4038a94a8ac4e199d3794462df574f356ba51b2313e34372f865700702a37eae",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/4038a94a8ac4e199d379.mp4"
+  },
+  {
+    "sample_id": "iv_03809",
+    "sha256": "4146b79b820a771617332a355433c041eda8caa0d0ce03ac133eaa29ca99a764",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/06_suv_advertisement/L2/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/4146b79b820a77161733.mp4"
+  },
+  {
+    "sample_id": "iv_01349",
+    "sha256": "fd51b80d8ef8a9e7e37084528fd90f07931ffd89606e22904a6539248718da50",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/fd51b80d8ef8a9e7e370.mp4"
+  },
+  {
+    "sample_id": "iv_01349",
+    "sha256": "adbd594bb35c9ad5e07f554d0a8f382d86ffd6dcb45fba5fb54807b47ae16a21",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/adbd594bb35c9ad5e07f.mp4"
+  },
+  {
+    "sample_id": "iv_01361",
+    "sha256": "37cbbeb4694ec402f8901994a534f874138f51485ef714f90852b7c69df8fa28",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/37cbbeb4694ec402f890.mp4"
+  },
+  {
+    "sample_id": "iv_01361",
+    "sha256": "8a50102334bf1affacff56029caa9b9fb7cb3771200cec63c9dffdbff51306c2",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/8a50102334bf1affacff.mp4"
+  },
+  {
+    "sample_id": "iv_01421",
+    "sha256": "cf4b5f21bf565e28e2d5c1af9fc71ed607228631ba4d582dd0a93fbaf59a24f7",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/cf4b5f21bf565e28e2d5.mp4"
+  },
+  {
+    "sample_id": "iv_01421",
+    "sha256": "a524a700eb216a9eb4181fb4df36f1653af9d6f6d8f715f29ad82c89f91917f3",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/a524a700eb216a9eb418.mp4"
+  },
+  {
+    "sample_id": "iv_01397",
+    "sha256": "f7120b2200c64c59d59a0534a5fed02c6ecebba79cd527346683379034822999",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/f7120b2200c64c59d59a.mp4"
+  },
+  {
+    "sample_id": "iv_01397",
+    "sha256": "7c5a44e4a6dcbcc01b2bcb5eb6dd2a336226891c8ddefb15da127fee8007755b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/7c5a44e4a6dcbcc01b2b.mp4"
+  },
+  {
+    "sample_id": "iv_01433",
+    "sha256": "f33508377db015ee057b8b0011c1263d2f0ef5284fb5e93f7f9efacc20292ffb",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/f33508377db015ee057b.mp4"
+  },
+  {
+    "sample_id": "iv_01433",
+    "sha256": "ca3795b2526f3de3730838cf96fbad2161a18f44a6654ae138f1399f3444aabc",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/ca3795b2526f3de37308.mp4"
+  },
+  {
+    "sample_id": "iv_01385",
+    "sha256": "2b39f0842782351763ebeba41b6975e6f9856ca125d370c0bc67240bcd9918ec",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/2b39f0842782351763eb.mp4"
+  },
+  {
+    "sample_id": "iv_01385",
+    "sha256": "68ec8922d22bca22c1d15d3665e77ba99b3bd9cf81ef3bfea2982715d4239c8e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/68ec8922d22bca22c1d1.mp4"
+  },
+  {
+    "sample_id": "iv_01373",
+    "sha256": "86a5bc5b9cf270683bbe1a00b626e682bde3844d4b33deb57b89c33469566fab",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/86a5bc5b9cf270683bbe.mp4"
+  },
+  {
+    "sample_id": "iv_01373",
+    "sha256": "7553b344f83142ad5a4290a9920aa114e5be151c90831afa2941f6cea6741052",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/7553b344f83142ad5a42.mp4"
+  },
+  {
+    "sample_id": "iv_01409",
+    "sha256": "0084d1634d61961870b06f087f78b394aabd101cc7e91c7d5c552ec9c5ccaf71",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/0084d1634d61961870b0.mp4"
+  },
+  {
+    "sample_id": "iv_01409",
+    "sha256": "5baec830805d72cd5afa9498f9a9fd7dcfe6d40b56c006335e5954ed488ed651",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/07_rainy_highway/L2/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/5baec830805d72cd5afa.mp4"
+  },
+  {
+    "sample_id": "iv_02209",
+    "sha256": "88ab33e7842bd181537dd5e9217f40dbfab78ba1bd11eb133cea875017203301",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/88ab33e7842bd181537d.mp4"
+  },
+  {
+    "sample_id": "iv_02209",
+    "sha256": "68421a06952df5dc75f7ac184cec7e3aea4d4ac3801907fb9746e236580c6ecc",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/68421a06952df5dc75f7.mp4"
+  },
+  {
+    "sample_id": "iv_02221",
+    "sha256": "d89d39a067b00c6d73606ac3ce3eeafb54099892abcb2ea8229114b5e14e726b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/d89d39a067b00c6d7360.mp4"
+  },
+  {
+    "sample_id": "iv_02221",
+    "sha256": "c68bb8ed7febd74f45ac0e0110d5a4d6ba840e0b898a2801c66e5ac6e93d1c8e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/c68bb8ed7febd74f45ac.mp4"
+  },
+  {
+    "sample_id": "iv_02281",
+    "sha256": "b6f54fea4113d1450931331c174cd4f59310d98388c757ec9610cc16aff3ac6c",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/b6f54fea4113d1450931.mp4"
+  },
+  {
+    "sample_id": "iv_02281",
+    "sha256": "6d2173d343d12d4e9a9ccfd505a47a259a5481e8f1f88d489b484a7b5611c174",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/6d2173d343d12d4e9a9c.mp4"
+  },
+  {
+    "sample_id": "iv_02257",
+    "sha256": "89780cd7f401dd8fe7b7f4517e26cb0b7789cd3c7be9d97a68bbc4a4a7d5ef9f",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/89780cd7f401dd8fe7b7.mp4"
+  },
+  {
+    "sample_id": "iv_02257",
+    "sha256": "88298a8d0f2d84d27ecc2a7360c6479fcb093ca05a3417c5fac3cfe546eb6008",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/88298a8d0f2d84d27ecc.mp4"
+  },
+  {
+    "sample_id": "iv_02293",
+    "sha256": "649614896a0a9f45deea7c1d7a9f35e6ccee9cb8d8fe9d7f9543a5723e373668",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/649614896a0a9f45deea.mp4"
+  },
+  {
+    "sample_id": "iv_02293",
+    "sha256": "801b0480af3efbe2e4d9c5fe082db0ee92407e84a439073ae38c50dbdabdf2a2",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/801b0480af3efbe2e4d9.mp4"
+  },
+  {
+    "sample_id": "iv_02245",
+    "sha256": "ea33c842b77cd81ac48c9f28fbbd81426f2ab66dc90ac8af2686b637d8fb937d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/ea33c842b77cd81ac48c.mp4"
+  },
+  {
+    "sample_id": "iv_02245",
+    "sha256": "f6f46e9b2e422fa7d48d4a407ee5b1275d4ffcfb2055120a3eb44aca783385bc",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/f6f46e9b2e422fa7d48d.mp4"
+  },
+  {
+    "sample_id": "iv_02233",
+    "sha256": "37984db42b98935bdc162dcb6e1737a44ef0178cbe54e525be1805d86e625b28",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/37984db42b98935bdc16.mp4"
+  },
+  {
+    "sample_id": "iv_02233",
+    "sha256": "bd4fd0ed979be7412e6454954bfc3d1e02dfe262baa1147089c5fa3737e7437b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/bd4fd0ed979be7412e64.mp4"
+  },
+  {
+    "sample_id": "iv_02269",
+    "sha256": "1c72adaf3db23e20bf20b2b601435a25b592aa5030451a3c83664b11e203b259",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/1c72adaf3db23e20bf20.mp4"
+  },
+  {
+    "sample_id": "iv_02269",
+    "sha256": "611051995acbb2ab9986d283ea653a12a6ee91e4f82486db40e9bc6d92f696fb",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/08_warehouse_chain_reaction/L1/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/611051995acbb2ab9986.mp4"
+  },
+  {
+    "sample_id": "iv_02885",
+    "sha256": "5785ae2ad603f85e373061e3a7adc1126beb39cbcb1a2b68dc8db3942959a181",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/gpt_6_astra/proxy.mp4",
+    "preview": "assets/curated/5785ae2ad603f85e3730.mp4"
+  },
+  {
+    "sample_id": "iv_02885",
+    "sha256": "7ea74a4b67ff1458387c9afda0483e929b27e262ab92548f8ef6be56abd31acc",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/gpt_6_astra/generated.mp4",
+    "preview": "assets/curated/7ea74a4b67ff1458387c.mp4"
+  },
+  {
+    "sample_id": "iv_02897",
+    "sha256": "f6a438fdeb5ad6f4dcdbd5ae94265b818fd8f5072855e91426dd7d7131ce8748",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/claude_opus_5_5/proxy.mp4",
+    "preview": "assets/curated/f6a438fdeb5ad6f4dcdb.mp4"
+  },
+  {
+    "sample_id": "iv_02897",
+    "sha256": "b528cc6c491a0794f97d6d4058000b437645936fd6c616d6e1df233ab5a24164",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/claude_opus_5_5/generated.mp4",
+    "preview": "assets/curated/b528cc6c491a0794f97d.mp4"
+  },
+  {
+    "sample_id": "iv_02957",
+    "sha256": "4013e63c2a17e958ae32f24dce50f5c7a3ca1b24fe2bea8c38d0e8c5fc23bc31",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/gpt_6_1_sol/proxy.mp4",
+    "preview": "assets/curated/4013e63c2a17e958ae32.mp4"
+  },
+  {
+    "sample_id": "iv_02957",
+    "sha256": "1d8a1eb9a2235f5055d57248cecee790f147c696cc63374505a4a69f413e790e",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/gpt_6_1_sol/generated.mp4",
+    "preview": "assets/curated/1d8a1eb9a2235f5055d5.mp4"
+  },
+  {
+    "sample_id": "iv_02933",
+    "sha256": "aa05b0a846cbfc9a881f940013de165f38d1bf4b036a6145c4b052b0eb1bf401",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/gemini_4_argon/proxy.mp4",
+    "preview": "assets/curated/aa05b0a846cbfc9a881f.mp4"
+  },
+  {
+    "sample_id": "iv_02933",
+    "sha256": "5656a38a578fb634e6fdedcf39e3f36c27c867184db79677aea7f6c304c4847a",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/gemini_4_argon/generated.mp4",
+    "preview": "assets/curated/5656a38a578fb634e6fd.mp4"
+  },
+  {
+    "sample_id": "iv_02969",
+    "sha256": "dbf17381008088bfbf8d0639b550f464d998882c8afceaeaf670514ff25b47a2",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/kimi_k3_1_pro/proxy.mp4",
+    "preview": "assets/curated/dbf17381008088bfbf8d.mp4"
+  },
+  {
+    "sample_id": "iv_02969",
+    "sha256": "e682f424382df9253f9005a78800834fb6aa42dfc4864fb1c76c3f3998042860",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/kimi_k3_1_pro/generated.mp4",
+    "preview": "assets/curated/e682f424382df9253f90.mp4"
+  },
+  {
+    "sample_id": "iv_02921",
+    "sha256": "9f63967f61cadf74bbb1365ba0e8617cb400ee370e31c5282e01a50be46b39ca",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/deepseek_flash/proxy.mp4",
+    "preview": "assets/curated/9f63967f61cadf74bbb1.mp4"
+  },
+  {
+    "sample_id": "iv_02921",
+    "sha256": "6612ff66eab5011cccb56a9c9fec63912042d0b73e78b5aece3ceddd29f54255",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/deepseek_flash/generated.mp4",
+    "preview": "assets/curated/6612ff66eab5011cccb5.mp4"
+  },
+  {
+    "sample_id": "iv_02909",
+    "sha256": "041411419be9261bcd196468c346b38e11785e0cc90723b50bc758ab4de71c4b",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/qwen_3_8_max/proxy.mp4",
+    "preview": "assets/curated/041411419be9261bcd19.mp4"
+  },
+  {
+    "sample_id": "iv_02909",
+    "sha256": "1f6a86f7e57b3dd91375a595a05ccba668e58fe2aea242d5dfffc1f6ae96da5d",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/qwen_3_8_max/generated.mp4",
+    "preview": "assets/curated/1f6a86f7e57b3dd91375.mp4"
+  },
+  {
+    "sample_id": "iv_02945",
+    "sha256": "66c48e69829ef8a01462c5d55f52e7888b6fed99d6682c43772c5127bc976fca",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/glm_5_3_flash/proxy.mp4",
+    "preview": "assets/curated/66c48e69829ef8a01462.mp4"
+  },
+  {
+    "sample_id": "iv_02945",
+    "sha256": "df617a2c1a76b4af85c1f31ea69bf3c4462fcaf32848753f392fff02bd87b102",
+    "source": "/Users/shifengliu/Documents/Codex/2026-11-14/users-shifengliu-documents-tech-benchmark-tech-2/outputs/Previs2VideoBench_showcase_collection_20261119/E2E/02_code_agents/09_campus_celebration/L2/glm_5_3_flash/generated.mp4",
+    "preview": "assets/curated/df617a2c1a76b4af85c1.mp4"
+  }
+]

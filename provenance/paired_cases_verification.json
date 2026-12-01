@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-23",
+  "version": "cinema-14",
+  "unified_cases": 17,
+  "main_level_videos": 6,
+  "agent_cases": 9,
+  "agent_paired_videos": 16,
+  "native_cases": {
+    "improved": 11,
+    "degraded": 5
+  },
+  "checks": [
+    "JavaScript syntax passed",
+    "Forest chase Lens and L2 enlarge retain selected case, view and level",
+    "Native thumbnail selection and help/hurt groups update three videos",
+    "Agent thumbnail selection updates paired matrix and title",
+    "16 agent videos playing with readyState 4; observed spread below 0.02 seconds",
+    "Pause, Restart and synchronized looping verified",
+    "390px mobile page has no horizontal overflow; Restart visible",
+    "No browser console errors"
+  ]
+}

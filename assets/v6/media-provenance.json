@@ -1,0 +1,556 @@
+{
+  "generated_utc": "2026-11-23T07:25:59.114635+00:00",
+  "source_site": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site",
+  "usage": "Real benchmark media. Reel is a decorative selection of outputs, not a scientific paired comparison. Use full original videos for detailed comparisons.",
+  "reel": {
+    "relative_path": "hero-reel.mp4",
+    "sha256": "2dcc4c68e8e04a1b2116d8c1d86937a444caff188db694889e08c8b5b134386c",
+    "bytes": 1474963,
+    "duration_s": 14.0,
+    "width": 960,
+    "height": 540,
+    "fps": "24/1",
+    "codec": "h264",
+    "streams": [
+      "video"
+    ],
+    "transformations": [
+      "Exact source-time trim to 4 x 3.5-second segments",
+      "Original 960 x 540 framing and 24 fps retained",
+      "No playback retiming, interpolation, cropping, or generated pixels",
+      "H.264 re-encoding, CRF 25, silent, MP4 faststart",
+      "Hard-cut concatenation in documented order"
+    ],
+    "poster": {
+      "relative_path": "hero-reel.webp",
+      "sha256": "34bb3651861d5a6d670cb4c36463fde37d67e66dbcff321900972435324becc8",
+      "reel_time_s": 0
+    },
+    "segments": [
+      {
+        "segment_index": 0,
+        "id": "robotic-welding",
+        "benchmark_scene": "v2c_b2x_rob_02",
+        "title": "Robotic welding",
+        "backend": "Seedance 2.5",
+        "agent": "GPT-6 Astra",
+        "level": "L1",
+        "source_relative": "assets/media/showcases/l1_spotlight/db3e27c793c9.mp4",
+        "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/showcases/l1_spotlight/db3e27c793c9.mp4",
+        "source_sha256": "f72239c07022febd2c34bc12476fe3dac9a671c670c84cc7c3aa5db20b506805",
+        "source_start_s": 10.0,
+        "source_end_s": 13.5,
+        "reel_start_s": 0.0,
+        "reel_end_s": 3.5,
+        "playback_rate": 1,
+        "poster_relative": "frames/robotic-welding-output.webp",
+        "poster_sha256": "51e394323b443371394ae722544db9a105a1ab353142e288552e85482d67e95b"
+      },
+      {
+        "segment_index": 1,
+        "id": "downhill-skiing",
+        "benchmark_scene": "i2c_case0043",
+        "title": "Downhill skiing",
+        "backend": "Seedance 2.5",
+        "agent": "GPT-6 Astra",
+        "level": "L1",
+        "source_relative": "assets/media/showcases/l1_spotlight/bc213cf1ea81.mp4",
+        "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/showcases/l1_spotlight/bc213cf1ea81.mp4",
+        "source_sha256": "d9d3e86dd67eb9e2b6925da241150193f66c354d52deb72474504339126ac940",
+        "source_start_s": 3.0,
+        "source_end_s": 6.5,
+        "reel_start_s": 3.5,
+        "reel_end_s": 7.0,
+        "playback_rate": 1,
+        "poster_relative": "frames/downhill-skiing-output.webp",
+        "poster_sha256": "ac5d6a48896051f02a25bc99ad6c5b3522791cd0cf69a23ac38dc7c812ac8138"
+      },
+      {
+        "segment_index": 2,
+        "id": "forest-chase",
+        "benchmark_scene": "v2c_hb2_film_041",
+        "title": "Forest chase",
+        "backend": "Seedance 2.5",
+        "agent": "GPT-6 Astra",
+        "level": "L1",
+        "source_relative": "assets/media/showcases/l1_spotlight/e764d2cb7524.mp4",
+        "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/showcases/l1_spotlight/e764d2cb7524.mp4",
+        "source_sha256": "e0386e95659e3edbbd8049a16f7e2620089b36ffbf9483cb16d6b05b43f8c5a4",
+        "source_start_s": 7.5,
+        "source_end_s": 11.0,
+        "reel_start_s": 7.0,
+        "reel_end_s": 10.5,
+        "playback_rate": 1,
+        "poster_relative": "frames/forest-chase-output.webp",
+        "poster_sha256": "d8568d4c6d4d76ad9ab3b0f8c351a63c70b02cc7a90d2cfea7eefbcdc318c12e"
+      },
+      {
+        "segment_index": 3,
+        "id": "liquid-and-light",
+        "benchmark_scene": "i2c_case0005",
+        "title": "Liquid and light",
+        "backend": "Seedance 2.5",
+        "agent": "GPT-6 Astra",
+        "level": "L1",
+        "source_relative": "assets/media/showcases/l1_spotlight/307c19e9e563.mp4",
+        "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/showcases/l1_spotlight/307c19e9e563.mp4",
+        "source_sha256": "17b2efef8b33ba693652e802a7f049da15f72764126829bbae6ad927145086bb",
+        "source_start_s": 2.0,
+        "source_end_s": 5.5,
+        "reel_start_s": 10.5,
+        "reel_end_s": 14.0,
+        "playback_rate": 1,
+        "poster_relative": "frames/liquid-and-light-output.webp",
+        "poster_sha256": "6919c82e8a7c0bc4534add6ad4a283c0eaedcc9d8660aa65434e329a3f997c9f"
+      }
+    ]
+  },
+  "frames": [
+    {
+      "relative_path": "frames/opera-gpt6-l1-t4.webp",
+      "sha256": "5c0fe152fd722d9c31c1b851d70910eafcf19ddae081154377a8c98b6935c1a3",
+      "case": "opera",
+      "base_id": "human-case024_t2c",
+      "modality": "T2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L1",
+      "source_relative": "assets/media/opera/gpt6-l1.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/opera/gpt6-l1.mp4",
+      "source_sha256": "ebc97ab4c7a16e38cdf7d58061896a801de5d98d5134f411bf5e066275011bce",
+      "source_time_s": 4.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 8266
+    },
+    {
+      "relative_path": "frames/opera-gpt6-l2-t4.webp",
+      "sha256": "e074bad5addc5b8038c3217a31890e84112d16c8e151490110b06f9a8ee42f89",
+      "case": "opera",
+      "base_id": "human-case024_t2c",
+      "modality": "T2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L2",
+      "source_relative": "assets/media/opera/gpt6-l2.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/opera/gpt6-l2.mp4",
+      "source_sha256": "9e3c1ebf537da75005977142046be1b62d9b5b8cdac4d95674503af0de2b76c1",
+      "source_time_s": 4.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 7286
+    },
+    {
+      "relative_path": "frames/opera-gpt6-l3-t4.webp",
+      "sha256": "51415e64911ab118e8d0e4e573d8525ee67410e8e9c4e12a03c0662d657f7421",
+      "case": "opera",
+      "base_id": "human-case024_t2c",
+      "modality": "T2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L3",
+      "source_relative": "assets/media/opera/gpt6-l3.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/opera/gpt6-l3.mp4",
+      "source_sha256": "6fe4ec48056713bed3617809490f6c27552cb27e7fc57a919f9505405000dddc",
+      "source_time_s": 4.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 19686
+    },
+    {
+      "relative_path": "frames/archway-gpt6-l1-t8.webp",
+      "sha256": "8413b82021c8fa984d696d42b1e35872d8a9b95bcf9426c960c211551c94a72d",
+      "case": "archway",
+      "base_id": "youtube_TcprcAiTdjg_i2v",
+      "modality": "I2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L1",
+      "source_relative": "assets/media/archway/gpt6-l1.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/archway/gpt6-l1.mp4",
+      "source_sha256": "61beeba5ee1f39eac4dd3591748e75e4156d24d7c7d786d7e4e7e7237a189425",
+      "source_time_s": 8.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 5026
+    },
+    {
+      "relative_path": "frames/archway-gpt6-l2-t8.webp",
+      "sha256": "711013e25d6523a2b82ba416186c50a13f9c6c0365c8ca0422f482e2a2a9a00d",
+      "case": "archway",
+      "base_id": "youtube_TcprcAiTdjg_i2v",
+      "modality": "I2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L2",
+      "source_relative": "assets/media/archway/gpt6-l2.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/archway/gpt6-l2.mp4",
+      "source_sha256": "f57c184f8d42f547c0466ec31fc149cc877e07a769fcfb404a55a736c97c4f6b",
+      "source_time_s": 8.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 10350
+    },
+    {
+      "relative_path": "frames/archway-gpt6-l3-t8.webp",
+      "sha256": "1bc48ae0ea697fa954e8cc51b0e32d9fd5b69e67135ff34f5bd145e9a341e1b2",
+      "case": "archway",
+      "base_id": "youtube_TcprcAiTdjg_i2v",
+      "modality": "I2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L3",
+      "source_relative": "assets/media/archway/gpt6-l3.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/archway/gpt6-l3.mp4",
+      "source_sha256": "2d187958daab1353b5d6ab983c73f7da2e7830e227b573f451e8105d7fb3235d",
+      "source_time_s": 8.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 11844
+    },
+    {
+      "relative_path": "frames/roadster-gpt6-l1-t6.webp",
+      "sha256": "a33e1970f8d6d11e933263f44dcb9b327a11465e9de7cb5e229eb90ef2bafb2c",
+      "case": "roadster",
+      "base_id": "youtube_v64sFPKGXfQ_i2v",
+      "modality": "I2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L1",
+      "source_relative": "assets/media/roadster/gpt6-l1.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/roadster/gpt6-l1.mp4",
+      "source_sha256": "43adb31e624d9b32fe28e5b1dc2ab58fc6a3c7a38a36876401fae784dd908dc1",
+      "source_time_s": 6.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 6986
+    },
+    {
+      "relative_path": "frames/roadster-gpt6-l2-t6.webp",
+      "sha256": "03c3ccb99547c99762d05c42d47ec9fc99755bd9399eee4a32b6143111a0379f",
+      "case": "roadster",
+      "base_id": "youtube_v64sFPKGXfQ_i2v",
+      "modality": "I2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L2",
+      "source_relative": "assets/media/roadster/gpt6-l2.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/roadster/gpt6-l2.mp4",
+      "source_sha256": "285dac9d783f7863ed78179eb1db73dc20b79b39fd10a94352d1792ede2cd7bf",
+      "source_time_s": 6.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 8812
+    },
+    {
+      "relative_path": "frames/roadster-gpt6-l3-t6.webp",
+      "sha256": "0f3052ad3df1d05b4a7b9256530a3e0d599312a63fa17f1bce3a1fa9982d77b6",
+      "case": "roadster",
+      "base_id": "youtube_v64sFPKGXfQ_i2v",
+      "modality": "I2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L3",
+      "source_relative": "assets/media/roadster/gpt6-l3.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/roadster/gpt6-l3.mp4",
+      "source_sha256": "590a51cc6c9745a65329dd282d0d085ebf2681f6d0b2f09b2cf42511601c1f13",
+      "source_time_s": 6.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 32594
+    },
+    {
+      "relative_path": "frames/formation-gpt6-l1-t12.webp",
+      "sha256": "37f9febe1daa8a3dd6fdaf88da8b453009bc21d3a921c03e738e5759c721f5ae",
+      "case": "formation",
+      "base_id": "v2c_b3x_dch_02",
+      "modality": "V2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L1",
+      "source_relative": "assets/media/formation/gpt6-l1.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/formation/gpt6-l1.mp4",
+      "source_sha256": "6d90060be26e8977e5199b7fc3d8aad6c740cdb185ec9a71f48bbf5d542711b8",
+      "source_time_s": 12.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 6032
+    },
+    {
+      "relative_path": "frames/formation-gpt6-l2-t12.webp",
+      "sha256": "da40a1c58dff8663959bc193ca1c5db7f4f78d1fb6683a34b1360dd7554ef353",
+      "case": "formation",
+      "base_id": "v2c_b3x_dch_02",
+      "modality": "V2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L2",
+      "source_relative": "assets/media/formation/gpt6-l2.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/formation/gpt6-l2.mp4",
+      "source_sha256": "75e29db60147cfb5f7902add6cfed06987d1269c632faece11cdfd59d0333808",
+      "source_time_s": 12.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 15926
+    },
+    {
+      "relative_path": "frames/formation-gpt6-l3-t12.webp",
+      "sha256": "4bb4e1414711a2eebca4655856f645355623e9b8373ad52cf92517646d073835",
+      "case": "formation",
+      "base_id": "v2c_b3x_dch_02",
+      "modality": "V2C",
+      "agent": "GPT-6 Astra",
+      "agent_id": "gpt6",
+      "level": "L3",
+      "source_relative": "assets/media/formation/gpt6-l3.mp4",
+      "source_absolute": "/cpfs01/data/shared/Group-m6/zhaohai.lzh/video_blender/video_blender_eval/20261021/previs2videobench_website_v4_20261122/site/assets/media/formation/gpt6-l3.mp4",
+      "source_sha256": "0f9f20cc7271ed7add5e639b9b1fcd928d79d93cc8580c02192faa95ff0e4f4f",
+      "source_time_s": 12.0,
+      "transformations": [
+        "Single frame decoded at specified source timestamp",
+        "Original 960 x 540 framing retained",
+        "WebP quality 88; no synthesis, retouching, or crop"
+      ],
+      "bytes": 22890
+    }
+  ],
+  "dependencies": [
+    {
+      "npm_name": "gsap",
+      "npm_version": "3.13.0",
+      "source": "https://registry.npmjs.org/gsap",
+      "archive_sha256": "b570ed74abe1fbd4bb0cf43b57bf21118de1c87323659014a84339b5b6c33665",
+      "license": "Standard 'no charge' license: https://gsap.com/standard-license.",
+      "license_file": "vendor/GSAP-LICENSE.txt",
+      "license_source": "https://gsap.com/standard-license/",
+      "license_retrieved_utc": "2026-11-23"
+    },
+    {
+      "npm_name": "@fontsource-variable/space-grotesk",
+      "npm_version": "5.3.0",
+      "source": "https://registry.npmjs.org/@fontsource-variable/space-grotesk",
+      "archive_sha256": "47d1b51d64ed541b7e74f38e9e682a8ff1bbfd1b68bfd7fff74ac9175058e73c",
+      "license": "OFL-1.1",
+      "license_file": "fonts/space-grotesk-LICENSE.txt"
+    },
+    {
+      "npm_name": "@fontsource-variable/manrope",
+      "npm_version": "5.3.0",
+      "source": "https://registry.npmjs.org/@fontsource-variable/manrope",
+      "archive_sha256": "9629a2474e2bd73944d83392c856e268193d42c3954455bd6adb3d1ea74aa27a",
+      "license": "OFL-1.1",
+      "license_file": "fonts/manrope-LICENSE.txt"
+    },
+    {
+      "npm_name": "@fontsource/ibm-plex-mono",
+      "npm_version": "5.3.0",
+      "source": "https://registry.npmjs.org/@fontsource/ibm-plex-mono",
+      "archive_sha256": "60d3c0cfa549cb06fcb8867ee83f994d78e212abfac3bef3275436acb5c4d029",
+      "license": "OFL-1.1",
+      "license_file": "fonts/ibm-plex-mono-LICENSE.txt"
+    }
+  ],
+  "bundled_files": [
+    {
+      "path": "fonts/fonts.css",
+      "bytes": 527,
+      "sha256": "b33bec1567eb5e12ab6ff948aa1d82061fdfb55d072a1a3227502fcffb19b854"
+    },
+    {
+      "path": "fonts/ibm-plex-mono-LICENSE.txt",
+      "bytes": 5299,
+      "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    },
+    {
+      "path": "fonts/ibm-plex-mono-latin-400.woff2",
+      "bytes": 14708,
+      "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7"
+    },
+    {
+      "path": "fonts/manrope-LICENSE.txt",
+      "bytes": 4383,
+      "sha256": "d826ab6583b12c26807d8716a545bdbbb672df04f48608a364ba9efdbe501c30"
+    },
+    {
+      "path": "fonts/manrope-latin-variable.woff2",
+      "bytes": 24836,
+      "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972"
+    },
+    {
+      "path": "fonts/space-grotesk-LICENSE.txt",
+      "bytes": 4401,
+      "sha256": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943"
+    },
+    {
+      "path": "fonts/space-grotesk-latin-variable.woff2",
+      "bytes": 22288,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+    },
+    {
+      "path": "frames/archway-gpt6-l1-t8.webp",
+      "bytes": 5026,
+      "sha256": "8413b82021c8fa984d696d42b1e35872d8a9b95bcf9426c960c211551c94a72d"
+    },
+    {
+      "path": "frames/archway-gpt6-l2-t8.webp",
+      "bytes": 10350,
+      "sha256": "711013e25d6523a2b82ba416186c50a13f9c6c0365c8ca0422f482e2a2a9a00d"
+    },
+    {
+      "path": "frames/archway-gpt6-l3-t8.webp",
+      "bytes": 11844,
+      "sha256": "1bc48ae0ea697fa954e8cc51b0e32d9fd5b69e67135ff34f5bd145e9a341e1b2"
+    },
+    {
+      "path": "frames/downhill-skiing-output.webp",
+      "bytes": 34950,
+      "sha256": "ac5d6a48896051f02a25bc99ad6c5b3522791cd0cf69a23ac38dc7c812ac8138"
+    },
+    {
+      "path": "frames/forest-chase-output.webp",
+      "bytes": 29758,
+      "sha256": "d8568d4c6d4d76ad9ab3b0f8c351a63c70b02cc7a90d2cfea7eefbcdc318c12e"
+    },
+    {
+      "path": "frames/formation-gpt6-l1-t12.webp",
+      "bytes": 6032,
+      "sha256": "37f9febe1daa8a3dd6fdaf88da8b453009bc21d3a921c03e738e5759c721f5ae"
+    },
+    {
+      "path": "frames/formation-gpt6-l2-t12.webp",
+      "bytes": 15926,
+      "sha256": "da40a1c58dff8663959bc193ca1c5db7f4f78d1fb6683a34b1360dd7554ef353"
+    },
+    {
+      "path": "frames/formation-gpt6-l3-t12.webp",
+      "bytes": 22890,
+      "sha256": "4bb4e1414711a2eebca4655856f645355623e9b8373ad52cf92517646d073835"
+    },
+    {
+      "path": "frames/liquid-and-light-output.webp",
+      "bytes": 35196,
+      "sha256": "6919c82e8a7c0bc4534add6ad4a283c0eaedcc9d8660aa65434e329a3f997c9f"
+    },
+    {
+      "path": "frames/opera-gpt6-l1-t4.webp",
+      "bytes": 8266,
+      "sha256": "5c0fe152fd722d9c31c1b851d70910eafcf19ddae081154377a8c98b6935c1a3"
+    },
+    {
+      "path": "frames/opera-gpt6-l2-t4.webp",
+      "bytes": 7286,
+      "sha256": "e074bad5addc5b8038c3217a31890e84112d16c8e151490110b06f9a8ee42f89"
+    },
+    {
+      "path": "frames/opera-gpt6-l3-t4.webp",
+      "bytes": 19686,
+      "sha256": "51415e64911ab118e8d0e4e573d8525ee67410e8e9c4e12a03c0662d657f7421"
+    },
+    {
+      "path": "frames/roadster-gpt6-l1-t6.webp",
+      "bytes": 6986,
+      "sha256": "a33e1970f8d6d11e933263f44dcb9b327a11465e9de7cb5e229eb90ef2bafb2c"
+    },
+    {
+      "path": "frames/roadster-gpt6-l2-t6.webp",
+      "bytes": 8812,
+      "sha256": "03c3ccb99547c99762d05c42d47ec9fc99755bd9399eee4a32b6143111a0379f"
+    },
+    {
+      "path": "frames/roadster-gpt6-l3-t6.webp",
+      "bytes": 32594,
+      "sha256": "0f3052ad3df1d05b4a7b9256530a3e0d599312a63fa17f1bce3a1fa9982d77b6"
+    },
+    {
+      "path": "frames/robotic-welding-output.webp",
+      "bytes": 57036,
+      "sha256": "51e394323b443371394ae722544db9a105a1ab353142e288552e85482d67e95b"
+    },
+    {
+      "path": "hero-candidates-contact.jpg",
+      "bytes": 374489,
+      "sha256": "a84a4aa82185e3d41919551ee5723dd2825d6587dc796b6d08a1389325c5381c"
+    },
+    {
+      "path": "hero-reel-contact.jpg",
+      "bytes": 83244,
+      "sha256": "77e96ac94691d4e14d19b53de8a294ac29e85fb12d604a52115fccf198d865af"
+    },
+    {
+      "path": "hero-reel.mp4",
+      "bytes": 1474963,
+      "sha256": "2dcc4c68e8e04a1b2116d8c1d86937a444caff188db694889e08c8b5b134386c"
+    },
+    {
+      "path": "hero-reel.webp",
+      "bytes": 54518,
+      "sha256": "34bb3651861d5a6d670cb4c36463fde37d67e66dbcff321900972435324becc8"
+    },
+    {
+      "path": "keyframes-contact.jpg",
+      "bytes": 139024,
+      "sha256": "57c42e45e6d1cdc7c2c453e034ef4fe689b542120abbaf639ef1040917e42b8b"
+    },
+    {
+      "path": "vendor/GSAP-LICENSE.txt",
+      "bytes": 4647,
+      "sha256": "e3c50adb9f7c160d41f597430819865d6303550d161cd9af48e4f5abe524a6dc"
+    },
+    {
+      "path": "vendor/ScrollTrigger.min.js",
+      "bytes": 44157,
+      "sha256": "308219390e5e3b84cda0c481e70caa9820883ae10bda44e6e9a149a81aac4b3f"
+    },
+    {
+      "path": "vendor/gsap.min.js",
+      "bytes": 72435,
+      "sha256": "96c01b81f44a3290e2b4532f55e2c9534b2adc43273a19f3756b2cb41f0fd0b6"
+    }
+  ],
+  "media_rights": {
+    "source": "User-provided v4 benchmark assets",
+    "attribution": "PrevisWorld project; generation model and code agent specified per segment or frame",
+    "license": "No separate media redistribution license was supplied; this record does not assign or alter rights.",
+    "external_stock_or_generated_assets": false
+  },
+  "verification": {
+    "ffmpeg_full_reel_decode": "passed; no errors",
+    "fonts_fonttools_load": "all three local WOFF2 files parsed",
+    "visual_contact_sheets": "reviewed; original media framing retained",
+    "reel_max_size_bytes": 4000000,
+    "actual_reel_size_bytes": 1474963
+  }
+}

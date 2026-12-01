@@ -1,0 +1,57 @@
+/* Coverage matrix: clear column groups, quiet rules and a distinct benchmark row. */
+#benchmark-coverage { padding-top: 34px; }
+#benchmark-coverage .coverage-heading { align-items: center; gap: 30px; margin-bottom: 24px; }
+#benchmark-coverage .coverage-heading .eyebrow { margin-bottom: 9px; font-size: 13px; letter-spacing: .09em; }
+#benchmark-coverage .coverage-heading h3 { font-size: clamp(25px, 2.25vw, 32px); margin-bottom: 9px; }
+#benchmark-coverage .coverage-heading p:not(.eyebrow) { max-width: 700px; font-size: 16px; line-height: 1.6; }
+#benchmark-coverage .coverage-actions { gap: 9px; }
+#benchmark-coverage .coverage-count { font-size: 13px; }
+#benchmark-coverage .coverage-toggle { min-width: 220px; min-height: 44px; padding: 10px 15px; background: #fcfaf5; font-size: 14px; border-radius: 6px; }
+#benchmark-coverage .coverage-table-scroll { border: 1px solid #d7d0c3; border-radius: 10px; background: #fcfaf5; box-shadow: 0 5px 18px #29241d06; }
+#benchmark-coverage .coverage-table { font-size: 16px; line-height: 1.45; }
+#benchmark-coverage .coverage-col-name { width: 27%; }
+#benchmark-coverage .coverage-col-input { width: 8.5%; }
+#benchmark-coverage .coverage-col-evaluation { width: 16%; }
+#benchmark-coverage .coverage-col-levels { width: 15.5%; }
+#benchmark-coverage .coverage-table th, #benchmark-coverage .coverage-table td { padding: 16px 14px; border-bottom-color: #e2dcd1; }
+#benchmark-coverage .coverage-table thead th { background: #eee9df; color: #292a27; }
+#benchmark-coverage .coverage-groups > th { padding: 17px 12px 13px; font-size: 14px; font-weight: 650; }
+#benchmark-coverage .coverage-columns > th { padding: 12px 10px; background: #f6f2e9; font-size: 14px; font-weight: 550; color: #68665f; }
+#benchmark-coverage .coverage-column-label { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; }
+#benchmark-coverage .coverage-column-label svg { width: 18px; height: 18px; flex: 0 0 18px; opacity: .85; }
+#benchmark-coverage .coverage-table .coverage-benchmark-head { padding-left: 24px; font-size: 15px; }
+#benchmark-coverage .coverage-table .coverage-divider,
+#benchmark-coverage .coverage-table td[data-feature="artifacts"],
+#benchmark-coverage .coverage-table td[data-feature="levels"] { border-left-color: #dcd5c8; }
+#benchmark-coverage .coverage-table tbody tr { --coverage-row: #fcfaf5; }
+#benchmark-coverage .coverage-table tbody tr:nth-child(2n + 3) { --coverage-row: #f7f4ed; }
+#benchmark-coverage .coverage-table tbody tr:hover { --coverage-row: #eee8dc; }
+#benchmark-coverage .coverage-table .coverage-benchmark { padding-left: 24px; }
+#benchmark-coverage .coverage-name { font-size: 16px; font-weight: 650; letter-spacing: -.02em; }
+#benchmark-coverage .coverage-kind { display: inline-block; margin-top: 4px; font-size: 13px; color: #79756b; }
+#benchmark-coverage .coverage-mark { width: 26px; height: 26px; border-radius: 6px; background: #e8ebe5; color: #52654e; }
+#benchmark-coverage .coverage-mark svg { width: 17px; height: 17px; }
+#benchmark-coverage .coverage-na { color: #b1aa9c; font-size: 18px; }
+#benchmark-coverage .coverage-levels { gap: 5px; padding: 5px 9px; background: #eee9df; border: 0; border-radius: 5px; font-size: 13px; }
+#benchmark-coverage .coverage-levels strong { font-size: 18px; font-weight: 650; }
+#benchmark-coverage .coverage-table tbody tr.coverage-ours,
+#benchmark-coverage .coverage-table tbody tr.coverage-ours:hover { --coverage-row: #e8c9a7; color: #513821; }
+#benchmark-coverage .coverage-ours .coverage-benchmark { box-shadow: inset 4px 0 #c67a43; }
+#benchmark-coverage .coverage-ours .coverage-name { color: #513821; font-weight: 750; }
+#benchmark-coverage .coverage-ours .coverage-kind { color: #85542f; }
+#benchmark-coverage .coverage-ours td { border-bottom-color: #d8b58f; }
+#benchmark-coverage .coverage-ours td[data-feature="artifacts"],
+#benchmark-coverage .coverage-ours td[data-feature="levels"] { border-left-color: #d5b18a; }
+#benchmark-coverage .coverage-ours .coverage-mark { color: #fff; background: #b97c49; }
+#benchmark-coverage .coverage-ours .coverage-levels { color: #80512e; background: #f6e3ce; }
+#benchmark-coverage .coverage-ours .coverage-levels strong { color: #684023; }
+#benchmark-coverage .coverage-table tbody tr:last-child > * { border-bottom: 0; }
+#benchmark-coverage .coverage-legend { gap: 12px 22px; margin-top: 16px; }
+#benchmark-coverage .coverage-legend > span { font-size: 13px; }
+#benchmark-coverage .coverage-legend .coverage-mark { width: 20px; height: 20px; border-radius: 4px; }
+#benchmark-coverage .coverage-definitions { display: grid; grid-template-columns: 1fr 1fr 1fr; max-width: none; gap: 22px; padding-top: 17px; margin-top: 18px; border-top: 1px solid var(--line); }
+#benchmark-coverage .coverage-definitions > p { margin: 0; font-size: 13px; line-height: 1.65; color: var(--muted); }
+#benchmark-coverage .coverage-definitions strong { display: block; margin-bottom: 4px; font-size: 14px; color: var(--ink); font-weight: 650; }
+#benchmark-coverage .coverage-extended-note { display: block; padding-top: 0; border: 0; margin-top: 10px; font-size: 12px; }
+.toc-modality-definition { margin: 9px 0 0; font-size: 13px; line-height: 1.55; color: var(--muted); }
+.task-definition-note { max-width: 1050px; margin: -4px 0 24px; font-size: 16px; line-height: 1.7; color: var(--muted); }

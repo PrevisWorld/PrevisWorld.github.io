@@ -1,0 +1,7 @@
+Source: /Users/shifengliu/Documents/白模/main1123.pdf
+Extract: work/rubric_english_1123/paper.txt
+Order: Section 5.1 / Appendix C.1 → Section 5.2 → Section 5.3.
+To-C: C.1 Finding 7, mean CP pass rates identity/interaction: T2C 75.5/53.3; I2C 72.8/52.2; V2C 49.6/29.3. Finding 8: V2C actions 26.1%, camera 30.1%; best agents 44.3% and 49.8%. These are checkpoint pass rates, not rubric rates.
+V2V: Section 5.2, minimum sufficient structural representation and control–realism trade-off. Existing six-backend averages retained.
+End-to-end: Section 5.3 Findings 4–5. L1 highest proxy tier for all four backends; Native exceeds L1 by 0.23–0.73. Instruction Following/Temporal Consistency improve L1→L3 while realized quality and motion naturalness decline. Eight-agent final-video comparison moved here, not presented as construction evidence.
+Omitted secondary homepage analysis: three-agent overall ranking bars, compatible/conflicting text prompts, source-fidelity expansion. Full results remain in case library and paper.
