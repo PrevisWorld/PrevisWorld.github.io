@@ -66,6 +66,7 @@
 
   function safePlay(v) {
     if (!v) return;
+    if (v.error) v.load();
     const p = v.play();
     if (p && typeof p.catch === 'function') p.catch(() => {});
   }
@@ -73,7 +74,7 @@
   function pauseIn(root) {
     if (!root) return;
     root.querySelectorAll('video').forEach((v) => {
-      try { v.pause(); } catch (_) {}
+      if (!v.paused) v.pause();
     });
   }
 
@@ -141,8 +142,8 @@
 
   function browserPairMarkup(record, title) {
     return '<div class="browser-pair-card"><div class="browser-diagonal">' +
-      '<div class="media-cell"><video src="' + esc(record.proxy.src) + '" poster="' + esc(record.proxy.poster || '') + '" aria-label="' + esc(title + ' 3D proxy') + '" muted playsinline preload="metadata"></video></div>' +
-      '<div class="media-cell"><video src="' + esc(record.output.src) + '" poster="' + esc(record.output.poster || '') + '" aria-label="' + esc(title + ' generated video') + '" muted playsinline preload="metadata"></video></div></div>' +
+      '<div class="media-cell"><video src="' + esc(record.proxy.src) + '" poster="' + esc(record.proxy.poster || '') + '" data-media-duration="' + esc(record.proxy.duration) + '" aria-label="' + esc(title + ' 3D proxy') + '" muted playsinline preload="none" data-media-preload="metadata"></video></div>' +
+      '<div class="media-cell"><video src="' + esc(record.output.src) + '" poster="' + esc(record.output.poster || '') + '" data-media-duration="' + esc(record.output.duration) + '" aria-label="' + esc(title + ' generated video') + '" muted playsinline preload="none" data-media-preload="metadata"></video></div></div>' +
       '<div class="transport-bar"><button type="button" class="btn btn-secondary btn-xs pair-play" aria-label="Play or pause ' + esc(title) + '">Play</button>' +
       '<button type="button" class="btn btn-ghost btn-xs pair-restart">Restart</button>' +
       '<input type="range" class="timeline-scrub pair-seek" min="0" max="1000" value="0" aria-label="' + esc(title + ' synchronized timeline') + '">' +
@@ -169,7 +170,7 @@
     };
     vR.addEventListener('timeupdate', onTime);
     vR.addEventListener('loadedmetadata', onTime);
-    vR.addEventListener('play', () => { if (playBtn) playBtn.textContent = 'Pause'; safePlay(vL); });
+    vR.addEventListener('play', () => { if (playBtn) playBtn.textContent = 'Pause'; });
     vR.addEventListener('pause', () => { if (playBtn) playBtn.textContent = 'Play'; try { vL.pause(); } catch (_) {} });
 
     if (playBtn) {
@@ -180,18 +181,20 @@
     }
     if (restartBtn) {
       restartBtn.addEventListener('click', () => {
-        vR.currentTime = 0; vL.currentTime = 0;
-        safePlay(vR); safePlay(vL);
+        vR.currentTime = 0;
+        vL.currentTime = 0;
       });
     }
     if (scrubEl) {
       scrubEl.addEventListener('input', () => {
         scrubbing = true;
-        if (vR.duration) {
-          const t = (Number(scrubEl.value) / 1000) * vR.duration;
+        const rightDuration = vR.duration || Number(vR.dataset.mediaDuration);
+        const leftDuration = vL.duration || Number(vL.dataset.mediaDuration);
+        if (rightDuration) {
+          const t = (Number(scrubEl.value) / 1000) * rightDuration;
           vR.currentTime = t;
-          if (vL.duration) vL.currentTime = Math.min(t, vL.duration - 0.05);
-          if (tcEl) tcEl.textContent = fmtSec(t) + ' / ' + fmtSec(vR.duration);
+          if (leftDuration) vL.currentTime = Math.min(t, leftDuration - 0.05);
+          if (tcEl) tcEl.textContent = fmtSec(t) + ' / ' + fmtSec(rightDuration);
         }
       });
       scrubEl.addEventListener('change', () => { scrubbing = false; });
@@ -300,7 +303,6 @@
         player.muted = !player.muted;
         muteBtn.textContent = player.muted ? 'Sound Off' : 'Sound On';
         muteBtn.setAttribute('aria-pressed', String(!player.muted));
-        if (!player.muted && player.paused) safePlay(player);
       });
       playBtn.addEventListener('click', () => {
         if (player.paused) safePlay(player);
@@ -313,7 +315,6 @@
         const b = e.target.closest('[data-t]');
         if (!b) return;
         player.currentTime = Number(b.getAttribute('data-t')) || 0;
-        safePlay(player);
       });
 
       player.addEventListener('timeupdate', () => {
@@ -436,7 +437,7 @@
       if (rm.kind === 'image') {
         refThumb = '<span class="mono" style="font-size:0.74rem;color:var(--text-muted);">Reference:</span><img src="' + esc(rm.src) + '" alt="Reference input" />';
       } else if (rm.kind === 'video') {
-        refThumb = '<span class="mono" style="font-size:0.74rem;color:var(--text-muted);">Reference:</span><video src="' + esc(rm.src) + '" poster="' + esc(rm.poster || '') + '" muted loop controls playsinline preload="metadata"></video>';
+        refThumb = '<span class="mono" style="font-size:0.74rem;color:var(--text-muted);">Reference:</span><video src="' + esc(rm.src) + '" poster="' + esc(rm.poster || '') + '" muted loop controls playsinline preload="none" data-media-preload="metadata"></video>';
       }
       const briefShort = c.brief.length > 165 ? c.brief.slice(0, 165) + '…' : c.brief;
       taskBar.innerHTML =
@@ -469,7 +470,7 @@
                 return (
                   '<article class="vid-card">' +
                     '<div class="vid-head"><span>' + esc(LEVEL_LABELS[lvl]) + '</span><span class="mono">' + fmtSec(v.duration) + '</span></div>' +
-                    '<div class="vid-box"><video src="' + esc(v.src) + '" poster="' + esc(v.poster || '') + '" muted loop playsinline preload="metadata" controls></video></div>' +
+                    '<div class="vid-box"><video src="' + esc(v.src) + '" poster="' + esc(v.poster || '') + '" muted loop playsinline preload="none" data-media-preload="metadata" controls></video></div>' +
                     renderClayEvalFoot(v.eval) +
                   '</article>'
                 );
@@ -497,7 +498,7 @@
                 '<span style="display:inline-flex;align-items:center;gap:6px;"><span class="mono" style="color:var(--text-muted);">#' + (idx + 1) + '</span><img src="' + esc(ag.icon) + '" width="14" height="14" alt="" />' + esc(ag.name) + '</span>' +
                 '<span class="mono">' + lvl.toUpperCase() + '</span>' +
               '</div>' +
-              '<div class="vid-box"><video src="' + esc(v.src) + '" poster="' + esc(v.poster || '') + '" muted loop playsinline preload="metadata" controls></video></div>' +
+              '<div class="vid-box"><video src="' + esc(v.src) + '" poster="' + esc(v.poster || '') + '" muted loop playsinline preload="none" data-media-preload="metadata" controls></video></div>' +
               renderClayEvalFoot(v.eval) +
             '</article>'
           );
@@ -513,7 +514,7 @@
                 '<span class="level-pill level-' + lvl + '"><span class="dot"></span>' + esc(LEVEL_LABELS[lvl]) + '</span>' +
                 '<span class="mono">' + esc(ag.name) + '</span>' +
               '</div>' +
-              '<div class="vid-box"><video src="' + esc(v.src) + '" poster="' + esc(v.poster || '') + '" muted loop playsinline preload="metadata" controls></video></div>' +
+              '<div class="vid-box"><video src="' + esc(v.src) + '" poster="' + esc(v.poster || '') + '" muted loop playsinline preload="none" data-media-preload="metadata" controls></video></div>' +
               renderClayEvalFoot(v.eval) +
             '</article>'
           );
@@ -564,7 +565,7 @@
       vids.forEach((v) => { if (play) safePlay(v); else v.pause(); });
     });
     document.getElementById('clay-restart-all').addEventListener('click', () => {
-      mount.querySelectorAll('video').forEach((v) => { v.currentTime = 0; safePlay(v); });
+      mount.querySelectorAll('video').forEach((v) => { v.currentTime = 0; });
     });
     speedSel.addEventListener('change', () => {
       state.speed = Number(speedSel.value) || 1.0;
@@ -642,9 +643,9 @@
           mount.innerHTML =
             '<div class="wipe-stage-card">' +
               '<div class="wipe-viewport" id="v3-wipe-vp">' +
-                '<video class="wipe-video" id="v3-vid-out" src="' + esc(sl.output.src) + '" poster="' + esc(sl.output.poster || '') + '" muted loop playsinline preload="metadata"></video>' +
+                '<video class="wipe-video" id="v3-vid-out" src="' + esc(sl.output.src) + '" poster="' + esc(sl.output.poster || '') + '" data-media-duration="' + esc(sl.output.duration) + '" muted loop playsinline preload="none" data-media-preload="metadata"></video>' +
                 '<div class="wipe-left-clip">' +
-                  '<video class="wipe-video" id="v3-vid-prx" src="' + esc(sl.proxy.src) + '" poster="' + esc(sl.proxy.poster || '') + '" muted loop playsinline preload="metadata"></video>' +
+                  '<video class="wipe-video" id="v3-vid-prx" src="' + esc(sl.proxy.src) + '" poster="' + esc(sl.proxy.poster || '') + '" data-media-duration="' + esc(sl.proxy.duration) + '" muted loop playsinline preload="none" data-media-preload="metadata"></video>' +
                 '</div>' +
                 '<div class="vp-badge vp-tl">3D CLAY · ' + esc(LEVEL_LABELS[state.level]) + '</div>' +
                 '<div class="vp-badge vp-tr">GENERATED · ' + esc(bObj.label) + '</div>' +
@@ -692,9 +693,9 @@
         mount.innerHTML =
           '<div class="wipe-stage-card">' +
             '<div class="wipe-viewport" id="sp3-vp">' +
-              '<video class="wipe-video" id="sp3-out" src="' + esc(sp.output.src) + '" poster="' + esc(sp.output.poster || '') + '" muted loop playsinline preload="metadata"></video>' +
+              '<video class="wipe-video" id="sp3-out" src="' + esc(sp.output.src) + '" poster="' + esc(sp.output.poster || '') + '" data-media-duration="' + esc(sp.output.duration) + '" muted loop playsinline preload="none" data-media-preload="metadata"></video>' +
               '<div class="wipe-left-clip">' +
-                '<video class="wipe-video" id="sp3-prx" src="' + esc(sp.proxy.src) + '" poster="' + esc(sp.proxy.poster || '') + '" muted loop playsinline preload="metadata"></video>' +
+                '<video class="wipe-video" id="sp3-prx" src="' + esc(sp.proxy.src) + '" poster="' + esc(sp.proxy.poster || '') + '" data-media-duration="' + esc(sp.proxy.duration) + '" muted loop playsinline preload="none" data-media-preload="metadata"></video>' +
               '</div>' +
               '<div class="vp-badge vp-tl">L1 BLOCKOUT (' + esc(sp.agent) + ')</div>' +
               '<div class="vp-badge vp-tr">SEEDANCE 2.5 · R ' + sp.scores.R.toFixed(2) + ' · Q3 ' + sp.scores.Q3.toFixed(1) + '</div>' +
@@ -741,7 +742,7 @@
           '</div>' +
           '<div class="browser-native-grid">' +
             '<article class="vid-card"><div class="vid-head"><span>Native · text only</span><span class="mono">Mean ' + nc.native_scores.mean.toFixed(2) + '</span></div>' +
-            '<div class="vid-box"><video src="' + esc(nc.native_video.src) + '" poster="' + esc(nc.native_video.poster || '') + '" aria-label="Native text-only video" muted loop playsinline preload="metadata" controls></video></div></article>' +
+            '<div class="vid-box"><video src="' + esc(nc.native_video.src) + '" poster="' + esc(nc.native_video.poster || '') + '" aria-label="Native text-only video" muted loop playsinline preload="none" data-media-preload="metadata" controls></video></div></article>' +
             '<article class="vid-card"><div class="vid-head"><span>' + esc(nc.level + ' proxy / ' + nc.backend) + '</span><span class="mono ' + vCls + '">Mean ' + nc.proxy_scores.mean.toFixed(2) + '</span></div>' +
               browserPairMarkup({proxy:nc.proxy_video, output:nc.conditioned_video}, nc.title) + '</article></div>' + renderNativeScores(nc);
         mountBrowserPairs(mount);
@@ -793,7 +794,7 @@
       vids.forEach((v) => { if (play) safePlay(v); else v.pause(); });
     });
     document.getElementById('vid-restart-all').addEventListener('click', () => {
-      mount.querySelectorAll('video').forEach((v) => { v.currentTime = 0; safePlay(v); });
+      mount.querySelectorAll('video').forEach((v) => { v.currentTime = 0; });
     });
 
     render();
@@ -1386,21 +1387,21 @@
     }
   }
 
-  // Viewport-aware autoplay discipline
   if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        en.target.querySelectorAll('video').forEach((v) => {
-          if (en.isIntersecting && en.target.id !== 'intro-video' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) safePlay(v);
-          else { try { v.pause(); } catch (_) {} }
-        });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) pauseIn(target);
       });
-    }, { threshold: 0.12 });
+    });
     ['intro-video', 'clay-showcase', 'video-showcase'].forEach((id) => {
-      const sec = document.getElementById(id);
-      if (sec) io.observe(sec);
+      const section = document.getElementById(id);
+      if (section) observer.observe(section);
     });
   }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) pauseIn(document);
+  });
 
   initChromeAndIntro();
   initClayShowcase();

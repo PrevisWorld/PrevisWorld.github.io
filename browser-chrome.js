@@ -1,24 +1,6 @@
 /* Small presentation enhancements; benchmark data remains in showcase-bundle.js. */
 (() => {
   'use strict';
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (reduced.matches) {
-    document.querySelectorAll('video[autoplay]').forEach(video => {
-      video.removeAttribute('autoplay');
-      video.pause();
-    });
-  }
-
-  if (reduced.matches) {
-    const pauseAutomatic = root => root.querySelectorAll('video[autoplay]').forEach(video => {
-      video.removeAttribute('autoplay'); video.pause();
-    });
-    ['clay-task-bar', 'clay-stage-mount', 'vid-stage-mount'].forEach(id => {
-      const mount = document.getElementById(id);
-      if (mount) new MutationObserver(() => pauseAutomatic(mount)).observe(mount, { childList: true, subtree: true });
-    });
-  }
-
   const nav = [...document.querySelectorAll('.main-nav a[href^="#"]')];
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {

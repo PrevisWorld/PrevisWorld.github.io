@@ -6,8 +6,9 @@
 <meta content="How much 3D is enough? Explore PrevisWorld: 205 independent creative tasks, three levels of previsualization, and evidence-grounded evaluation of agentic video creation." name="description"/>
 <meta content="#F3EEE3" name="theme-color"/><title>PrevisWorld</title>
 <link href="assets/favicon.svg" rel="icon"/><link href="assets/v6/fonts/fonts.css" rel="stylesheet"/><link href="editorial.css?v=polish-20261123" rel="stylesheet"/>
-<script defer="" src="showcase-bundle.js"></script><script defer="" src="extended-cases.js"></script><script defer="" src="curated-e2e.js?v=polish-20261123"></script><script defer="" src="media-compare.js?v=20261124-draggable"></script><script defer="" src="editorial.js?v=20261124-paper"></script><script defer="" src="leaderboards.js?v=polish-20261123"></script>
-<link href="toc-showcase.css?v=20261124-two-column" rel="stylesheet"/><script defer="" src="toc-showcase-data.js?v=20261123"></script><script defer="" src="toc-showcase.js?v=20261124-concise"></script>
+<script defer="" src="showcase-bundle.js"></script><script defer="" src="extended-cases.js"></script><script defer="" src="curated-e2e.js?v=polish-20261123"></script><script defer="" src="media-compare.js?v=20261124-draggable"></script><script defer="" src="editorial.js?v=20261202-cover-autoplay"></script><script defer="" src="leaderboards.js?v=polish-20261123"></script>
+<link href="toc-showcase.css?v=20261124-two-column" rel="stylesheet"/><script defer="" src="toc-showcase-data.js?v=20261123"></script><script defer="" src="toc-showcase.js?v=20261202-manual-play"></script>
+<script defer src="media-preload.js?v=20261202"></script>
 <link href="paper-alignment.css?v=20261124-coverage" rel="stylesheet"/><script defer src="benchmark-coverage.js?v=20261124"></script>
 <link href="cover-comparison.css?v=20261124-drag2" rel="stylesheet"/>
 <link href="diagonal-comparison.css?v=20261124-final" rel="stylesheet"/>
@@ -18,7 +19,7 @@
 <header class="masthead"><a class="brand" href="#top">Previs<span>World</span></a><nav aria-label="Main navigation"><a href="#levels">Levels &amp; cases</a><a href="#findings">Findings</a><a href="#e2e">End-to-end</a><a href="#benchmark">Benchmark</a><a href="explore.html">Case library</a></nav></header>
 <main id="main">
 <section aria-labelledby="cover-title" class="cinema-cover" id="top">
-<div class="cover-comparison" id="cover-comparison"><div class="media-cell"><video aria-hidden="true" autoplay="" id="cover-proxy" loop="" muted="" playsinline="" poster="assets/v6/hero-l1-proxy.jpg" preload="auto" src="assets/v6/hero-l1-proxy.mp4"></video></div><div class="media-cell"><video aria-hidden="true" autoplay="" id="cover-reel" loop="" muted="" playsinline="" poster="assets/v6/hero-l1-output.jpg" preload="auto" src="assets/v6/hero-l1-output.mp4"></video></div></div><div class="cover-shade"></div>
+<div class="cover-comparison" id="cover-comparison"><div class="media-cell"><video aria-hidden="true" id="cover-proxy" loop="" muted="" playsinline="" poster="assets/v6/hero-l1-proxy.jpg" preload="none" data-media-preload="auto" src="assets/v6/hero-l1-proxy.mp4"></video></div><div class="media-cell"><video aria-hidden="true" id="cover-reel" loop="" muted="" playsinline="" poster="assets/v6/hero-l1-output.jpg" preload="none" data-media-preload="auto" src="assets/v6/hero-l1-output.mp4"></video></div></div><div class="cover-shade"></div>
 <div class="cover-pair-labels" aria-label="Cover comparison: L1 3D proxy on the left; matching generated video on the right"><span>L1 · 3D proxy</span><span>Generated video</span></div>
 <div class="wrap cover-inner"><div class="cover-copy"><p class="eyebrow">From the scene to the screen</p><h1 id="cover-title">Previs<br/>World</h1><p class="cover-paper">Benchmarking Agentic Video Creation<br/>through Multi-Level 3D Previsualization</p><p class="cover-deck">An agent builds the scene.<br/>A video model brings it to life.</p><div class="resources">
 <a class="button dark" href="explore.html">Explore the benchmark</a>
@@ -27,7 +28,7 @@
 <a class="button cover-paper-link" href="https://huggingface.co/datasets/PrevisWorld/PrevisWorld" rel="noopener" target="_blank">Hugging Face</a>
 <a class="button cover-paper-link" href="https://github.com/PrevisWorld/PrevisWorld" rel="noopener" target="_blank">GitHub</a>
 </div></div>
-<div class="cover-bottom"><div class="cover-stats"><span><b>205</b> creative tasks</span><span class="cover-inputs"><b>3</b> input modalities</span><span><b>3</b> proxy levels</span><span><b>8</b> code agents</span><span><b>6</b> video models</span></div><button aria-label="Pause background video" id="cover-toggle">Ⅱ</button></div></div>
+<div class="cover-bottom"><div class="cover-stats"><span><b>205</b> creative tasks</span><span class="cover-inputs"><b>3</b> input modalities</span><span><b>3</b> proxy levels</span><span><b>8</b> code agents</span><span><b>6</b> video models</span></div><button aria-label="Play background video" id="cover-toggle" type="button">▶</button></div></div>
 </section>
 <section class="wrap section" id="benchmark">
 <div class="section-heading"><div><p class="eyebrow">The benchmark</p><h2>Follow the creative intent through the pipeline.</h2></div><p>Trace the same creative goal through proxy construction and video generation.</p></div>
