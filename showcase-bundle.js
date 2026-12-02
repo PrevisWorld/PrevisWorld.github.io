@@ -8314,7 +8314,7 @@ window.P2V_BUNDLE = {
       "detail": "Detailed L3 proxies preserve image spatial layout and video event ordering significantly better than L1, demonstrating why structural detail should be allocated selectively where source constraints require it."
     }
   ],
-  "bibtex": "@article{previsworld2026,\n  title   = {PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization},\n  author  = {PrevisWorld Team},\n  year    = {2026},\n  note    = {Working manuscript; 205 tasks across T2C, I2C, and V2C at L1--L3}\n}",
+  "bibtex": "@misc{jiang2026previsworldbenchmarkingagenticvideo,\n  title={PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization},\n  author={Chenxing Jiang and Zihao Yang and Zhaohai Li and Xinyu Fang and Shifeng Liu and Songtao Jiang and Shuming Liu and Xin Zhou and Zongchuang Zhao and Zichao Nie and Sibo Song and Sirui Zhao and Bang Zhang and Yawen Zeng and Shaofeng Zhang and Dayiheng Liu and Fei Huang and Yu Cheng and Bo Zheng and Xiaoyong Zhu and Houwen Peng and Zhibo Yang},\n  year={2026},\n  eprint={2612.02018},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.02018},\n}",
   "showcases": {
     "l1_spotlight": [
       {

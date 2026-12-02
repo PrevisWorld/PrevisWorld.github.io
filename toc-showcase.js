@@ -20,8 +20,6 @@
   let cases = [], agents = [], modality = 'all', selected = '', level = 'all';
   let sharedTime = 0, sharedDuration = 0, generation = 0;
   let playing = false, synchronizing = false, looping = false;
-  let userPaused = false;
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let proxyAbort = new AbortController(), referenceAbort = new AbortController();
   let tierComparisons = [];
   const iconPaths = {text:'<path d="M5 3h10l4 4v14H5Z M14 3v5h5 M8 12h8 M8 16h6"/>', image:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/>', video:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4Z M7 4v16 M17 4v16"/>', content:'<path d="m12 3 9 5-9 5-9-5 9-5ZM3 8v9l9 5 9-5V8 M12 13v9"/>', dynamics:'<path d="M3 12h4l3-8 4 16 3-8h4"/>', camera:'<rect x="3" y="6" width="13" height="13" rx="2"/><path d="m16 10 5-3v11l-5-3 M7 6l1-3h4l1 3"/>'};
@@ -49,27 +47,34 @@
     comparisonVideos().forEach(video => video.pause());
     drawTransport();
   }
-  function reconcilePlayback() {
-    const box = grid.getBoundingClientRect();
-    const visible = box.top < innerHeight - 40 && box.bottom > 100;
-    const eligible = visible && !document.hidden && !document.querySelector('dialog[open]');
-    if (!eligible) { if (playing) pauseAll(); return; }
-    if (!playing && !userPaused && !reducedMotion.matches) playTogether();
+  function pauseIfUnavailable() {
+    if (playing && (document.hidden || document.querySelector('dialog[open]'))) pauseAll();
   }
-  function loadVideo(video) {
-    if (video.hasAttribute('src')) { if (video.error) video.load(); return; }
-    video.src = video.dataset.src;
-    video.controls = false;
-    video.preload = 'auto';
-    video.load();
+  function loadVideo(video, preload = 'auto') {
+    video.preload = preload;
+    if (!video.hasAttribute('src')) video.src = video.dataset.src;
+    else if (video.error) video.load();
+  }
+  function isOnscreen(video) {
+    const rect = video.getBoundingClientRect();
+    return rect.top < innerHeight && rect.bottom > 0 && rect.left < innerWidth && rect.right > 0;
   }
   function seekVideo(video, time) {
     video.dataset.pendingTime = String(Math.max(0, time));
     if (video.readyState > 0) {
       const duration = finiteDuration(video);
-      video.currentTime = Math.max(0, Math.min(time, duration > 0 ? duration - .02 : time));
+      const target = Math.max(0, Math.min(time, duration > 0 ? duration - .02 : time));
+      if (video.currentTime !== target) video.currentTime = target;
       delete video.dataset.pendingTime;
     }
+  }
+  function seekTogether(time, loadVisible = false) {
+    sharedTime = time;
+    comparisonVideos().forEach(video => {
+      if (loadVisible && !video.hasAttribute('src') && isOnscreen(video)) loadVideo(video, 'metadata');
+      seekVideo(video, sharedTime);
+    });
+    drawTransport();
   }
   async function playTogether(restart = false) {
     pauseAll();
@@ -103,7 +108,7 @@
   function videoMarkup(media, label, caption, kind = 'proxy') {
     if (!media?.src) return `<figure class="toc-clip"><figcaption>${caption}</figcaption><div class="toc-unavailable">Clip unavailable</div></figure>`;
     const poster = media.poster ? ` poster="${esc(media.poster)}"` : '';
-    return `<figure class="toc-clip" data-kind="${kind}"><figcaption>${caption}</figcaption><video muted playsinline preload="none"${poster} data-src="${esc(media.src)}" data-duration="${Number(media.duration) || 0}" aria-label="${esc(label)}"></video><p class="toc-clip-error" role="status"></p></figure>`;
+    return `<figure class="toc-clip" data-kind="${kind}"><figcaption>${caption}</figcaption><video muted playsinline preload="none" data-media-preload="metadata"${poster} data-src="${esc(media.src)}" data-duration="${Number(media.duration) || 0}" aria-label="${esc(label)}"></video><p class="toc-clip-error" role="status"></p></figure>`;
   }
   function bindVideos(container, abort) {
     container.querySelectorAll('video').forEach(video => {
@@ -118,7 +123,6 @@
       });
       on('ended', loopTogether);
       on('error', () => {
-        userPaused = true;
         pauseAll();
         video.closest('.toc-clip').querySelector('.toc-clip-error').textContent = 'This video could not load. Press Play to retry.';
         status.textContent = 'A video could not load. Press Play to retry.';
@@ -188,17 +192,17 @@
     $('#toc-showcase-spec-grid').innerHTML=specifications.map(key=>`<div><h5>${key.toUpperCase()} · ${levelNames[key]}</h5><p>${esc(item.levels[key])}</p></div>`).join('');
   }
   function renderGrid() {
-    pauseAll(); userPaused=false; tierComparisons.forEach(c=>c.destroy()); tierComparisons=[];
+    pauseAll(); tierComparisons.forEach(c=>c.destroy()); tierComparisons=[];
     disposeVideos(grid,proxyAbort); proxyAbort=new AbortController();
     const item=cases.find(item=>item.id===selected);
     if(!item){grid.innerHTML='';return;}
-    const shownLevels=level==='all'?levels:[level]; sharedTime=0; status.textContent='';
+    const shownLevels=level==='all'?levels:[level]; status.textContent='';
     grid.dataset.level=level;
     grid.setAttribute('aria-label',`${agents.length} agents, ${level==='all'?'three independent levels in draggable diagonal splits':level.toUpperCase()}, ${item.title}`);
     $('#toc-level-help').textContent=level==='all'?'Independent L1, L2 and L3 runs · drag either diagonal divider to inspect a level.':`${level.toUpperCase()} · ${levelNames[level]} · one independent run per agent.`;
     grid.innerHTML=agents.map(agent=>`<article class="toc-agent-card" data-agent="${esc(agent.id)}"><h4>${agent.icon?`<img src="${esc(agent.icon)}" alt="" loading="lazy" width="22" height="22">`:''}${esc(agent.name || agent.label || agent.id)}</h4><div class="toc-tier-stage" data-tiers="${shownLevels.length}">${shownLevels.map(key=>`<div class="toc-level-slice" data-level="${key}">${videoMarkup(item.videos?.[agent.id]?.[key],`${agent.name || agent.label || agent.id} ${key.toUpperCase()} proxy for ${item.title}`,`${key.toUpperCase()} · ${levelNames[key]}`)}</div>`).join('')}</div></article>`).join('');
     if(shownLevels.length>1)grid.querySelectorAll('.toc-tier-stage').forEach(stage=>tierComparisons.push(window.P2VDiagonal(stage,{cells:[...stage.querySelectorAll('.toc-level-slice')],labels:shownLevels.map(key=>key.toUpperCase())})));
-    bindVideos(grid,proxyAbort); drawTransport(); reconcilePlayback();
+    bindVideos(grid,proxyAbort); seekTogether(0);
   }
   function renderCase() {
     pauseAll();
@@ -232,19 +236,15 @@
     $$('#toc-showcase-levels button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     renderGrid();
   });
-  playButton.addEventListener('click', () => { userPaused=playing; if (playing) pauseAll(); else playTogether(); });
-  $('#toc-showcase-restart').addEventListener('click', () => { userPaused=false; playTogether(true); });
-  seekRange.addEventListener('input', () => {
-    sharedTime = Number(seekRange.value);
-    comparisonVideos().forEach(video => { loadVideo(video); seekVideo(video, sharedTime); });
-    drawTransport();
+  playButton.addEventListener('click', () => { if (playing) pauseAll(); else playTogether(); });
+  $('#toc-showcase-restart').addEventListener('click', () => seekTogether(0));
+  seekRange.addEventListener('input', () => seekTogether(Number(seekRange.value), true));
+  document.addEventListener('visibilitychange', pauseIfUnavailable);
+  const sectionObserver = new IntersectionObserver(entries => {
+    if (playing && !entries[entries.length - 1].isIntersecting) pauseAll();
   });
-  document.addEventListener('visibilitychange', reconcilePlayback);
-  reducedMotion.addEventListener('change', reconcilePlayback);
-  // One shared player drives every agent and level, including offscreen cards.
-  const sectionObserver = new IntersectionObserver(reconcilePlayback, {threshold:[0,.05,.2]});
   sectionObserver.observe(grid);
-  const dialogObserver = new MutationObserver(reconcilePlayback);
+  const dialogObserver = new MutationObserver(pauseIfUnavailable);
   document.querySelectorAll('dialog').forEach(dialog => dialogObserver.observe(dialog, {attributes: true, attributeFilter: ['open']}));
   function refresh() {
     pauseAll();
