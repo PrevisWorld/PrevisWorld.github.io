@@ -95,8 +95,9 @@ const coverVideos=$$('#cover-comparison video');
 const [coverProxy,cover]=coverVideos,coverToggle=$('#cover-toggle');
 const coverSection=$('#top'),coverMotion=matchMedia('(prefers-reduced-motion: reduce)');
 const fragmentTarget=document.getElementById(location.hash.slice(1));
-let coverPositionReady=!fragmentTarget||coverSection.contains(fragmentTarget);
-let coverVisible=false,coverPlaying=false,coverStarting=false,coverGeneration=0,coverAutoplayPending=true;
+const coverVisibilityThreshold=.12;
+let coverPositionReady=!fragmentTarget||coverSection.contains(fragmentTarget)||fragmentTarget.contains(coverSection);
+let coverVisible=false,coverPlaying=false,coverStarting=false,coverGeneration=0,coverAutoEnabled=true;
 function coverState(){
  coverToggle.textContent=coverPlaying?'Ⅱ':'▶';
  coverToggle.setAttribute('aria-label',coverPlaying?'Pause background video':'Play background video');
@@ -113,33 +114,35 @@ function syncCover(){
 }
 async function playCover(){
  if(!coverVisible||document.hidden||document.querySelector('dialog[open]'))return;
- coverAutoplayPending=false;
  coverPlaying=true;coverStarting=true;
  const token=++coverGeneration;
  coverState();
  const results=await playVideos(coverVideos);
  if(token!==coverGeneration)return;
- if(results.some(result=>result.status==='rejected')){pauseCover();return}
+ if(results.some(result=>result.status==='rejected')){stopCoverAfterError();return}
  coverStarting=false;syncCover();
 }
+function stopCoverAfterError(){coverAutoEnabled=false;pauseCover()}
 function autoplayCover(){
- if(coverPositionReady&&coverAutoplayPending&&!coverMotion.matches)playCover();
+ if(coverPositionReady&&coverAutoEnabled&&!coverPlaying&&!coverMotion.matches)playCover();
 }
 coverState();
 cover.addEventListener('timeupdate',()=>{if(coverPlaying&&!coverStarting)syncCover()});
-coverVideos.forEach(v=>v.addEventListener('error',pauseCover));
-coverToggle.addEventListener('click',()=>{if(coverPlaying)pauseCover();else playCover()});
+coverVideos.forEach(v=>v.addEventListener('error',stopCoverAfterError));
+coverToggle.addEventListener('click',()=>{
+ coverAutoEnabled=!coverPlaying;
+ if(coverPlaying)pauseCover();else playCover();
+});
+$$('dialog').forEach(dialog=>dialog.addEventListener('close',autoplayCover));
 new IntersectionObserver(([entry])=>{
- coverVisible=entry.isIntersecting;
- document.body.classList.toggle('cover-visible',coverVisible);
+ coverVisible=entry.isIntersecting&&entry.intersectionRatio>=coverVisibilityThreshold;
+ document.body.classList.toggle('cover-visible',entry.isIntersecting);
  if(coverVisible)autoplayCover();
- else if(coverPlaying)pauseCover();
-}).observe(coverSection);
-if(!coverPositionReady)window.addEventListener('load',()=>requestAnimationFrame(()=>{
- coverPositionReady=true;
- const {top,bottom}=coverSection.getBoundingClientRect();
- if(top<innerHeight&&bottom>0)autoplayCover();
-}),{once:true});
+ else{
+  coverPositionReady=true;
+  if(coverPlaying)pauseCover();
+ }
+},{threshold:coverVisibilityThreshold}).observe(coverSection);
 
 const levelInfo={L1:['Blockout','Layout, trajectories, occlusion and camera staging.'],L2:['Structured','Task-relevant parts, articulation, actions and contacts.'],L3:['Detailed','Local part structure, fine contact and relevant deformation.']};
 const casePriority=['t2c_scene-case0014','v2c_hb2_film_041','v2c_b2x_rob_02','ed_case_0001','t2c_zhouxin-case0019','t2c_scene-case0031'];
