@@ -7,6 +7,7 @@ const clock=t=>`${Math.floor((t||0)/60)}:${String(Math.floor((t||0)%60)).padStar
 const controllers=new Set();
 function pauseAll(){controllers.forEach(c=>c.pause());pauseCover()}
 function playVideos(videos){
+ window.P2VMediaPreload?.prioritize?.(videos);
  return Promise.allSettled(videos.map(video=>{
   if(video.error)video.load();
   return video.play();
@@ -196,15 +197,71 @@ $('#backend-cases').addEventListener('click',e=>{const b=e.target.closest('butto
 $('#backend-levels').addEventListener('click',e=>{const b=e.target.closest('button[data-level]');if(b){backendLevel=b.dataset.level;pressed($('#backend-levels'),b);renderBackends()}});
 $('#backend-view').addEventListener('click',e=>{const b=e.target.closest('button[data-view]');if(b){backendView=b.dataset.view;pressed($('#backend-view'),b);backendComparisons.forEach(v=>v.setMode(backendView))}});
 renderBackends();
-let agentComparisons=[],agentController,agentCaseId=C.agents[0].id;
-$('#agent-cases').innerHTML=C.agents.map(c=>`<button class="case-choice" data-case="${esc(c.id)}" aria-pressed="${c.id===agentCaseId}"><img src="${esc(c.entries[0].output.poster)}" alt="" loading="lazy"><span>${esc(c.title)}</span></button>`).join('');
-function renderAgents(){
- agentController?.destroy();agentComparisons.forEach(c=>c.destroy());const c=C.agents.find(c=>c.id===agentCaseId);$('#agent-case-title').textContent=c.title;$('#agent-config').textContent=`${c.level} · Seedance 2.5`;
- $('#agent-grid').innerHTML=c.entries.map(e=>`<article class="agent-pair-column"><h4><img src="${esc(e.icon)}" alt="" loading="lazy">${esc(e.agent_name)}</h4><div class="agent-diagonal">${pairMarkup(e)}</div></article>`).join('');
- agentComparisons=$$('.agent-diagonal',$('#agent-grid')).map(root=>window.P2VCompare(root));
- agentController=syncPlayer($('#agent-grid'),$('#agent-transport'));
+const agentGrid=$('#agent-grid'),agentCases=$('#agent-cases'),agentViews=new Map();
+let agentView,agentController,agentComparisons=[];
+agentCases.innerHTML=C.agents.map(c=>`<button class="case-choice" data-case="${esc(c.id)}" aria-pressed="${c===C.agents[0]}"><img src="${esc(c.entries[0].output.poster)}" alt="" loading="lazy"><span>${esc(c.title)}</span></button>`).join('');
+
+function getAgentView(c){
+ if(!agentViews.has(c)){
+  const template=document.createElement('template');
+  template.innerHTML=c.entries.map(e=>`<article class="agent-pair-column"><h4><img src="${esc(e.icon)}" alt="" loading="lazy">${esc(e.agent_name)}</h4><div class="agent-diagonal">${pairMarkup(e)}</div></article>`).join('');
+  const videos=$$('video',template.content);
+  videos.forEach(video=>{
+   video.dataset.src=video.getAttribute('src');
+   video.removeAttribute('src');
+  });
+  const fragment=document.createDocumentFragment();
+  fragment.append(template.content);
+  agentViews.set(c,{case:c,fragment,videos});
+ }
+ return agentViews.get(c);
 }
-$('#agent-cases').addEventListener('click',e=>{const b=e.target.closest('button[data-case]');if(b){agentCaseId=b.dataset.case;pressed($('#agent-cases'),b);renderAgents()}});renderAgents();
+function releaseAgentVideo(video){
+ if(!video.hasAttribute('src'))return;
+ video.preload='none';
+ video.removeAttribute('src');
+ video.load();
+}
+function trimAgentViews(){
+ for(const [c,view] of agentViews){
+  if(agentViews.size<=3)break;
+  if(view===agentView)continue;
+  agentViews.delete(c);
+  view.videos.forEach(releaseAgentVideo);
+ }
+}
+function renderAgents(c){
+ const nextView=getAgentView(c);
+ agentController?.destroy();
+ agentComparisons.forEach(comparison=>comparison.destroy());
+ if(agentView){
+  agentView.fragment.append(...agentGrid.children);
+  agentView.videos.forEach(video=>{
+   if(!video.readyState&&video.networkState===video.NETWORK_LOADING)releaseAgentVideo(video);
+  });
+ }
+ agentView=nextView;
+ agentViews.delete(c);
+ agentViews.set(c,agentView);
+ trimAgentViews();
+ $('#agent-case-title').textContent=c.title;
+ $('#agent-config').textContent=`${c.level} · Seedance 2.5`;
+ agentView.videos.forEach(video=>{
+  if(!video.hasAttribute('src'))video.src=video.dataset.src;
+  if(video.currentTime)video.currentTime=0;
+ });
+ agentGrid.append(agentView.fragment);
+ agentComparisons=$$('.agent-diagonal',agentGrid).map(root=>window.P2VCompare(root));
+ agentController=syncPlayer(agentGrid,$('#agent-transport'));
+}
+agentCases.addEventListener('click',e=>{
+ const button=e.target.closest('button[data-case]');
+ const c=C.agents.find(item=>item.id===button?.dataset.case);
+ if(!c||c===agentView.case)return;
+ pressed(agentCases,button);
+ renderAgents(c);
+});
+renderAgents(C.agents[0]);
 const constructionRows=[['T2C',75.5,53.3],['I2C',72.8,52.2],['V2C',49.6,29.3]];
 $('#construction-bars').innerHTML=constructionRows.map(([name,persistence,interaction])=>`<div class="construction-row"><b>${name}</b><div><div class="cp-bar"><i style="width:${persistence}%"></i><span>${persistence.toFixed(1)}%</span></div><div class="cp-bar interaction"><i style="width:${interaction}%"></i><span>${interaction.toFixed(1)}%</span></div></div></div>`).join('');
 

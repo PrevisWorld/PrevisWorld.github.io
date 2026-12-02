@@ -86,6 +86,7 @@
     playing = true;
     const token = ++generation;
     drawTransport();
+    window.P2VMediaPreload?.prioritize(targets);
     const results = await Promise.allSettled(targets.map(video => {
       video.closest('.toc-clip').querySelector('.toc-clip-error').textContent = '';
       loadVideo(video);

@@ -8625,13 +8625,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/7b73b83db7e6.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/7b73b83db7e6.mp4",
               "poster": "assets/media/showcases/e2e_agents/7b73b83db7e6.jpg",
               "duration": 20.0,
               "sha256_prefix": "7b73b83db7e6"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/74f9a502d503.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/74f9a502d503.mp4",
               "poster": "assets/media/showcases/e2e_agents/74f9a502d503.jpg",
               "duration": 20.04,
               "sha256_prefix": "74f9a502d503"
@@ -8655,13 +8655,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/e8b9c405cf85.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/e8b9c405cf85.mp4",
               "poster": "assets/media/showcases/e2e_agents/e8b9c405cf85.jpg",
               "duration": 20.0,
               "sha256_prefix": "e8b9c405cf85"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/f77428d3a2ea.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/f77428d3a2ea.mp4",
               "poster": "assets/media/showcases/e2e_agents/f77428d3a2ea.jpg",
               "duration": 20.04,
               "sha256_prefix": "f77428d3a2ea"
@@ -8685,13 +8685,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/0b090d3fde93.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/0b090d3fde93.mp4",
               "poster": "assets/media/showcases/e2e_agents/0b090d3fde93.jpg",
               "duration": 20.0,
               "sha256_prefix": "0b090d3fde93"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/917ff5a6adcb.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/917ff5a6adcb.mp4",
               "poster": "assets/media/showcases/e2e_agents/917ff5a6adcb.jpg",
               "duration": 20.0,
               "sha256_prefix": "917ff5a6adcb"
@@ -8715,13 +8715,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/ce65e85736e0.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/ce65e85736e0.mp4",
               "poster": "assets/media/showcases/e2e_agents/ce65e85736e0.jpg",
               "duration": 20.0,
               "sha256_prefix": "ce65e85736e0"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/93abc44ed9ee.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/93abc44ed9ee.mp4",
               "poster": "assets/media/showcases/e2e_agents/93abc44ed9ee.jpg",
               "duration": 20.0,
               "sha256_prefix": "93abc44ed9ee"
@@ -8745,13 +8745,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/faa001e63d83.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/faa001e63d83.mp4",
               "poster": "assets/media/showcases/e2e_agents/faa001e63d83.jpg",
               "duration": 20.0,
               "sha256_prefix": "faa001e63d83"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/4dcf6fbc7e0d.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/4dcf6fbc7e0d.mp4",
               "poster": "assets/media/showcases/e2e_agents/4dcf6fbc7e0d.jpg",
               "duration": 20.04,
               "sha256_prefix": "4dcf6fbc7e0d"
@@ -8775,13 +8775,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/6477ed64b9cd.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/6477ed64b9cd.mp4",
               "poster": "assets/media/showcases/e2e_agents/6477ed64b9cd.jpg",
               "duration": 20.0,
               "sha256_prefix": "6477ed64b9cd"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/a7bf40fdcbe6.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/a7bf40fdcbe6.mp4",
               "poster": "assets/media/showcases/e2e_agents/a7bf40fdcbe6.jpg",
               "duration": 20.0,
               "sha256_prefix": "a7bf40fdcbe6"
@@ -8805,13 +8805,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/e6acb36912fc.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/e6acb36912fc.mp4",
               "poster": "assets/media/showcases/e2e_agents/e6acb36912fc.jpg",
               "duration": 20.0,
               "sha256_prefix": "e6acb36912fc"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/840856d08c75.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/840856d08c75.mp4",
               "poster": "assets/media/showcases/e2e_agents/840856d08c75.jpg",
               "duration": 20.0,
               "sha256_prefix": "840856d08c75"
@@ -8847,13 +8847,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/ef9be3a95233.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/ef9be3a95233.mp4",
               "poster": "assets/media/showcases/e2e_agents/ef9be3a95233.jpg",
               "duration": 15.0,
               "sha256_prefix": "ef9be3a95233"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/92df7fd300fe.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/92df7fd300fe.mp4",
               "poster": "assets/media/showcases/e2e_agents/92df7fd300fe.jpg",
               "duration": 15.04,
               "sha256_prefix": "92df7fd300fe"
@@ -8877,13 +8877,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/6a14833ab081.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/6a14833ab081.mp4",
               "poster": "assets/media/showcases/e2e_agents/6a14833ab081.jpg",
               "duration": 15.0,
               "sha256_prefix": "6a14833ab081"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/5c72db19905a.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/5c72db19905a.mp4",
               "poster": "assets/media/showcases/e2e_agents/5c72db19905a.jpg",
               "duration": 15.04,
               "sha256_prefix": "5c72db19905a"
@@ -8907,13 +8907,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/2d21265f9eaa.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/2d21265f9eaa.mp4",
               "poster": "assets/media/showcases/e2e_agents/2d21265f9eaa.jpg",
               "duration": 15.0,
               "sha256_prefix": "2d21265f9eaa"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/3a6bcd35bc87.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/3a6bcd35bc87.mp4",
               "poster": "assets/media/showcases/e2e_agents/3a6bcd35bc87.jpg",
               "duration": 15.0,
               "sha256_prefix": "3a6bcd35bc87"
@@ -8937,13 +8937,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/283ed90025da.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/283ed90025da.mp4",
               "poster": "assets/media/showcases/e2e_agents/283ed90025da.jpg",
               "duration": 15.0,
               "sha256_prefix": "283ed90025da"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/82ccc38053b4.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/82ccc38053b4.mp4",
               "poster": "assets/media/showcases/e2e_agents/82ccc38053b4.jpg",
               "duration": 15.0,
               "sha256_prefix": "82ccc38053b4"
@@ -8967,13 +8967,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/8cbf77d78795.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/8cbf77d78795.mp4",
               "poster": "assets/media/showcases/e2e_agents/8cbf77d78795.jpg",
               "duration": 15.0,
               "sha256_prefix": "8cbf77d78795"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/3d4eedfa90cb.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/3d4eedfa90cb.mp4",
               "poster": "assets/media/showcases/e2e_agents/3d4eedfa90cb.jpg",
               "duration": 15.04,
               "sha256_prefix": "3d4eedfa90cb"
@@ -8997,13 +8997,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/386ad3e248f7.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/386ad3e248f7.mp4",
               "poster": "assets/media/showcases/e2e_agents/386ad3e248f7.jpg",
               "duration": 15.0,
               "sha256_prefix": "386ad3e248f7"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/b427a182d77b.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/b427a182d77b.mp4",
               "poster": "assets/media/showcases/e2e_agents/b427a182d77b.jpg",
               "duration": 15.0,
               "sha256_prefix": "b427a182d77b"
@@ -9027,13 +9027,13 @@ window.P2V_BUNDLE = {
             "level": "L2",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/82ff4eccbbcb.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/82ff4eccbbcb.mp4",
               "poster": "assets/media/showcases/e2e_agents/82ff4eccbbcb.jpg",
               "duration": 15.0,
               "sha256_prefix": "82ff4eccbbcb"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/133d0db542d8.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/133d0db542d8.mp4",
               "poster": "assets/media/showcases/e2e_agents/133d0db542d8.jpg",
               "duration": 15.0,
               "sha256_prefix": "133d0db542d8"
@@ -9069,13 +9069,13 @@ window.P2V_BUNDLE = {
             "level": "L3",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/abb0e9c3a9e7.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/abb0e9c3a9e7.mp4",
               "poster": "assets/media/showcases/e2e_agents/abb0e9c3a9e7.jpg",
               "duration": 15.4,
               "sha256_prefix": "abb0e9c3a9e7"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/c2e30a4a92b9.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/c2e30a4a92b9.mp4",
               "poster": "assets/media/showcases/e2e_agents/c2e30a4a92b9.jpg",
               "duration": 16.04,
               "sha256_prefix": "c2e30a4a92b9"
@@ -9102,13 +9102,13 @@ window.P2V_BUNDLE = {
             "level": "L3",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/68d752afbeb3.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/68d752afbeb3.mp4",
               "poster": "assets/media/showcases/e2e_agents/68d752afbeb3.jpg",
               "duration": 15.4,
               "sha256_prefix": "68d752afbeb3"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/8a382262339a.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/8a382262339a.mp4",
               "poster": "assets/media/showcases/e2e_agents/8a382262339a.jpg",
               "duration": 16.04,
               "sha256_prefix": "8a382262339a"
@@ -9135,13 +9135,13 @@ window.P2V_BUNDLE = {
             "level": "L3",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/c0cc31c283da.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/c0cc31c283da.mp4",
               "poster": "assets/media/showcases/e2e_agents/c0cc31c283da.jpg",
               "duration": 15.0,
               "sha256_prefix": "c0cc31c283da"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/bbfe2744d07b.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/bbfe2744d07b.mp4",
               "poster": "assets/media/showcases/e2e_agents/bbfe2744d07b.jpg",
               "duration": 15.0,
               "sha256_prefix": "bbfe2744d07b"
@@ -9168,13 +9168,13 @@ window.P2V_BUNDLE = {
             "level": "L3",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/d677dcad033c.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/d677dcad033c.mp4",
               "poster": "assets/media/showcases/e2e_agents/d677dcad033c.jpg",
               "duration": 15.0,
               "sha256_prefix": "d677dcad033c"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/42b003d147ed.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/42b003d147ed.mp4",
               "poster": "assets/media/showcases/e2e_agents/42b003d147ed.jpg",
               "duration": 15.0,
               "sha256_prefix": "42b003d147ed"
@@ -9201,13 +9201,13 @@ window.P2V_BUNDLE = {
             "level": "L3",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/7a3ac6fd88ae.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/7a3ac6fd88ae.mp4",
               "poster": "assets/media/showcases/e2e_agents/7a3ac6fd88ae.jpg",
               "duration": 15.4,
               "sha256_prefix": "7a3ac6fd88ae"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/b7314133452c.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/b7314133452c.mp4",
               "poster": "assets/media/showcases/e2e_agents/b7314133452c.jpg",
               "duration": 16.04,
               "sha256_prefix": "b7314133452c"
@@ -9234,13 +9234,13 @@ window.P2V_BUNDLE = {
             "level": "L3",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/559406d8c87c.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/559406d8c87c.mp4",
               "poster": "assets/media/showcases/e2e_agents/559406d8c87c.jpg",
               "duration": 15.0,
               "sha256_prefix": "559406d8c87c"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/4e2ce00e18a8.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/4e2ce00e18a8.mp4",
               "poster": "assets/media/showcases/e2e_agents/4e2ce00e18a8.jpg",
               "duration": 15.0,
               "sha256_prefix": "4e2ce00e18a8"
@@ -9267,13 +9267,13 @@ window.P2V_BUNDLE = {
             "level": "L3",
             "backend": "Seedance 2.5",
             "proxy": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/b16e12c49c78.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/b16e12c49c78.mp4",
               "poster": "assets/media/showcases/e2e_agents/b16e12c49c78.jpg",
               "duration": 15.0,
               "sha256_prefix": "b16e12c49c78"
             },
             "output": {
-              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/233ef38a08562c3986e08aa63ba65288170e6b5b/assets/media/showcases/e2e_agents/944078febf71.mp4",
+              "src": "https://raw.githubusercontent.com/PrevisWorld/PrevisWorld.github.io/2d9bb15d69aa10049c8005c97bccf479cc33bb6d/assets/media/showcases/e2e_agents/944078febf71.mp4",
               "poster": "assets/media/showcases/e2e_agents/944078febf71.jpg",
               "duration": 15.0,
               "sha256_prefix": "944078febf71"

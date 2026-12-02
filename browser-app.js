@@ -66,6 +66,7 @@
 
   function safePlay(v) {
     if (!v) return;
+    window.P2VMediaPreload?.prioritize([v]);
     if (v.error) v.load();
     const p = v.play();
     if (p && typeof p.catch === 'function') p.catch(() => {});
