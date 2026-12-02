@@ -24,7 +24,7 @@ PrevisWorld — v10 / 2026-11-26
 - To-Clay 输入卡片标明任务模态、query 摘要、Scene / Motion / Camera 类别与 reference 来源；任务导航改为右侧分组缩略图列表。
 - 每个 To-Clay Agent 的 L1 / L2 / L3 合为一幅三段斜切视图，两条分隔线可拖动，保留单等级筛选。
 - 桌面端 To-Clay Agent 卡片固定为每行两个，宽屏也不切换为三列。
-- To-Clay 展示区会预加载临近视口的视频，点击播放后静音同步循环。切换案例或等级后等待再次点击播放。
+- To-Clay 展示区点击播放后静音同步循环。切换案例或等级后等待再次点击播放。
 - BlenderWorld 的 Finished video 改为无对应设置。
 - 首页、案例弹窗及案例库中的全部白模/生成视频配对展示统一使用可拖动斜切分屏，保留播放、暂停、进度及重播控制。
 - 以 20261124_v4 为基础，首页封面改为左侧 L1 白模、右侧对应生成视频的斜切分屏。
@@ -62,7 +62,7 @@ PrevisWorld — v10 / 2026-11-26
   Flower blooming、Stone statues。
 - Native hurt：Food volcano adventure、Rainy cemetery scene、Robot arms and bowl。
 - 八个 Agent 的配对白模/生成视频斜切矩阵，首个任务为 Basketball freestyle。
-- 案例视频会在临近视口时预加载，点击 Play 开始播放。对比播放器提供 Pause / Restart / 同步进度控制。
+- 页面会在浏览时分段预读本页可选案例的视频。点 Play 后优先缓冲正在播放的视频，准备好后继续后台预读。对比播放器提供 Pause / Restart / 同步进度控制。
 - 标题与说明按可用空间自然换行，Citation 固定展开并支持复制 BibTeX。
 
 部署

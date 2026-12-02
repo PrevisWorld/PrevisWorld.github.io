@@ -16,6 +16,7 @@ HERE = Path(__file__).resolve().parent
 DEFAULT_SITE_DIR = HERE.resolve()
 
 mimetypes.add_type("video/mp4", ".mp4")
+mimetypes.add_type("video/webm", ".webm")
 mimetypes.add_type("image/webp", ".webp")
 mimetypes.add_type("font/woff2", ".woff2")
 mimetypes.add_type("application/javascript", ".js")
@@ -30,8 +31,18 @@ class RangeRequestHandler(SimpleHTTPRequestHandler):
 
     def end_headers(self):
         self.send_header("Accept-Ranges", "bytes")
-        self.send_header("Cache-Control", "no-store")
+        self.send_header("Cache-Control", getattr(self, "_cache_control", "no-store"))
+        self._cache_control = "no-store"
         super().end_headers()
+
+    def send_file_headers(self, content_type, length, last_modified, etag):
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(length))
+        self.send_header("Last-Modified", last_modified)
+        if content_type.startswith("video/"):
+            self._cache_control = "public, max-age=300"
+            self.send_header("ETag", etag)
+        self.end_headers()
 
     def send_head(self):
         path = self.translate_path(self.path)
@@ -47,8 +58,11 @@ class RangeRequestHandler(SimpleHTTPRequestHandler):
         try:
             fs = os.fstat(f.fileno())
             size = fs.st_size
+            last_modified = self.date_time_string(fs.st_mtime)
+            etag = f'"{fs.st_mtime_ns:x}-{size:x}"'
             range_hdr = self.headers.get("Range")
-            if range_hdr:
+            if_range = self.headers.get("If-Range")
+            if range_hdr and (not if_range or if_range in (etag, last_modified)):
                 m = RANGE_RE.match(range_hdr.strip())
                 if m:
                     start_s, end_s = m.groups()
@@ -61,20 +75,14 @@ class RangeRequestHandler(SimpleHTTPRequestHandler):
                         return None
                     length = end - start + 1
                     self.send_response(HTTPStatus.PARTIAL_CONTENT)
-                    self.send_header("Content-type", ctype)
                     self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
-                    self.send_header("Content-Length", str(length))
-                    self.send_header("Last-Modified", self.date_time_string(fs.st_mtime))
-                    self.end_headers()
+                    self.send_file_headers(ctype, length, last_modified, etag)
                     f.seek(start)
                     self._range_remaining = length
                     return f
             self._range_remaining = None
             self.send_response(HTTPStatus.OK)
-            self.send_header("Content-type", ctype)
-            self.send_header("Content-Length", str(size))
-            self.send_header("Last-Modified", self.date_time_string(fs.st_mtime))
-            self.end_headers()
+            self.send_file_headers(ctype, size, last_modified, etag)
             return f
         except Exception:
             f.close()
