@@ -6198,7 +6198,7 @@ window.P2V_BUNDLE = {
   "leaderboards": {
     "upstream": {
       "schema": "previsworld-leaderboard-v1",
-      "updated": "2026-11-15",
+      "updated": "2026-12-04",
       "metric": "Proxy rubric pass rate",
       "score_unit": "ratio_0_to_1",
       "display_unit": "percent",
@@ -6227,12 +6227,17 @@ window.P2V_BUNDLE = {
         }
       },
       "subset_weights": {
-        "t2c": 315,
-        "i2c": 150,
-        "v2c": 150
+        "t2c": 105,
+        "i2c": 50,
+        "v2c": 50
       },
       "total_task_level_versions": 615,
       "source": {
+        "table": {
+          "name": "PrevisWorld manuscript, Table 3",
+          "file": "tabular/main_exp.tex",
+          "label": "tab:proxy_results"
+        },
         "t2c": {
           "name": "T2C.xlsx",
           "report_date": "2026-11-15"
@@ -6244,15 +6249,15 @@ window.P2V_BUNDLE = {
         "v2c": {
           "name": "T2C_I2C_V2C_summary_v2.html",
           "leaderboard_snapshot": "2026-11-06",
-          "status": "Retained from the previous leaderboard without changing scores."
+          "status": "Table 3 retains the previously reported V2C level scores."
         }
       },
       "methodology": {
-        "subset_overall": "T2C pools rubric counts across L1–L3. I2C uses the report's published Overall (equal-weighted levels); V2C retains its previous mean of level scores.",
-        "overall": "Task-count-weighted mean: (T2C Overall × 315 + I2C Overall × 150 + V2C Overall × 150) / 615.",
-        "t2c": "Rubric pass / (pass + fail + unresolved), pooling rubric counts across 105 cases per level and across levels for Overall. Unresolved is counted once as failure. XLSX cell precision is retained.",
-        "i2c": "Mean of per-case rubric pass rates across 50 cases per level. The source averages L1–L3 equally for Overall. Import the HTML numeric Rubric column, including its reported Overall, at the published two-decimal percentage precision; do not recompute Overall from rounded level scores.",
-        "v2c": "Filtered rubric scores transcribed from the supplied V2C image. Overall is recomputed from those reported level values; their original precision is retained.",
+        "subset_overall": "Each subset Overall is the arithmetic mean of its three displayed L1–L3 scores, rounded to two decimal places in percent.",
+        "overall": "Weight the displayed subset Overalls by their task counts: (T2C Overall × 105 + I2C Overall × 50 + V2C Overall × 50) / 205, rounded to two decimal places in percent.",
+        "t2c": "For each agent and level, pool rubric counts across 105 tasks. Count unresolved rubrics as failures. Level scores are taken at the precision printed in Table 3.",
+        "i2c": "For each agent and level, average per-task rubric pass rates across 50 tasks with equal task weights. Level scores are taken at the precision printed in Table 3.",
+        "v2c": "Use the reported filtered rubric pass rate for each agent and level across 50 tasks. Level scores are taken at the precision printed in Table 3.",
         "scope": "Proxy construction only. Level-specific rubrics differ. These scores do not measure downstream realism, fidelity, or final task fulfillment. No per-case scores are assigned to the displayed qualitative examples."
       },
       "rows": [
@@ -6264,11 +6269,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.7832939322301025,
-                "L2": 0.6607039815349106,
-                "L3": 0.5795334040296924
+                "L1": 0.7833,
+                "L2": 0.6607,
+                "L3": 0.5795
               },
-              "overall": 0.6612111292962357
+              "overall": 0.6745
             },
             "i2c": {
               "levels": {
@@ -6284,10 +6289,10 @@ window.P2V_BUNDLE = {
                 "L2": 0.367,
                 "L3": 0.298
               },
-              "overall": 0.39166666666666666
+              "overall": 0.3917
             }
           },
-          "overall": 0.5894170824850637,
+          "overall": 0.5962,
           "rank": 1
         },
         {
@@ -6298,11 +6303,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.7754137115839244,
-                "L2": 0.6595499134448932,
-                "L3": 0.5821845174973489
+                "L1": 0.7754,
+                "L2": 0.6595,
+                "L3": 0.5822
               },
-              "overall": 0.6597790507364976
+              "overall": 0.6724
             },
             "i2c": {
               "levels": {
@@ -6321,7 +6326,7 @@ window.P2V_BUNDLE = {
               "overall": 0.365
             }
           },
-          "overall": 0.5868868308650353,
+          "overall": 0.5934,
           "rank": 2
         },
         {
@@ -6332,11 +6337,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.7044917257683215,
-                "L2": 0.6024235429890363,
-                "L3": 0.531813361611877
+                "L1": 0.7045,
+                "L2": 0.6024,
+                "L3": 0.5318
               },
-              "overall": 0.6016775777414075
+              "overall": 0.6129
             },
             "i2c": {
               "levels": {
@@ -6352,10 +6357,10 @@ window.P2V_BUNDLE = {
                 "L2": 0.306,
                 "L3": 0.241
               },
-              "overall": 0.35733333333333334
+              "overall": 0.3573
             }
           },
-          "overall": 0.5461356699000705,
+          "overall": 0.5519,
           "rank": 3
         },
         {
@@ -6366,11 +6371,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.6572104018912529,
-                "L2": 0.5060588574725908,
-                "L3": 0.3849416755037116
+                "L1": 0.6572,
+                "L2": 0.5061,
+                "L3": 0.3849
               },
-              "overall": 0.4985679214402619
+              "overall": 0.5161
             },
             "i2c": {
               "levels": {
@@ -6389,7 +6394,7 @@ window.P2V_BUNDLE = {
               "overall": 0.3
             }
           },
-          "overall": 0.46463235000598785,
+          "overall": 0.4736,
           "rank": 4
         },
         {
@@ -6400,11 +6405,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.6193853427895981,
-                "L2": 0.4616272360069244,
-                "L3": 0.3812301166489926
+                "L1": 0.6194,
+                "L2": 0.4616,
+                "L3": 0.3812
               },
-              "overall": 0.4715630114566285
+              "overall": 0.4874
             },
             "i2c": {
               "levels": {
@@ -6420,10 +6425,10 @@ window.P2V_BUNDLE = {
                 "L2": 0.184,
                 "L3": 0.121
               },
-              "overall": 0.19833333333333333
+              "overall": 0.1983
             }
           },
-          "overall": 0.4020282091200617,
+          "overall": 0.4101,
           "rank": 5
         },
         {
@@ -6434,11 +6439,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.5074862096138691,
-                "L2": 0.3421811886901327,
-                "L3": 0.2608695652173913
+                "L1": 0.5075,
+                "L2": 0.3422,
+                "L3": 0.2609
               },
-              "overall": 0.3537234042553192
+              "overall": 0.3702
             },
             "i2c": {
               "levels": {
@@ -6457,7 +6462,7 @@ window.P2V_BUNDLE = {
               "overall": 0.149
             }
           },
-          "overall": 0.31680954852101717,
+          "overall": 0.3252,
           "rank": 6
         },
         {
@@ -6468,11 +6473,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.5342789598108747,
-                "L2": 0.3571840738603578,
-                "L3": 0.2136797454931071
+                "L1": 0.5343,
+                "L2": 0.3572,
+                "L3": 0.2137
               },
-              "overall": 0.3477905073649755
+              "overall": 0.3684
             },
             "i2c": {
               "levels": {
@@ -6488,10 +6493,10 @@ window.P2V_BUNDLE = {
                 "L2": 0.159,
                 "L3": 0.095
               },
-              "overall": 0.17300000000000001
+              "overall": 0.173
             }
           },
-          "overall": 0.3138439184064509,
+          "overall": 0.3244,
           "rank": 7
         },
         {
@@ -6502,11 +6507,11 @@ window.P2V_BUNDLE = {
           "subsets": {
             "t2c": {
               "levels": {
-                "L1": 0.3861308116627266,
-                "L2": 0.2360069244085401,
-                "L3": 0.1670201484623542
+                "L1": 0.3861,
+                "L2": 0.236,
+                "L3": 0.167
               },
-              "overall": 0.2483633387888707
+              "overall": 0.263
             },
             "i2c": {
               "levels": {
@@ -6525,7 +6530,7 @@ window.P2V_BUNDLE = {
               "overall": 0.129
             }
           },
-          "overall": 0.23608853937966548,
+          "overall": 0.2436,
           "rank": 8
         }
       ]

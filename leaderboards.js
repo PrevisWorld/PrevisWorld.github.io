@@ -36,19 +36,22 @@
       ? [{key:'overall',label:'Overall (%)'},{key:'t2c',label:'T2C'},{key:'i2c',label:'I2C'},{key:'v2c',label:'V2C'}]
       : [{key:'overall',label:'Overall (%)'},...['L1','L2','L3'].map(key=>({key,label:key}))];
     const query = $('#toc-search').value.trim().toLowerCase();
-    const rows = data.upstream.rows.filter(r=>r.model.toLowerCase().includes(query)).map(r => ({
+    const scores = data.upstream.rows.map(r => ({
       model:r.model,icon:r.icon,
       ...(subset === 'all'
         ? {overall:r.overall*100,...Object.fromEntries(['t2c','i2c','v2c'].map(k=>[k,r.subsets[k].overall*100]))}
         : {overall:r.subsets[subset].overall*100,...Object.fromEntries(Object.entries(r.subsets[subset].levels).map(([k,v])=>[k,v*100]))})
     }));
+    const [first, second] = [...scores].sort((a, b) => b.overall - a.overall);
+    const lead = `${first.model} leads at ${first.overall.toFixed(2)}%`;
     const context = {
-      all:'GPT-6 Astra leads at 58.94%, closely followed by Claude Opus 5.5 at 58.69%. V2C is the hardest input subset for every agent.',
-      t2c:'105 text tasks · GPT-6 Astra leads Overall at 66.12%. Accuracy drops as level-specific requirements become more detailed.',
-      i2c:'50 image tasks · Claude Opus 5.5 leads Overall at 65.57%. Compare the level columns to see where structure becomes harder to realize.',
-      v2c:'50 video tasks · The best Overall is 39.17%. Reproducing reference motion, timing, and camera behavior remains difficult.'
+      all: `${lead}, followed by ${second.model} at ${second.overall.toFixed(2)}%. Every agent scores lowest on V2C.`,
+      t2c: `105 text tasks · ${lead}. Every agent’s pass rate decreases from L1 to L2 to L3.`,
+      i2c: `50 image tasks · ${lead} across the three levels.`,
+      v2c: `50 video tasks · ${lead}. Reproducing reference motion, timing, and camera behavior remains difficult.`
     };
     $('#toc-context').textContent = context[subset];
+    const rows = scores.filter(r => r.model.toLowerCase().includes(query));
     table('#toc-table',`${subset.toUpperCase()} proxy rubric pass rate (%)`,rows,columns,tocSort,renderToc,100);
     $('#toc-empty').hidden = rows.length !== 0;
   }
