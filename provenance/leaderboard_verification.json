@@ -2,6 +2,12 @@
   "date": "2026-11-23",
   "source": "main1123.pdf, Tables 3\u20135; Appendix C.1 for surrounding analysis",
   "verified_numeric_values": 204,
+  "table_3_revision": {
+    "date": "2026-12-04",
+    "source": "Previs2VideoBench_arXiv_under50MB_20261204_fix_v2.zip",
+    "member": "tabular/main_exp.tex",
+    "verified_numeric_values": 104
+  },
   "toc_agents": 8,
   "v2v_backends": 6,
   "e2e_backends": 4,

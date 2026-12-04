@@ -344,7 +344,7 @@
     const upRows = B.leaderboards.upstream.rows;
 
     const globalScoreByName = {};
-    upRows.forEach((r) => { globalScoreByName[r.model] = (r.overall * 100).toFixed(1) + '%'; });
+    upRows.forEach((r) => { globalScoreByName[r.model] = (r.overall * 100).toFixed(2) + '%'; });
 
     const state = {
       view: 'matrix',
@@ -975,16 +975,23 @@
 
     if (lbState.tab === 'stage1') {
       const up = B.leaderboards.upstream;
+      const allTasks = lbState.subset === 'all';
+      const columns = allTasks
+        ? [['t2c', 'T2C Overall', '1'], ['i2c', 'I2C Overall', '3'], ['v2c', 'V2C Overall', '5'], ['overall', 'All Tasks Overall', '1']]
+        : [['L1', 'L1 Blockout', '1'], ['L2', 'L2 Structured', '3'], ['L3', 'L3 Detailed', '5'], ['drop', 'L3 − L1 (pp)'], ['overall', 'Subset Overall', '1']];
+      if (!columns.some(([key]) => key === lbState.sortKey)) {
+        lbState.sortKey = 'overall';
+        lbState.sortAsc = false;
+      }
       const rows = up.rows.map((r) => {
-        if (lbState.subset === 'all') {
-          const l1 = r.subsets.t2c.levels.L1 * (105 / 205) + r.subsets.i2c.levels.L1 * (50 / 205) + r.subsets.v2c.levels.L1 * (50 / 205);
-          const l2 = r.subsets.t2c.levels.L2 * (105 / 205) + r.subsets.i2c.levels.L2 * (50 / 205) + r.subsets.v2c.levels.L2 * (50 / 205);
-          const l3 = r.subsets.t2c.levels.L3 * (105 / 205) + r.subsets.i2c.levels.L3 * (50 / 205) + r.subsets.v2c.levels.L3 * (50 / 205);
-          return { model: r.model, harness: r.harness, icon: r.icon, L1: l1 * 100, L2: l2 * 100, L3: l3 * 100, drop: (l3 - l1) * 100, overall: r.overall * 100 };
-        }
+        if (allTasks) return {...r, scores: {t2c: r.subsets.t2c.overall, i2c: r.subsets.i2c.overall, v2c: r.subsets.v2c.overall, overall: r.overall}};
         const s = r.subsets[lbState.subset];
-        return { model: r.model, harness: r.harness, icon: r.icon, L1: s.levels.L1 * 100, L2: s.levels.L2 * 100, L3: s.levels.L3 * 100, drop: (s.levels.L3 - s.levels.L1) * 100, overall: s.overall * 100 };
-      }).sort((a, b) => lbState.sortAsc ? (a[lbState.sortKey] - b[lbState.sortKey]) : (b[lbState.sortKey] - a[lbState.sortKey]));
+        return {...r, scores: {...s.levels, drop: s.levels.L3 - s.levels.L1, overall: s.overall}};
+      }).sort((a, b) => (lbState.sortAsc ? 1 : -1) * (a.scores[lbState.sortKey] - b.scores[lbState.sortKey]));
+      const best = Object.fromEntries(columns.filter(([key]) => key !== 'drop').map(([key]) => [key, Math.max(...rows.map(r => r.scores[key]))]));
+      const aggregation = allTasks
+        ? 'Each subset Overall averages its three level scores and is rounded to two decimals. All Tasks Overall weights those published subset Overalls by 105, 50, and 50 tasks.'
+        : 'Subset Overall averages L1–L3 and is rounded to two decimals. The L3 minus L1 change is shown in percentage points.';
 
       const dims = B.leaderboards.ckpt_dimensions;
       const hm = B.leaderboards.ckpt_heatmap[lbState.hmMod];
@@ -993,29 +1000,36 @@
       mount.innerHTML =
         '<div class="lb-card">' +
           '<div class="lb-card-head">' +
-            '<div><h3>Stage I Upstream Code Agent Leaderboard (615 Specifications)</h3><p class="lb-card-sub">Rubric pass rate (%) across L1 Blockout, L2 Structured, and L3 Detailed. Click headers to sort.</p></div>' +
-            '<div class="seg-group">' +
+            '<div><h3>Proxy Rubric Accuracy Across Input Subsets and Levels</h3><p class="lb-card-sub">Table 3 · Rubric pass rates (%) for eight agents on 205 tasks and 615 task–level specifications. ' + aggregation + ' Select a score header to sort.</p></div>' +
+            '<div class="seg-group" role="group" aria-label="Filter Table 3 by input subset">' +
               [['all', 'All (205)'], ['t2c', 'T2C (105)'], ['i2c', 'I2C (50)'], ['v2c', 'V2C (50)']].map(([k, l]) => (
-                '<button type="button" class="seg-btn' + (lbState.subset === k ? ' active' : '') + '" data-lbsub="' + k + '">' + l + '</button>'
+                '<button type="button" class="seg-btn' + (lbState.subset === k ? ' active' : '') + '" aria-pressed="' + (lbState.subset === k) + '" data-lbsub="' + k + '">' + l + '</button>'
               )).join('') +
             '</div>' +
           '</div>' +
           '<div class="table-scroll">' +
             '<table class="data-table">' +
-              '<thead><tr><th>Code Agent</th><th>Harness</th><th class="sort-th" data-sort="L1">L1 Blockout ↕</th><th class="sort-th" data-sort="L2">L2 Structured ↕</th><th class="sort-th" data-sort="L3">L3 Detailed ↕</th><th class="sort-th" data-sort="drop">L1→L3 Δ ↕</th><th class="sort-th" data-sort="overall">Overall Rubric % ↕</th></tr></thead>' +
+              '<thead><tr><th scope="col">Code Agent</th><th scope="col">Harness</th>' + columns.map(([key, label]) => {
+                const selected = lbState.sortKey === key;
+                const order = selected ? (lbState.sortAsc ? 'ascending' : 'descending') : 'none';
+                const arrow = selected ? (lbState.sortAsc ? '↑' : '↓') : '↕';
+                return '<th class="sort-th" scope="col" aria-sort="' + order + '" data-sort="' + key + '">' + esc(label) + ' ' + arrow + '</th>';
+              }).join('') + '</tr></thead>' +
               '<tbody>' + rows.map((r, i) => (
                 '<tr>' +
                   '<td><span style="display:inline-flex;align-items:center;gap:7px;"><span class="mono" style="color:var(--text-muted);">#' + (i + 1) + '</span><img src="' + esc(r.icon) + '" width="16" height="16" alt="" /><strong>' + esc(r.model) + '</strong></span></td>' +
                   '<td>' + esc(r.harness) + '</td>' +
-                  '<td><div class="bar-cell"><span>' + r.L1.toFixed(1) + '%</span><div class="bar-track" style="width:52px;"><div class="bar-fill" style="width:' + r.L1.toFixed(1) + '%;background:var(--series-1);"></div></div></div></td>' +
-                  '<td><div class="bar-cell"><span>' + r.L2.toFixed(1) + '%</span><div class="bar-track" style="width:52px;"><div class="bar-fill" style="width:' + r.L2.toFixed(1) + '%;background:var(--series-3);"></div></div></div></td>' +
-                  '<td><div class="bar-cell"><span>' + r.L3.toFixed(1) + '%</span><div class="bar-track" style="width:52px;"><div class="bar-fill" style="width:' + r.L3.toFixed(1) + '%;background:var(--series-5);"></div></div></div></td>' +
-                  '<td class="val-warn">' + r.drop.toFixed(1) + ' pp</td>' +
-                  '<td><div class="bar-cell"><strong>' + r.overall.toFixed(2) + '%</strong><div class="bar-track"><div class="bar-fill" style="width:' + r.overall.toFixed(1) + '%;background:var(--series-1);"></div></div></div></td>' +
+                  columns.map(([key, , color]) => {
+                    const value = (r.scores[key] * 100).toFixed(2);
+                    if (key === 'drop') return '<td class="val-warn">' + value + ' pp</td>';
+                    const tag = r.scores[key] === best[key] ? 'strong' : 'span';
+                    return '<td><div class="bar-cell"><' + tag + '>' + value + '%</' + tag + '><div class="bar-track" style="width:52px;"><div class="bar-fill" style="width:' + value + '%;background:var(--series-' + color + ');"></div></div></div></td>';
+                  }).join('') +
                 '</tr>'
               )).join('') + '</tbody>' +
             '</table>' +
           '</div>' +
+          '<p class="lb-card-sub">GPT-6 Astra leads across all tasks, T2C, and V2C. Claude Opus 5.5 leads I2C. Rubric accuracy declines from L1 to L3 for all eight agents in every subset.</p>' +
         '</div>' +
         '<div class="lb-card">' +
           '<div class="lb-card-head">' +
@@ -1321,7 +1335,13 @@
     });
     mount.addEventListener('click', (e) => {
       const sb = e.target.closest('[data-lbsub]');
-      if (sb) { lbState.subset = sb.getAttribute('data-lbsub'); renderLeaderboards(); return; }
+      if (sb) {
+        const key = sb.getAttribute('data-lbsub');
+        if (lbState.subset === key) return;
+        lbState.subset = key;
+        renderLeaderboards();
+        return;
+      }
       const st = e.target.closest('[data-sort]');
       if (st) {
         const k = st.getAttribute('data-sort');

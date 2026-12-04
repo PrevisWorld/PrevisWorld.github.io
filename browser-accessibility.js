@@ -51,6 +51,7 @@
         th.replaceChildren(button);
       }
       th.setAttribute('scope', 'col');
+      if (attr === 'data-sort' && th.hasAttribute('aria-sort')) return;
       const state = sortState[attr];
       th.setAttribute('aria-sort', state.key === th.getAttribute(attr) ? (state.asc ? 'ascending' : 'descending') : 'none');
     });
@@ -73,7 +74,9 @@
     if (!attr) return;
     const key = th.getAttribute(attr);
     const state = sortState[attr];
-    state.asc = state.key === key ? !state.asc : false;
+    state.asc = attr === 'data-sort'
+      ? th.getAttribute('aria-sort') === 'descending'
+      : state.key === key && !state.asc;
     state.key = key;
     const keyboard = e.detail === 0;
     requestAnimationFrame(() => {
@@ -214,7 +217,7 @@
     ['loadedmetadata', 'play', 'pause', 'emptied'].forEach(name => intro.addEventListener(name, syncIntro));
   }
   const contextualAttrs = ['data-ctask', 'data-toggle-ag', 'data-wlvl', 'data-wsort', 'data-single-ag',
-    'data-vsc', 'data-vbk', 'data-vlvl', 'data-vnat', 'data-ve2e', 'data-vspot'];
+    'data-vsc', 'data-vbk', 'data-vlvl', 'data-vnat', 'data-ve2e', 'data-vspot', 'data-lbsub'];
   document.addEventListener('click', event => {
     const button = event.target.closest('button');
     if (!button) return;
